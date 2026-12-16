@@ -14,7 +14,9 @@ while the file streams through the PC the text of every embedded text subtitle i
 served to the page as cues (/api/video/legenda, `cues()`), which draws them with its own font.
 Sizes and offsets never change, so Range requests (seeking) work as with the original file. The header is read once
 per URL (first MiB) and the patches are cached; the final URL after redirects (debrid links) is cached too. A file with
-nothing to change (not Matroska, no subtitles) is not proxied: the TV is redirected to it.
+nothing to change (not Matroska, no subtitles) is not proxied: the TV is redirected to it, unless the source asked for
+request headers (Nuvio's addons: Referer, Origin…; `cabecalhos()`), which only the PC can send; and when the origin
+refuses the PC (401/403/429) the TV is sent there itself.
 
   python3 tools/mkvfiltro.py ARQUIVO.mkv [manter]     prints the subtitle tracks and the patches (debug)
 """
@@ -42,7 +44,9 @@ RE_VIDEO = re.compile(r"/Videos/[^/]+/stream(\.\w+)?$")
 
 
 class Erro(Exception):
-    pass
+    def __init__(self, msg, codigo=0):
+        super().__init__(msg)
+        self.codigo = codigo                # the origin's HTTP status, when it answered with an error
 
 
 def _id(b, p):
@@ -561,8 +565,75 @@ _trava = threading.Lock()
 VALIDADE = 3 * 3600
 
 
+# url → request headers for it: what a Nuvio addon asked for (behaviorHints.proxyHeaders) and the TV's User-Agent
+# (the origin sees the same client from the PC as from the TV). A redirect target gets those of the URL it came from.
+_extras = OrderedDict()
+FORA_DOS_EXTRAS = {"host", "range", "content-length", "connection", "keep-alive", "transfer-encoding", "te", "upgrade",
+                   "accept-encoding", "expect", "proxy-connection", "proxy-authorization"}
+
+
+def cabecalhos(url, fonte=None, ua=""):
+    """Registers the headers sent with every request for `url`: `fonte` (dict) from the source, `ua` the TV's
+    User-Agent unless the source names one. Values with line breaks and hop-by-hop headers are dropped."""
+    h = {}
+    for k, v in (fonte or {}).items():
+        k, v = str(k).strip(), str(v if v is not None else "").strip()
+        if k and v and k.lower() not in FORA_DOS_EXTRAS and re.fullmatch(r"[!#$%&'*+.^_`|~0-9A-Za-z-]{1,64}", k) \
+                and not re.search(r"[\r\n\0]", v) and len(v) <= 2048:
+            h[k] = v
+    fonte = bool(h)
+    if ua and not re.search(r"[\r\n\0]", ua) and not any(k.lower() == "user-agent" for k in h):
+        h["User-Agent"] = ua[:300]
+    if not h:
+        return
+    with _trava:
+        if not fonte and _extras.get(url, {}).get("fonte"):
+            return                          # a later request without them keeps what the source asked for
+        _extras[url] = {"h": h, "fonte": fonte}
+        _extras.move_to_end(url)
+        while len(_extras) > 32:
+            _extras.popitem(last=False)
+
+
+def pedido(url):
+    """The request headers the PC sends for `url` (the source's, else the TV's User-Agent, else OpenRange)."""
+    with _trava:
+        e = _extras.get(url)
+    h = {"User-Agent": "OpenRange"}
+    if e:
+        h.update(e["h"])
+    return h
+
+
+def cabeca(url):
+    """(the file's first bytes, final url after redirects) as preparar() read them, or None."""
+    with _trava:
+        c = _cabecas.get(url)
+    return (c["cabeca"], c["final"]) if c else None
+
+
+def da_fonte(url):
+    """True if the source of `url` asked for request headers (only the PC can send them: no redirect to it)."""
+    with _trava:
+        return bool(_extras.get(url, {}).get("fonte"))
+
+
+def _ligar(final, url):
+    """A redirect target is asked for with the headers of the URL it came from."""
+    if final != url:
+        with _trava:
+            if url in _extras:
+                _extras[final] = _extras[url]
+                while len(_extras) > 32:
+                    _extras.popitem(last=False)
+
+
 def _abrir(url, faixa=None, timeout=20):
     h = {"User-Agent": "OpenRange"}
+    with _trava:
+        e = _extras.get(url)
+    if e:
+        h.update(e["h"])
     if faixa:
         h["Range"] = faixa
     return urllib.request.urlopen(urllib.request.Request(url, headers=h), timeout=timeout)
@@ -584,6 +655,7 @@ def preparar(url, manter, log=print, audio=-1):
         else:
             with _abrir(url, f"bytes=0-{CABECA - 1}") as r:
                 final = r.geturl()
+                _ligar(final, url)
                 cabeca = r.read(CABECA)
                 total = _total(r, len(cabeca))
                 tipo = r.headers.get("Content-Type") or "video/x-matroska"
@@ -610,6 +682,8 @@ def preparar(url, manter, log=print, audio=-1):
             log(f"video: áudio {audio + 1} escolhido ({'aplicado' if mapa else 'arquivo com um áudio só'})")
     except Erro as e:
         log(f"video: sem mudanças no arquivo ({e})")
+    except urllib.error.HTTPError as e:
+        raise Erro(f"origem falhou: {e.code} {e.reason}", e.code) from None
     except (urllib.error.URLError, OSError) as e:
         raise Erro(f"origem falhou: {getattr(e, 'reason', e)}") from None
     with _trava:
@@ -637,6 +711,7 @@ def hash_os(url):
     else:
         with _abrir(url, f"bytes=0-{T - 1}", timeout=8) as r:
             final, primeiro, total = r.geturl(), r.read(T), _total(r, 0)
+        _ligar(final, url)
     if not total or total < 2 * T or len(primeiro) < T:
         return None
     with _abrir(final, f"bytes={total - T}-{total - 1}", timeout=8) as r:
@@ -728,8 +803,18 @@ def servir(h, url, manter, log=print, so_cabecalho=False, audio=-1):
     Leaves {"bytes", "primeiro" (s to the first byte), "redir"} in h.estat_video for the portal's log line."""
     t0 = time.time()
     est = h.estat_video = {"bytes": 0, "primeiro": None, "redir": False}
-    final, mapa = preparar(url, manter, log, audio)
-    if not mapa:                                      # nothing to change (not a MKV, or no subtitles): straight there
+    try:
+        final, mapa = preparar(url, manter, log, audio)
+    except Erro as e:
+        if e.codigo not in (401, 403, 429):
+            raise
+        # The origin refused the PC (TV 2026-12-14: 403 to the PC for two Nuvio sources, the TV got a 502): the TV
+        # may still be let in (its own client, its own request), so it is sent there instead of failing here.
+        log(f"video: a origem recusou o PC ({e.codigo}); a TV vai direto")
+        final, mapa = url, {}
+        with _trava:
+            _extras.pop(url, None)            # no point streaming it through the PC: what it asked for didn't help
+    if not mapa and not da_fonte(url):                # nothing to change (not a MKV, or no subtitles): straight there
         est["redir"] = True
         h.send_response(302)
         h.send_header("Location", final)
@@ -782,6 +867,64 @@ def servir(h, url, manter, log=print, so_cabecalho=False, audio=-1):
             if leitor:
                 leitor.alimentar(dados)
             pos += len(dados)
+
+
+# --- live sources with request headers (SaimoTV's IPTV channels) -------------------------------------------------
+# A live stream can't go through servir(): its first MiB kept here and a Range for the rest make no sense on a stream
+# that never ends. A channel that needs headers (#EXTVLCOPT http-referrer/http-user-agent in an M3U) is passed
+# through as it comes (repassar), and an HLS one gets its playlists rewritten (lista_hls) so that every playlist,
+# segment and key is asked for through the PC with those headers. Without headers the TV goes to the source itself.
+def repassar(h, url, so_cabecalho=False):
+    """Passes `url` through to handler `h` as it comes (status, type, length, Range), with its registered headers."""
+    est = h.estat_video = {"bytes": 0, "primeiro": None, "redir": False}
+    t0 = time.time()
+    with _abrir(url, h.headers.get("Range"), timeout=30) as r:
+        h.send_response(r.status)
+        for k in ("Content-Type", "Content-Length", "Content-Range", "Accept-Ranges"):
+            if r.headers.get(k):
+                h.send_header(k, r.headers[k])
+        h.send_header("Access-Control-Allow-Origin", "*")
+        h.end_headers()
+        if so_cabecalho:
+            return
+        while True:
+            dados = r.read(BLOCO // 4)
+            if not dados:
+                break
+            if est["primeiro"] is None:
+                est["primeiro"] = time.time() - t0
+            h.wfile.write(dados)
+            est["bytes"] += len(dados)
+
+
+RE_URI = re.compile(r'URI="([^"]*)"')
+
+
+def lista_hls(url, para_lista, para_parte):
+    """An HLS playlist at `url` (asked for with its registered headers) with every URI rewritten: a playlist's by
+    para_lista(absolute url), a segment's or key's by para_parte(absolute url). Relative URIs are resolved against
+    the playlist's final URL (after redirects)."""
+    with _abrir(url, timeout=15) as r:
+        final = r.geturl()
+        texto = r.read(4 * 1024 * 1024).decode("utf-8", errors="replace")
+    _ligar(final, url)
+    if not texto.lstrip("\ufeff").startswith("#EXTM3U"):
+        raise Erro("não é uma playlist HLS")
+    saida, proxima_lista = [], False
+    for linha in texto.splitlines():
+        crua = linha.strip()
+        if crua.startswith("#"):
+            proxima_lista = crua.startswith("#EXT-X-STREAM-INF") or proxima_lista
+            lista = crua.startswith(("#EXT-X-MEDIA", "#EXT-X-I-FRAME-STREAM-INF"))
+            linha = RE_URI.sub(lambda m: 'URI="%s"' % (para_lista if lista else para_parte)(
+                urllib.parse.urljoin(final, m.group(1))), linha)
+        elif crua:
+            absoluta = urllib.parse.urljoin(final, crua)
+            e_lista = proxima_lista or urllib.parse.urlsplit(absoluta).path.lower().endswith((".m3u8", ".m3u"))
+            linha = (para_lista if e_lista else para_parte)(absoluta)
+            proxima_lista = False
+        saida.append(linha)
+    return "\n".join(saida) + "\n"
 
 
 if __name__ == "__main__":

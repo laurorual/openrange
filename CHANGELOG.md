@@ -2,6 +2,17 @@
 
 Newest first. Dates are when the change reached `main`.
 
+## 2026-12-15
+- **SaimoTV** (new official app): the SaimoTV TV app for your own M3U/Xtream lists, Stremio addons and radios, installed
+  and updated from the control panel ("Repositórios de apps" → SaimoTV). Live channels play straight from the source;
+  channels that need a Referer go through the PC. **Saimo account login** works (QR code or e-mail).
+- **Films the TV can't play** (4K, HDR, AV1, DTS…) from IPTV lists are converted by the PC, `.mp4` and `.ts` included:
+  the PC checks each file before it plays (up to 9 s on slow providers) and remembers the answer.
+- **Nuvio TV 1.6.0**: sources that need request headers get them from the PC; a source that refuses the PC plays from
+  the TV directly; still startup splash.
+- The clock in SaimoTV and Nuvio follows the PC's time zone when the TV's own differs (the TV kept old daylight-saving
+  rules and showed one hour ahead).
+
 ## 2026-12-05
 - **Updates for repository apps**: OpenRange checks GitHub when it starts and every 24 hours (configurable in the
   control panel) and shows a banner at the top of the TV's launcher and of the panel: install now, remind tomorrow or

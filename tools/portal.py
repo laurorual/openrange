@@ -58,7 +58,7 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 import urllib.error
 import urllib.request
-from urllib.parse import parse_qs, urlsplit
+from urllib.parse import parse_qs, quote, urlsplit
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import config  # noqa: E402  (config/openrange.json — Etapa 3/P1)
@@ -114,7 +114,8 @@ RE_LEGENDA = re.compile(r"/Subtitles/|\.(vtt|srt|ass|ssa|sub)$", re.I)
 LEGENDA_MAX = 8 * 1024 * 1024
 
 
-RE_URL_DE_VIDEO = re.compile(r"(/(?:api|openrange)/video[\w/]*\?)\S+")
+_listas_vistas = set()                      # live HLS playlists through the PC already logged (lista_hls)
+RE_URL_DE_VIDEO = re.compile(r"(/(?:api|openrange)/(?:video[\w/]*|lista\.m3u8)\?)\S+")
 
 
 def mascarar(s):
@@ -193,6 +194,48 @@ def buscar_real(url, headers):
                 location.strip())
     except (subprocess.SubprocessError, ValueError, OSError) as e:
         log(f"      servidor real falhou: {e}")
+        return None
+    finally:
+        try:
+            os.unlink(caminho)
+        except OSError:
+            pass
+
+
+def conta_saimo(metodo, url, corpo, headers_in):
+    """Relay a SaimoTV account-API call to conta.saimo-tv.com.br with NO Origin header — as a real Samsung TV
+    widget sends it (Saimo's account API refuses our HTTP origin with 403 "origem", but accepts a no-Origin
+    client). Forwards only the TV's Content-Type and Authorization; never Origin/Host/Cookie/Referer. The body
+    and the Authorization token carry the user's e-mail/password/session: neither is logged.
+    Returns (status, content_type, body) or None."""
+    if OFFLINE:
+        return None
+    ctype_in, auth_in = "", ""
+    for k, v in headers_in:
+        kl = k.lower()
+        if kl == "content-type":
+            ctype_in = v
+        elif kl == "authorization":
+            auth_in = v
+    with tempfile.NamedTemporaryFile(delete=False) as tmp:
+        caminho = tmp.name
+    try:
+        cmd = ["curl", "-sS", "--compressed", "--max-time", "15", "-o", caminho,
+               "-w", "%{http_code}\t%{content_type}", "-X", metodo]
+        if ctype_in:
+            cmd += ["-H", "Content-Type: " + ctype_in]
+        if auth_in:
+            cmd += ["-H", "Authorization: " + auth_in]
+        if metodo in ("POST", "PUT", "PATCH") or corpo:
+            cmd += ["--data-binary", "@-"]
+        res = subprocess.run(cmd + [url], input=corpo, capture_output=True, timeout=20)
+        if res.returncode != 0:
+            log(f"      conta Saimo falhou: curl {res.returncode}")
+            return None
+        status, ctype = (res.stdout.decode("ascii", "replace").split("\t") + ["", ""])[:2]
+        return (int(status), ctype or "application/json", Path(caminho).read_bytes())
+    except (subprocess.SubprocessError, ValueError, OSError) as e:
+        log(f"      conta Saimo falhou: {e}")
         return None
     finally:
         try:
@@ -311,7 +354,7 @@ def dados_inicio():
         "proprios": [item(a, True) for a in ler_proprios()],
         "favoritos": favoritos,
         "faltando": faltando,
-        "fuso_min": int(fuso.total_seconds() // 60) if fuso else 0,   # the TV's clock runs in UTC
+        "fuso_min": int(fuso.total_seconds() // 60) if fuso else 0,   # the TV's own time zone can't be trusted
         "agora_ms": int(time.time() * 1000),
         "jfweb_porta": PORTA_JFWEB,
     }
@@ -500,15 +543,22 @@ class Handler(BaseHTTPRequestHandler):
         return self.estatico(caminho)
 
     def app_de_repo(self, caminho):
-        """An app installed from a repository (tools/repos.py), on its repository's own origin."""
-        if caminho.startswith("/openrange/video/") and self.host == f"nuviotv.{repos.DOMINIO}":
+        """An app installed from a repository (tools/repos.py), on its repository's own origin. An official TV app
+        (repos.OFICIAIS: Nuvio TV, SaimoTV) also gets the PC's video routes (/openrange/video…: subtitles hidden,
+        source headers, conversion) and remote control, and its files as tools/<app>.py servir() changes them."""
+        oficial = repos.oficial(slug=self.host[:-len("." + repos.DOMINIO)]) if self.host.endswith("." + repos.DOMINIO) else None
+        if oficial and caminho.startswith("/openrange/video/"):
             return self.legendas_nuvio(caminho)
-        if caminho == "/openrange/video" and self.host == f"nuviotv.{repos.DOMINIO}":
+        if oficial and caminho == "/openrange/video":
             return self.video(livre=True)
-        if caminho.startswith("/openrange/hls/") and self.host == f"nuviotv.{repos.DOMINIO}":
+        if oficial and caminho == "/openrange/lista.m3u8":
+            return self.lista_hls()
+        if oficial and caminho.startswith("/openrange/hls/"):
             return self.hls(caminho)
-        if caminho.startswith("/openrange/controle") and self.host == f"nuviotv.{repos.DOMINIO}":
+        if oficial and caminho.startswith("/openrange/controle"):
             return self.controle("GET", caminho, b"")
+        if oficial and caminho.startswith("/openrange/conta/"):
+            return self.conta("GET", caminho, b"")
         alvo = repos.arquivo(self.host, caminho)
         if not alvo:
             return self.responder(404, b"nao encontrado", origem="app de repositório")
@@ -516,17 +566,25 @@ class Handler(BaseHTTPRequestHandler):
         if ctype.startswith("text/") or ctype in ("application/javascript", "application/json"):
             ctype += "; charset=utf-8"
         corpo = alvo.read_bytes()
-        if alvo.suffix == ".css" and self.host == f"nuviotv.{repos.DOMINIO}":   # grids for Chromium 56 (tools/nuvio.py)
-            import nuvio
-            corpo = nuvio.css_tv(alvo)
-        if alvo.name == "app.bundle.js" and self.host == f"nuviotv.{repos.DOMINIO}":   # bug fixes (nuvio.CORRECOES_JS)
-            import nuvio
-            corpo = nuvio.js_tv(alvo, log=log)
+        if oficial:                                   # e.g. Nuvio's grids for Chromium 56, bundle fixes (tools/<app>.py)
+            corpo = oficial.servir(alvo, log) or corpo
         if alvo.suffix == ".html" and repos.sobreposto(alvo):           # our page over a downloaded app (Nuvio TV)
             fuso = datetime.datetime.now().astimezone().utcoffset()
             corpo = corpo.replace(b"{PC_IP}", PC_IP.encode()).replace(
                 b"{FUSO_MIN}", str(int(fuso.total_seconds() // 60) if fuso else 0).encode())
         return self.responder(200, corpo, ctype, origem="app de repositório", cache="no-cache", etag=True)
+
+    def cabecalhos_da_fonte(self, url, q):
+        """Nuvio TV (plataforma.js): h= carries the headers its addon asked for this stream (JSON object); they and the
+        TV's User-Agent go with every request the PC makes for it (tools/mkvfiltro.py cabecalhos)."""
+        fonte = None
+        bruto = q.get("h", [""])[0]
+        if bruto and len(bruto) <= 8192:
+            try:
+                fonte = json.loads(bruto)
+            except ValueError:
+                fonte = None
+        mkvfiltro.cabecalhos(url, fonte if isinstance(fonte, dict) else None, self.headers.get("User-Agent", ""))
 
     def video(self, livre=False):
         """A Jellyfin video stream (MKV) through the PC, its embedded subtitles hidden but the leg-th (tools/mkvfiltro.py).
@@ -550,6 +608,9 @@ class Handler(BaseHTTPRequestHandler):
             return self.responder(400, b"url de video invalida", origem="video recusado")
         if livre and not destino_externo(partes.hostname) and os.environ.get("VIDEO_LOCAL") != "1":   # 1: simulation gate
             return self.responder(403, b"destino recusado", origem="video recusado (local)")
+        if livre:
+            self.cabecalhos_da_fonte(url, q)
+        vivo = livre and q.get("vivo", [""])[0] == "1"       # a live channel's stream/segment: passed through as is
         rotulo = f"{self.client_address[0]} {self.command} /api/video{' (PC convertendo)' if interno else ''} ({partes.hostname}, leg {manter}{', aud %d' % audio if audio >= 0 else ''}, {self.headers.get('Range', 'inteiro')})"
         t0 = time.time()
 
@@ -561,12 +622,15 @@ class Handler(BaseHTTPRequestHandler):
             return (f" ({e.get('bytes', 0) / 1e6:.1f} MB em {time.time() - t0:.0f} s"
                     f"{', 1º byte em %.1f s' % p if p is not None else ', nenhum byte'})")
         try:
+            if vivo:
+                mkvfiltro.repassar(self, url, so_cabecalho=self.command == "HEAD")
+                return                                # one per segment: only failures are logged
             mkvfiltro.servir(self, url, manter, log=(lambda m: None) if interno else (lambda m: log(f"      {m}")),
                              so_cabecalho=self.command == "HEAD", audio=audio)
             if not interno:                           # ffmpeg's own reads (many ranges) only show when they fail
                 log(rotulo + " -> ok" + quanto())
         except (BrokenPipeError, ConnectionResetError):
-            if not interno:
+            if not interno and not vivo:
                 log(rotulo + " -> a TV fechou a conexão" + quanto())
         except mkvfiltro.Erro as e:
             log(f"{rotulo} -> 502 {e}")
@@ -576,6 +640,39 @@ class Handler(BaseHTTPRequestHandler):
             self.responder(e.code, b"", origem="video: origem recusou")
         except (urllib.error.URLError, OSError) as e:
             log(f"{rotulo} -> falhou: {getattr(e, 'reason', e)}")
+
+    def lista_hls(self):
+        """GET /openrange/lista.m3u8?u=&h= (official TV apps' hosts): a live HLS channel whose source asked for request
+        headers (SaimoTV: #EXTVLCOPT in an M3U). The playlist is fetched with them and every URI in it rewritten to come
+        through the PC with them too (mkvfiltro.lista_hls): playlists here, segments and keys as /openrange/video?vivo=1.
+        "m3u8" stays in the path: the TV's player takes HLS only from such a URL (docs/tv-platform.md)."""
+        q = parse_qs(urlsplit(self.path).query)
+        url = q.get("u", [""])[0]
+        partes = urlsplit(url)
+        if partes.scheme not in ("http", "https") or (not destino_externo(partes.hostname)
+                                                      and os.environ.get("VIDEO_LOCAL") != "1"):
+            return self.responder(403, b"destino recusado", origem="lista recusada")
+        self.cabecalhos_da_fonte(url, q)
+        h = q.get("h", [""])[0]
+        sufixo = "&h=" + quote(h, safe="") if h else ""
+        try:
+            texto = mkvfiltro.lista_hls(url, lambda u: "/openrange/lista.m3u8?u=" + quote(u, safe="") + sufixo,
+                                        lambda u: "/openrange/video?vivo=1&u=" + quote(u, safe="") + sufixo)
+        except (mkvfiltro.Erro, urllib.error.URLError, OSError, ValueError) as e:
+            log(f"{self.client_address[0]} lista HLS ({partes.hostname}) -> falhou: {getattr(e, 'reason', e)}")
+            return self.responder(502, b"lista falhou", origem="lista falhou")
+        corpo = texto.encode("utf-8")
+        self.send_response(200)                       # not responder(): a live playlist is fetched every few seconds
+        self.send_header("Content-Type", "application/vnd.apple.mpegurl")
+        self.send_header("Content-Length", str(len(corpo)))
+        self.send_header("Cache-Control", "no-store")
+        self.send_header("Access-Control-Allow-Origin", "*")
+        self.end_headers()
+        if self.command != "HEAD":
+            self.wfile.write(corpo)
+        if url not in _listas_vistas:                 # logged once per playlist
+            _listas_vistas.add(url)
+            log(f"{self.client_address[0]} lista HLS pelo PC, com os cabeçalhos da fonte ({partes.hostname})")
 
     def decidir(self, livre):
         """GET /api/video/decidir?u=&aud=&conv= (and /openrange/video/decidir on Nuvio TV's host) → {"hls": path} when
@@ -592,23 +689,30 @@ class Handler(BaseHTTPRequestHandler):
         res = {}
         valido = partes.scheme in ("http", "https") and (livre or mkvfiltro.RE_VIDEO.search(partes.path)) and \
             (not livre or destino_externo(partes.hostname) or os.environ.get("VIDEO_LOCAL") == "1")
+        if valido and livre:
+            self.cabecalhos_da_fonte(url, q)
         if valido and conversao.ativa() and conversao.disponivel():
             caixa = {}
 
             def trabalho():                           # the header may take seconds from a debrid host
                 try:
                     caixa["sid"], caixa["motivo"] = self._sessao_de_conversao(url, audio, partes.hostname,
-                                                                              q.get("conv", [""])[0] == "1")
+                                                                              q.get("conv", [""])[0] == "1", livre)
                 except Exception as e:
                     caixa["erro"] = e
             t = threading.Thread(target=trabalho, daemon=True)
             t.start()
-            t.join(5)                                 # Nuvio asks synchronously: never hold the TV's page longer
+            # the apps ask synchronously: the page waits. 5 s; 9 s for the official TV apps, whose files the PC may
+            # have to probe (an IPTV provider's redirects take 1–2 s, a MP4 indexed at its end needs ffprobe)
+            t.join(9 if livre else 5)
             if caixa.get("sid"):
                 res = {"hls": f"{'/openrange/hls' if livre else '/api/hls'}/{caixa['sid']}/index.m3u8" +
                               (f"?aud={audio}" if audio >= 0 else ""), "motivo": caixa["motivo"]}
             elif t.is_alive():
-                log(f"{self.client_address[0]} decidir conversão ({partes.hostname}) -> sem resposta em 5 s; vai sem converter")
+                log(f"{self.client_address[0]} decidir conversão ({partes.hostname}) -> sem resposta em "
+                    f"{9 if livre else 5} s; vai sem converter")
+                if livre:
+                    res = {"analisando": True}        # the PC goes on: opened again, the file is answered at once
             elif caixa.get("erro"):
                 log(f"{self.client_address[0]} decidir conversão ({partes.hostname}) -> falhou ({caixa['erro']}); vai sem converter")
         corpo = json.dumps(res).encode()
@@ -620,13 +724,25 @@ class Handler(BaseHTTPRequestHandler):
         self.end_headers()
         self.wfile.write(corpo)
 
-    def _sessao_de_conversao(self, url, audio, host, pedido):
-        """(sid, motivo) of the conversion this video needs, (None, "") if the TV plays it as it is."""
-        try:
-            mkvfiltro.preparar(url, -1, log=lambda m: log(f"      {m}"))
-        except mkvfiltro.Erro:
-            return None, ""                           # the origin failed: the normal path reports it
-        info = mkvfiltro.video(url)
+    def _sessao_de_conversao(self, url, audio, host, pedido, sondar=False):
+        """(sid, motivo) of the conversion this video needs, (None, "") if the TV plays it as it is. sondar (official
+        TV apps): a file that isn't Matroska (MP4, TS…) is read by ffprobe, as the apps don't say what it holds."""
+        sondar = sondar and not pedido
+        nao_mkv = sondar and re.search(r"\.(mp4|m4v|mov|ts)$", urlsplit(url).path, re.I)
+        info = None
+        if not nao_mkv:                               # a MKV's header names what the TV can't play
+            try:
+                mkvfiltro.preparar(url, -1, log=lambda m: log(f"      {m}"))
+            except mkvfiltro.Erro:
+                return None, ""                       # the origin failed: the normal path reports it
+            info = mkvfiltro.video(url)
+        if not info and sondar:
+            t0 = time.time()
+            info, como = conversao.info_arquivo(url, mkvfiltro.pedido(url), *(mkvfiltro.cabeca(url) or ()))
+            log(f"      {como} ({host}): " + (f"{info['codec']} {info['largura']}x{info['altura']}"
+                                               f"{' HDR' if info['hdr'] else ''}, áudio "
+                                               f"{','.join(a['codec'] for a in info['audios']) or '-'}" if info
+                                               else "sem resposta") + f" em {time.time() - t0:.1f} s")
         motivo = conversao.motivo(info, audio) or ("pedido pelo app" if pedido else "")
         if not motivo:
             return None, ""
@@ -773,6 +889,7 @@ class Handler(BaseHTTPRequestHandler):
             if partes.scheme not in ("http", "https") or (not destino_externo(partes.hostname)
                                                           and os.environ.get("VIDEO_LOCAL") != "1"):
                 return self.responder(403, b"destino recusado", origem="hash recusado")
+            self.cabecalhos_da_fonte(url, q)
             try:
                 h = mkvfiltro.hash_os(url)
             except (mkvfiltro.Erro, urllib.error.URLError, OSError, ValueError) as e:
@@ -833,11 +950,45 @@ class Handler(BaseHTTPRequestHandler):
             return self.responder(502 if st == 200 else st, b"", origem=f"legenda falhou ({st})")
         return self.responder(200, real[2], "text/plain; charset=utf-8", origem="legenda")
 
+    def _oficial(self):
+        """The official TV app module for this request's host (repos.OFICIAIS), or None."""
+        if not self.host.endswith("." + repos.DOMINIO):
+            return None
+        return repos.oficial(slug=self.host[:-len("." + repos.DOMINIO)])
+
+    def conta(self, metodo, caminho, corpo):
+        """SaimoTV account API (conta.saimo-tv.com.br) relayed through the PC. saimo.py rewrites the app's API
+        base to our same-origin /openrange/conta, so these calls reach us instead of going out with the browser's
+        Origin (which Saimo refuses); the PC forwards them with no Origin, as a real TV does. Only /v1/* on the one
+        hardcoded host. The body and Authorization carry the user's credentials/token: path only is logged."""
+        rel = caminho[len("/openrange/conta"):]          # keeps the leading /v1/...
+        if not rel.startswith("/v1/"):
+            return self.responder(404, origem="conta: rota desconhecida")
+        query = urlsplit(self.path).query
+        url = "https://conta.saimo-tv.com.br" + rel + (("?" + query) if query else "")
+        res = conta_saimo(metodo, url, corpo, list(self.headers.items()))
+        if not res:
+            return self.responder(502, b'{"erro":"conexao"}', "application/json; charset=utf-8",
+                                  origem="conta Saimo falhou")
+        status, ctype, body = res
+        self.responder(status, body, ctype, origem=f"conta Saimo {metodo} {rel} -> {status}")
+
+    def do_PUT(self):
+        self.preparar()
+        n = int(self.headers.get("Content-Length") or 0)
+        corpo = self.rfile.read(min(n, MAX_CORPO))
+        caminho = urlsplit(self.path).path
+        if self.host != HOST_API and caminho.startswith("/openrange/conta/") and self._oficial():
+            return self.conta("PUT", caminho, corpo)
+        self.responder(404, origem="(PUT não tratado)")
+
     def do_POST(self):
         self.preparar()
         n = int(self.headers.get("Content-Length") or 0)
         corpo = self.rfile.read(min(n, MAX_CORPO))
         caminho = urlsplit(self.path).path
+        if self.host != HOST_API and caminho.startswith("/openrange/conta/") and self._oficial():
+            return self.conta("POST", caminho, corpo)
         if self.host != HOST_API and caminho.startswith("/api/par/"):
             return self.responder_par("POST", caminho, corpo)
         if self.host != HOST_API and caminho.startswith("/painel/api/"):

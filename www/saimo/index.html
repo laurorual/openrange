@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<!-- SaimoTV on OpenRange: the official TV app (saimo-tv.js from its Samsung package, tools/saimo.py) with OpenRange's
+     layer (openrange/plataforma.js) loaded first, and the PC's remote control (/lib/controle.js, tools/tvctl.py).
+     The body is the package's own (#tv-video, #tv-screens-container); tools/saimo.py warns in the portal log when a
+     release changes it. The app lays itself out at 1920x1080 and zooms to the screen (1280x720 here). Served by
+     tools/portal.py, which fills {PC_IP} and {FUSO_MIN}. -->
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=1920, height=1080, initial-scale=1.0, user-scalable=no" />
+  <title>Saimo TV</title>
+  <script>
+    window.__OPENRANGE__ = { pc: "{PC_IP}", fuso: Number("{FUSO_MIN}") || 0 };
+    window.OR_CONTROLE = { quem: 'saimo' };
+  </script>
+  <script src="openrange/plataforma.js"></script>
+  <script src="/lib/controle.js"></script>
+  <script defer src="./saimo-tv.js"></script>
+</head>
+<body>
+  <div id="app">
+    <video id="tv-video" class="tv-video-container" playsinline></video>
+    <div id="tv-screens-container"></div>
+  </div>
+</body>
+</html>

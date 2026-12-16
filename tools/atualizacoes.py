@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
-"""atualizacoes.py — automatic update check for the apps installed from GitHub repositories (tools/repos.py, nuvio.py).
+"""atualizacoes.py — automatic update check for the apps installed from GitHub repositories (tools/repos.py,
+pacote_tv.py).
 
 When the portal starts (after ESPERA_INICIAL seconds) and then every `atualizacoes.intervalo_h` hours of
 config/openrange.json (default 24, set in the control panel), every repository in config/repos.json is compared with
 GitHub:
-  - Nuvio TV: the latest release's tag vs the installed version;
+  - official TV apps (Nuvio TV, SaimoTV): the latest release's tag vs the installed version;
   - other repositories: the latest commit of the branch (or HEAD) in the GitHub API vs the commit the installed tarball
     came from (repos.py records it; for an install older than that, the commit date vs the install date, and a commit
     that isn't newer becomes the recorded one).
@@ -35,7 +36,6 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import config  # noqa: E402
-import nuvio  # noqa: E402
 import repos  # noqa: E402
 
 ARQ = repos.RAIZ / "config" / "atualizacoes.json"
@@ -103,8 +103,9 @@ def _data(iso):
 
 def checar_repo(r):
     """{atual, nova, chave} if GitHub has a newer version than the installed one, else None. Raises repos.Erro."""
-    if r.get("slug") == nuvio.SLUG:
-        versao = nuvio.ultimo_release()[0]
+    m = repos.oficial(slug=r.get("slug"))
+    if m:                                     # official TV app: the latest release's tag (tools/pacote_tv.py)
+        versao = m.ultimo_release()[0]
         return None if versao == r.get("versao") else {"atual": repos.versao_de(r), "nova": versao, "chave": versao}
     dono, repo, ref = repos.analisar_url(r.get("url"))
     c = _api(f"/repos/{dono}/{repo}/commits/{ref or 'HEAD'}")
@@ -161,7 +162,8 @@ def verificar(log=None, marcado=False):
 
 
 def _nome(r):
-    return "Nuvio TV" if r.get("slug") == nuvio.SLUG else (r.get("nome") or r.get("slug"))
+    m = repos.oficial(slug=r.get("slug"))
+    return m.NOME if m else (r.get("nome") or r.get("slug"))
 
 
 # --- public state ----------------------------------------------------------------------------------------------

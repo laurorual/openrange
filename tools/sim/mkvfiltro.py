@@ -2,8 +2,11 @@
 """mkvfiltro.py (sim) — the portal's /api/video against a fake media server: a MKV made by ffmpeg with two text
 subtitles (English default, Portuguese), served with Range and behind a redirect (like debrid links). Checks that the
 TV gets the same bytes but for the Tracks patches, that the subtitles' text is read on the way (/api/video/legenda), that ffprobe then sees no subtitle (leg=-1) or only the kept one
-(leg=1), that Range slices match, that HEAD works and that non-video URLs are refused. Needs ffmpeg/ffprobe (skips
+(leg=1), that Range slices match, that HEAD works and that non-video URLs are refused. Nuvio's /openrange/video: a
+source that asks for a Referer gets it from the PC (proxied, with the TV's User-Agent; no redirect), and an origin
+that refuses the PC (403) sends the TV there itself. Needs ffmpeg/ffprobe (skips
 without them)."""
+import http.client
 import http.server
 import json
 import os
@@ -52,6 +55,8 @@ def main():
                         "-metadata:s:s:0", "language=eng", "-metadata:s:s:1", "language=por", "-disposition:s:0", "default",
                         str(tmp / "t.mkv")], check=True)
         orig = (tmp / "t.mkv").read_bytes()
+        mp4 = b"\0\0\0\x18ftypisom" + bytes(range(256)) * 400      # not Matroska: normally a redirect
+        vistos = []                                                   # (Referer, User-Agent) the protected origin got
 
         class Midia(http.server.BaseHTTPRequestHandler):
             def log_message(self, *a):
@@ -61,6 +66,23 @@ def main():
                 self.do_GET()
 
             def do_GET(self):
+                if self.path.startswith("/protegido/"):                      # a source that wants its Referer
+                    vistos.append((self.headers.get("Referer"), self.headers.get("User-Agent")))
+                    if self.headers.get("Referer") != "https://fonte.example/":
+                        self.send_response(403)
+                        self.send_header("Content-Length", "0")
+                        self.end_headers()
+                        return
+                    m = re.match(r"bytes=(\d+)-(\d*)", self.headers.get("Range") or "")
+                    ini, fim = (int(m.group(1)), int(m.group(2)) if m.group(2) else len(mp4) - 1) if m else (0, len(mp4) - 1)
+                    self.send_response(206 if m else 200)
+                    self.send_header("Content-Type", "video/mp4")
+                    self.send_header("Content-Length", str(fim - ini + 1))
+                    if m:
+                        self.send_header("Content-Range", f"bytes {ini}-{fim}/{len(mp4)}")
+                    self.end_headers()
+                    self.wfile.write(mp4[ini:fim + 1])
+                    return
                 if self.path.startswith("/Videos/r/stream.mkv"):           # the server redirects to the file host
                     self.send_response(302)
                     self.send_header("Location", f"http://127.0.0.1:{P['midia']}/arquivo/t.mkv?tok=x")
@@ -86,7 +108,7 @@ def main():
         srv = http.server.ThreadingHTTPServer(("127.0.0.1", P["midia"]), Midia)
         threading.Thread(target=srv.serve_forever, daemon=True).start()
         env = dict(os.environ, DNS="0", PORTA_HTTP=str(P["http"]), PORTA_HTTPS=str(P["https"]), PORTA_CELULAR=str(P["celular"]),
-                   PORTA_JFWEB=str(P["jfweb"]), PYTHONDONTWRITEBYTECODE="1")
+                   PORTA_JFWEB=str(P["jfweb"]), PYTHONDONTWRITEBYTECODE="1", VIDEO_LOCAL="1")
         env.pop("INVOCATION_ID", None)
         portal = subprocess.Popen([sys.executable, str(RAIZ / "tools" / "portal.py")], cwd=RAIZ, env=env,
                                   stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
@@ -167,6 +189,26 @@ def main():
             ok(st == 200 and corpo == b"" and h.get("Content-Length") == str(len(orig)), f"HEAD ({st} {h.get('Content-Length')})")
             ok(pedir(-1, u="http://127.0.0.1:1/etc/passwd")[0] == 400 and pedir(-1, u="file:///etc/passwd")[0] == 400,
                "URL que não é de vídeo Jellyfin recusada")
+
+            def nuvio(u, h=None, faixa=None):                          # Nuvio's /openrange/video, redirects not followed
+                q = urllib.parse.urlencode(dict({"u": u}, **({"h": json.dumps(h)} if h else {})))
+                c = http.client.HTTPConnection("127.0.0.1", P["http"], timeout=20)
+                c.request("GET", f"/openrange/video?{q}", headers=dict({"Host": "nuviotv.apps.openrange.lan",
+                                                                      "User-Agent": "TVTeste/56"}, **({"Range": faixa} if faixa else {})))
+                r = c.getresponse()
+                out = r.status, r.getheader("Location"), r.read()
+                c.close()
+                return out
+            prot = f"http://127.0.0.1:{P['midia']}/protegido/v.mp4?tok=x"
+            st, loc, _ = nuvio(prot)
+            ok(st == 302 and loc == prot, f"origem que recusa o PC (403): a TV vai direto em vez de erro ({st} {loc})")
+            vistos.clear()
+            st, loc, corpo = nuvio(prot + "&b=1", {"Referer": "https://fonte.example/", "Host": "x", "X-Ruim": "a\r\nb"})
+            ok(st == 200 and corpo == mp4, f"fonte que pede Referer: o PC o envia e serve o arquivo, sem redirecionar ({st} {len(corpo)})")
+            ok(vistos and all(v == ("https://fonte.example/", "TVTeste/56") for v in vistos),
+               f"o PC pede com o Referer da fonte e o User-Agent da TV ({vistos[:2]})")
+            st, loc, parte = nuvio(prot + "&b=1", {"Referer": "https://fonte.example/"}, "bytes=70000-80000")
+            ok(st == 206 and parte == mp4[70000:80001], f"fonte com cabeçalhos: Range ({st} {len(parte)})")
             log = (RAIZ / "logs" / "portal.log").read_text(errors="replace")[-20000:]
             ok("segredo" not in log, "o token da URL não vai para o portal.log")
         finally:

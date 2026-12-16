@@ -564,7 +564,8 @@
     diagnostico, reiniciar, 'teste-dns': testeDns, 'salvar-tv-ip': salvarTvIp, 'novo-app': () => editar(null),
     'salvar-app': salvarApp, 'cancelar-app': () => $('#editor').classList.remove('visivel'), 'remover-icone': removerIcone,
     'salvar-rede': salvarRede, 'adicionar-repo': adicionarRepo, 'verificar-atualizacoes': () => acaoAtu('verificar'),
-    'instalar-nuvio': () => { $('#repo-url').value = 'https://github.com/NuvioMedia/NuvioTVSmart'; return adicionarRepo(); }, 'log-limpar': () => { log.linhas = []; desenharLog(); },
+    'instalar-nuvio': () => { $('#repo-url').value = 'https://github.com/NuvioMedia/NuvioTVSmart'; return adicionarRepo(); },
+    'instalar-saimo': () => { $('#repo-url').value = 'https://github.com/SaimoTV/saimo-downloads'; return adicionarRepo(); }, 'log-limpar': () => { log.linhas = []; desenharLog(); },
   };
   document.addEventListener('click', (ev) => {
     const b = ev.target.closest('[data-acao]');

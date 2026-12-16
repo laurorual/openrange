@@ -91,6 +91,8 @@ TARBALLS = {}
 COMMITS = {}
 # fake api.github.com for tools/nuvio.py: /repos/NuvioMedia/NuvioTVSmart/releases/latest → NUVIO["release"], /dl/<file> → NUVIO["wgt"]
 NUVIO = {}
+# the same for tools/saimo.py: /repos/SaimoTV/saimo-downloads/releases/latest → SAIMO["release"], /dl/s.wgt → SAIMO["wgt"]
+SAIMO = {}
 
 
 def tarball(arquivos, topo="repo-HEAD", commit=None):
@@ -115,6 +117,10 @@ class GitHubFalso(http.server.BaseHTTPRequestHandler):
         partes = self.path.strip("/").split("/")
         if self.path == "/repos/NuvioMedia/NuvioTVSmart/releases/latest" and "release" in NUVIO:
             return self._enviar(json.dumps(NUVIO["release"]).encode(), "application/json")
+        if self.path == "/repos/SaimoTV/saimo-downloads/releases/latest" and "release" in SAIMO:
+            return self._enviar(json.dumps(SAIMO["release"]).encode(), "application/json")
+        if self.path == "/dl/s.wgt" and "wgt" in SAIMO:
+            return self._enviar(SAIMO["wgt"], "application/octet-stream")
         if self.path.startswith("/dl/") and "wgt" in NUVIO:
             return self._enviar(NUVIO["wgt"], "application/octet-stream")
         if len(partes) == 5 and partes[0] == "repos" and partes[3] == "commits" and tuple(partes[1:3]) in COMMITS:
@@ -146,6 +152,7 @@ def main():
         env.update(OFFLINE="1", DNS="1", DNS_PORTA=str(PORTAS["dns"]), DNS_ENDERECO="127.0.0.1", PORTA_HTTP=str(PORTAS["http"]),
                    PORTA_HTTPS=str(PORTAS["https"]), PORTA_CELULAR=str(PORTAS["celular"]), PORTA_JFWEB=str(PORTAS["jfweb"]), PYTHONDONTWRITEBYTECODE="1",
                    OPENRANGE_REPOS_BASE=f"http://127.0.0.1:{PORTAS['github']}", OPENRANGE_NUVIO_API=f"http://127.0.0.1:{PORTAS['github']}",
+                   OPENRANGE_SAIMO_API=f"http://127.0.0.1:{PORTAS['github']}",
                    OPENRANGE_GITHUB_API=f"http://127.0.0.1:{PORTAS['github']}", OPENRANGE_ATUALIZACOES_ESPERA="0.3")
         saida = open(tmp / "portal.out", "w")
         proc = subprocess.Popen([sys.executable, str(tmp / "tools" / "portal.py")], cwd=tmp, env=env, stdout=saida, stderr=subprocess.STDOUT)
@@ -366,6 +373,7 @@ def testes_repos(tmp, painel):
            and not (tmp / "apps-repos" / ".anterior-teste-apps").exists() and not d.get("repos"), f"repos: remover ({st})")
     print("## repositórios ok (GitHub falso: instalar, host próprio, DNS, ocultar, atualizar mantendo escolhas, remover)")
     testes_nuvio(tmp)
+    testes_saimo(tmp)
 
 
 def testes_atualizacoes(tmp, manifesto):
@@ -528,6 +536,48 @@ def testes_nuvio(tmp):
     st, d = pedir("POST", "/painel/api/repos/nuviotv/remover")
     checar(st == 200 and not pasta.exists() and not any(a.get("repo") for a in d.get("apps", [])), f"nuvio: remover ({st})")
     print("## Nuvio TV ok (release .wgt com SHA-256, sem partes Tizen, camada OpenRange por cima, atualizar, remover)")
+
+
+def testes_saimo(tmp):
+    """The official SaimoTV: its Samsung package (.wgt) checked against GitHub's SHA-256, served at
+    saimotv.apps.openrange.lan with OpenRange's index.html and platform layer (www/saimo/), and its saimo-tv.js
+    corrected on the way out."""
+    js = (b'X.isWebOS?(console.info("[SaimoTV] Usando player acelerado LG webOS"),1):2;'
+          b'console.log("[SaimoTV] Sair do app (Simulador)");')
+
+    def wgt(bundle):
+        b = io.BytesIO()
+        with zipfile.ZipFile(b, "w") as z:
+            for nome, dados in {"index.html": b'<body><div id="app"><video id="tv-video"></video><div id="tv-screens-container"></div></div>',
+                                "config.xml": b"<widget/>", "author-signature.xml": b"x", "signature1.xml": b"x",
+                                "saimo-tv.js": bundle, "icon.png": b"\x89PNG"}.items():
+                z.writestr(nome, dados)
+        return b.getvalue()
+
+    pacote = wgt(js)
+    SAIMO["wgt"] = pacote
+    SAIMO["release"] = {"tag_name": "v3.9.0", "assets": [
+        {"name": "SaimoTV-Android.apk", "browser_download_url": "http://127.0.0.1:1/errado"},
+        {"name": "SaimoTV-Samsung.wgt", "browser_download_url": f"http://127.0.0.1:{PORTAS['github']}/dl/s.wgt",
+         "digest": "sha256:" + hashlib.sha256(pacote).hexdigest()}]}
+    host = "saimotv.apps.openrange.lan"
+    st, d = pedir("POST", "/painel/api/repos", {"url": "https://github.com/SaimoTV/saimo-downloads"})
+    app = next((a for a in d.get("apps", []) if a.get("repo") == "saimotv"), {})
+    checar(st == 200 and app.get("url") == f"http://{host}/" and app.get("icone_proprio")
+           and any(r.get("nome") == "SaimoTV v3.9.0 (oficial)" for r in d.get("repos", [])), f"saimo: instalar ({st} {str(d)[:300]})")
+    pasta = tmp / "apps-repos" / "saimotv"
+    checar(not any((pasta / f).exists() for f in ("config.xml", "author-signature.xml")) and (pasta / "saimo-tv.js").exists(),
+           "saimo: assinaturas do Tizen deviam ficar de fora")
+    st, corpo, _ = pedir_host(host, "/")
+    checar(st == 200 and b"openrange/plataforma.js" in corpo and b"/lib/controle.js" in corpo and b"{PC_IP}" not in corpo
+           and b"saimo-tv.js" in corpo, f"saimo: index.html do OpenRange com IP/fuso ({st} {corpo[:120]!r})")
+    st, corpo, _ = pedir_host(host, "/saimo-tv.js")
+    checar(st == 200 and b"window.__OPENRANGE__)?(console.info" in corpo and b"window.close()" in corpo,
+           f"saimo: saimo-tv.js corrigido (player nativo, sair → launcher) ({corpo[:160]!r})")
+    checar(pedir_host(host, "/openrange/plataforma.js")[0] == 200 and pedir_host(host, "/config.xml")[0] == 404, "saimo: camada/plataforma")
+    st, d = pedir("POST", "/painel/api/repos/saimotv/remover")
+    checar(st == 200 and not pasta.exists() and not any(a.get("repo") for a in d.get("apps", [])), f"saimo: remover ({st})")
+    print("## SaimoTV ok (pacote Samsung .wgt com SHA-256, index.html e camada do OpenRange, saimo-tv.js corrigido, remover)")
 
 
 if __name__ == "__main__":

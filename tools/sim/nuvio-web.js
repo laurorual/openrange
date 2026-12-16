@@ -22,6 +22,8 @@ async function pg(expr) {                                         // inside inde
     }
   }
 }
+// FOTOS=dir: screenshots of the main screens (home, detail, stream list) for a visual check of a new Nuvio release
+const foto = async (nome) => { if (process.env.FOTOS) await c.foto(path.join(process.env.FOTOS, nome + '.png')); };
 const ok = (cond, msg) => { console.log((cond ? '  ok  ' : '  ERRO ') + msg); if (!cond) falhas++; };
 async function ateQue(fn, ms, passo) {
   const fim = Date.now() + (ms || 15000);
@@ -149,6 +151,9 @@ function addon() {
     let foco = await chegarNaHome();
     ok(/^[^!]*(home-content-card|home-poster-card)/.test(foco), 'home com pôsteres (' + foco + ')');
     ok(await pg('!document.querySelector(".app-update-dialog")'), 'sem o aviso "App Update" do Nuvio (o painel do OpenRange atualiza)');
+    ok(await pg('localStorage.getItem("nuvio.debug.forceTvTier") === "constrained" && !performance.getEntriesByType("resource").some(function(e){return /lottie|splash\\.json/.test(e.name)})'),
+       'abertura do Nuvio 1.6+ com o ícone parado (sem a animação Lottie)');
+    await foto('home');
     if (process.env.PERFIL) { await espera(8000); console.log(await pg(PERFIL)); }
     // remote control from this PC (tools/tvctl.py → portal → the page's long poll): JS and key presses run in the page
     const ctl = (...a) => { try { return JSON.parse(execFileSync('python3', [path.join(RAIZ, 'tools/tvctl.py'), ...a],
@@ -164,16 +169,19 @@ function addon() {
     ok(await pg('performance.getEntriesByType("resource").every(function(e){return !/jsdelivr|unpkg|cdnjs/.test(e.name)})'), 'nada baixado de CDN');
     const off = new Date().getTimezoneOffset();
     ok(await pg('new Date().getTimezoneOffset()') === off, 'relógio da página (UTC) no fuso do PC (' + off + ')');
-    // CSS grid (Chrome 57) → flexbox + openrange/grade.js: a search header (compass, mic, field) side by side
-    await pg(`(function(){var h=document.createElement('div'); h.className='search-header'; h.id='or-teste-grade';
-      h.innerHTML='<i></i><i></i><input>'; [].forEach.call(h.children,function(e){e.style.height='40px'}); document.body.appendChild(h); window.__orGrade();
-      return 1})()`);
+    // CSS grid (Chrome 57): Nuvio's own no-css-grid fallback (every grid since 1.6.0) or our flexbox + grade.js.
+    // The search header (compass, mic, field, Nuvio's markup): the three apart, inside the screen, the field wide.
+    await pg(`(function(){var h=document.createElement('section'); h.className='search-header'; h.id='or-teste-grade';
+      h.innerHTML='<button class="search-discover-btn focusable"></button><button class="search-voice-btn focusable"></button><input class="search-input-field focusable">';
+      document.body.appendChild(h); window.__orGrade(); return 1})()`);
     await espera(400);              // performance-constrained: Nuvio gives every element a .14s transition
     const grade = await pg(`(function(){var h=document.getElementById('or-teste-grade');
-      var r=[].map.call(h.children,function(e){var b=e.getBoundingClientRect(); return [Math.round(b.left),Math.round(b.top),Math.round(b.width)]});
+      var r=[].map.call(h.children,function(e){var b=e.getBoundingClientRect(); return [Math.round(b.left),Math.round(b.top),Math.round(b.width),Math.round(b.height)]});
       h.parentNode.removeChild(h); return JSON.stringify(r)})()`);
     const g = JSON.parse(grade);
-    ok(g[0][1] === g[2][1] && g[0][0] < g[1][0] && g[1][0] < g[2][0] && g[2][2] > 800, 'CSS grid do Nuvio vira flexbox com colunas (cabeçalho da busca: ' + grade + ')');
+    const apart = (a, b) => a[0] + a[2] <= b[0] || b[0] + b[2] <= a[0] || a[1] + a[3] <= b[1] || b[1] + b[3] <= a[1];
+    ok(g.length === 3 && apart(g[0], g[1]) && apart(g[0], g[2]) && apart(g[1], g[2]) && g.every(r => r[2] > 0 && r[0] >= 0 && r[0] + r[2] <= 1920)
+       && g[2][2] > 800, 'CSS grid do Nuvio sem grid do navegador: itens lado a lado ou quebrados, sem sobrepor (cabeçalho da busca: ' + grade + ')');
     const trailer = await pg(`(function(){var p=JSON.parse(localStorage.getItem('playerSettings')||'null');
       return p ? JSON.stringify(Object.keys(p.profiles||{}).map(function(k){return p.profiles[k].trailerAutoplay})) : 'nada'})()`);
     ok(/false/.test(trailer) && !/true/.test(trailer), 'trailers automáticos desligados nos ajustes do Nuvio (' + trailer + ')');
@@ -214,9 +222,11 @@ function addon() {
         localStorage.setItem('installedAddonUrls', JSON.stringify(o)); location.reload(); return true})()`);
       foco = await chegarNaHome();
       await c.tecla(13, 'Enter'); await espera(6000);                                   // card → detail (Play focused)
+      await foto('detalhes');
       await c.tecla(13, 'Enter');                                                       // Play → stream list
       foco = await ateQue(async () => { const f = await pg(FOCO); return /stream-route-card/.test(f) && f; }, 20000);
       ok(/OpenRange VP9 \d+/.test(foco || ''), 'lista de streams com o addon de teste (' + foco + ')');
+      await foto('fontes');
       if (process.env.DEPURAR) await pg(`(function(){var t0=performance.now(); window.__orTraco=[]; var ant='';
         var t=setInterval(function(){var f=document.activeElement; var s=(f===document.body?'BODY':String(f.className).split(' ')[0])+' cards='+document.querySelectorAll('.stream-route-card').length+' virt='+!!document.querySelector('[data-stream-virtual-window]')+' marcados='+document.querySelectorAll('.stream-route-list .focused').length;
           if(s!==ant){__orTraco.push(Math.round(performance.now()-t0)+' '+s); ant=s;} if(performance.now()-t0>7000) clearInterval(t);},50); return 1})()`);

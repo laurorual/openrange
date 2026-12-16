@@ -19,93 +19,22 @@ subtitles, profiles, plugins…) with a thin platform layer for this TV:
   python3 tools/nuvio.py instalar        (also: python3 tools/repos.py adicionar https://github.com/NuvioMedia/NuvioTVSmart)
 OPENRANGE_NUVIO_API=http://127.0.0.1:PORT → release JSON + package from there (simulation gate).
 """
-import hashlib
-import io
-import json
-import os
 import re
-import shutil
 import sys
-import tempfile
-import time
-import urllib.error
-import urllib.request
-import zipfile
-from pathlib import Path, PurePosixPath
+from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import repos  # noqa: E402
+from pacote_tv import FORA_TIZEN, Pacote  # noqa: E402
 
-SLUG = "nuviotv"
-REPO = "NuvioMedia/NuvioTVSmart"
-URL_REPO = f"https://github.com/{REPO}"
-API = os.environ.get("OPENRANGE_NUVIO_API", "https://api.github.com")
-RE_PACOTE = re.compile(r"^NuvioTV-Tizen-[\w.-]+\.wgt$")
+PACOTE = Pacote("nuviotv", "NuvioMedia/NuvioTVSmart", "Nuvio TV", re.compile(r"^NuvioTV-Tizen-[\w.-]+\.wgt$"),
+                exigidos=("app.bundle.js", "nuvio.env.js"), cor="#0d0d0d", api_env="OPENRANGE_NUVIO_API",
+                descricao="Nuvio TV {versao} (app oficial, GPL-3.0): addons Stremio, conta e sincronização Nuvio, Trakt.",
+                fora=FORA_TIZEN + ("main.js", "services/"))      # main.js and its services need the Tizen runtime
+SLUG, REPO, URL_REPO, NOME = PACOTE.slug, PACOTE.repo, PACOTE.url_repo, PACOTE.nome
 SOBREPOSICAO = repos.RAIZ / "www" / "nuvio"
-# Tizen-only parts of the package: our index.html replaces theirs; the services need the Tizen runtime
-FORA = ("index.html", "main.js", "config.xml", "services/", "author-signature.xml", "signature")
-MAX_PACOTE = 80 * 1024 * 1024
-MAX_EXTRAIDO = 300 * 1024 * 1024
-
-
-def _json(url):
-    req = urllib.request.Request(url, headers={"User-Agent": "OpenRange", "Accept": "application/vnd.github+json"})
-    try:
-        with urllib.request.urlopen(req, timeout=30) as r:
-            return json.loads(r.read())
-    except urllib.error.HTTPError as e:
-        raise repos.Erro(f"o GitHub respondeu {e.code} ao procurar o último Nuvio TV") from None
-    except (urllib.error.URLError, OSError, ValueError) as e:
-        raise repos.Erro(f"não consegui consultar o GitHub: {getattr(e, 'reason', e)}") from None
-
-
-def ultimo_release():
-    """(version, asset url, sha256 or '') of the latest release's Tizen package."""
-    rel = _json(f"{API}/repos/{REPO}/releases/latest")
-    for a in rel.get("assets", []):
-        if RE_PACOTE.match(a.get("name", "")):
-            digest = str(a.get("digest") or "")
-            return str(rel.get("tag_name", "?")), a["browser_download_url"], digest[7:] if digest.startswith("sha256:") else ""
-    raise repos.Erro("o último release do Nuvio TV não tem o pacote Tizen (.wgt)")
-
-
-def baixar(url, sha256):
-    req = urllib.request.Request(url, headers={"User-Agent": "OpenRange"})
-    try:
-        with urllib.request.urlopen(req, timeout=120) as r:
-            dados = r.read(MAX_PACOTE + 1)
-    except (urllib.error.URLError, OSError) as e:
-        raise repos.Erro(f"não consegui baixar o Nuvio TV: {getattr(e, 'reason', e)}") from None
-    if len(dados) > MAX_PACOTE:
-        raise repos.Erro("pacote do Nuvio TV grande demais")
-    if sha256 and hashlib.sha256(dados).hexdigest() != sha256.lower():
-        raise repos.Erro("o pacote baixado não confere com o SHA-256 publicado no GitHub")
-    return dados
-
-
-def extrair(dados, destino):
-    try:
-        z = zipfile.ZipFile(io.BytesIO(dados))
-    except zipfile.BadZipFile:
-        raise repos.Erro("o pacote do Nuvio TV não é um zip válido") from None
-    total = 0
-    with z:
-        for info in z.infolist():
-            nome = info.filename
-            partes = PurePosixPath(nome).parts
-            if info.is_dir() or not partes or nome.startswith(FORA) or nome in FORA:
-                continue
-            if nome.startswith("/") or any(p in ("..", "") for p in partes) or (info.external_attr >> 16) & 0o170000 == 0o120000:
-                raise repos.Erro("o pacote do Nuvio TV tem caminhos inválidos")
-            total += info.file_size
-            if total > MAX_EXTRAIDO:
-                raise repos.Erro("pacote do Nuvio TV grande demais ao descompactar")
-            alvo = destino.joinpath(*partes)
-            alvo.parent.mkdir(parents=True, exist_ok=True)
-            with z.open(info) as f, open(alvo, "wb") as saida:
-                shutil.copyfileobj(f, saida)
-    if not (destino / "app.bundle.js").is_file() or not (destino / "nuvio.env.js").is_file():
-        raise repos.Erro("o pacote do Nuvio TV não tem app.bundle.js/nuvio.env.js (formato mudou?)")
+ultimo_release, baixar, extrair, manifesto, instalar = (PACOTE.ultimo_release, PACOTE.baixar, PACOTE.extrair,
+                                                         PACOTE.manifesto, PACOTE.instalar)
 
 
 # --- CSS grid for Chromium 56 ---------------------------------------------------------------------------------
@@ -219,6 +148,12 @@ CORRECOES_JS = [
      re.compile(r'(async function [\w$]+\(([\w$]+),[\w$]+=\{\}\)\{)(?=let [\w$]+=String\(\2\|\|""\)\.trim\(\),[\w$]+;'
                 r'try\{[\w$]+=new URL\([\w$]+\)\}catch\([\w$]+\)\{return null\}return [\w$]+\.protocol!=="http:")'),
      r'\1if(window.__orHash){let __orH=await window.__orHash(\2);if(__orH)return __orH}'),
+    # - Request headers: an addon stream can ask for headers (behaviorHints.proxyHeaders: Referer, Origin, a
+    #   User-Agent…). Tizen/webOS hand them to AVPlay or Nuvio's local proxy service; on platform "browser" they were
+    #   dropped and such sources answered 403 (TV 2026-12-14). plataforma.js reads them here and the PC sends them.
+    ("cabeçalhos pedidos pela fonte em window.__orCab (o PC os envia à origem)",
+     re.compile(r'this\.currentPlaybackUrl=([\w$]+),this\.currentPlaybackHeaders=([\w$]+)\(\{\},([\w$]+)\|\|\{\}\)'),
+     r'\g<0>,window.__orCab={u:\1,h:this.currentPlaybackHeaders}'),
     ("a tela de fontes do Nuvio em window.__orStream (guarda de foco e diagnóstico)",
      re.compile(r'syncStreamVirtualization\(([\w$]+)=null,\{force:([\w$]+)=!1\}=\{\}\)\{'),
      r'syncStreamVirtualization(\1=null,{force:\2=!1}={}){window.__orStream=this;'),
@@ -227,57 +162,21 @@ CORRECOES_JS = [
      r'let \1=this.focusedElement,\2=\1&&\3.contains(\1)?String(((\4=\1.dataset)==null?void 0:\4.cardAction)||"play")'
      r':(this.focusState&&this.focusState.zone==="card"?String(this.focusState.action||"play"):"")'),
 ]
-_js_cache = {}
 
 
 def js_tv(caminho, log=print):
     """Nuvio's app.bundle.js with CORRECOES_JS applied (cached by mtime); a fix that no longer matches is logged."""
-    st = caminho.stat()
-    chave = (str(caminho), st.st_mtime_ns, st.st_size)
-    if chave not in _js_cache:
-        texto = caminho.read_text(encoding="utf-8", errors="surrogateescape")
-        for nome, rx, novo in CORRECOES_JS:
-            texto, n = rx.subn(novo, texto, count=1)
-            if not n:
-                log(f"AVISO Nuvio: correção não aplicada (o Nuvio mudou?): {nome}")
-        _js_cache.clear()
-        _js_cache[chave] = texto.encode("utf-8", errors="surrogateescape")
-    return _js_cache[chave]
+    return PACOTE.corrigido(caminho, CORRECOES_JS, log)
 
 
-def manifesto(versao):
-    return {"name": "Nuvio TV", "apps": [{
-        "id": SLUG, "name": "Nuvio TV", "folder": ".", "color": "#0d0d0d", "icon": "icon.png",
-        "description": f"Nuvio TV {versao} (app oficial, GPL-3.0): addons Stremio, conta e sincronização Nuvio, Trakt."}]}
-
-
-def instalar(log=print):
-    """Downloads and installs the latest release; the installed one is kept for rollback (repos.instalar_pasta)."""
-    versao, url, sha = ultimo_release()
-    dados = baixar(url, sha)
-    with repos._trava:
-        repos.PASTA.mkdir(parents=True, exist_ok=True)
-        tmp = Path(tempfile.mkdtemp(prefix=f".{SLUG}-", dir=repos.PASTA))
-        try:
-            extrair(dados, tmp)
-            (tmp / "openrange-versao.txt").write_text(versao + "\n")
-            reg = {"slug": SLUG, "url": URL_REPO, "nome": f"Nuvio TV {versao} (oficial)", "versao": versao,
-                   "atualizado": int(time.time())}
-            n, at, rem = repos.instalar_pasta(SLUG, tmp, manifesto(versao), reg)
-        except BaseException:
-            shutil.rmtree(tmp, ignore_errors=True)
-            raise
-    log(f"nuvio: Nuvio TV {versao} instalado ({len(dados) // 1024} KB, sha256 {'conferido' if sha else 'não publicado'})")
-    return {"slug": SLUG, "versao": versao, "novos": n, "atualizados": at, "removidos": rem}
+def servir(alvo, log=print):
+    """The bytes to serve for a file of the installed app, when OpenRange changes it (else None): portal.py."""
+    if alvo.suffix == ".css":
+        return css_tv(alvo)                   # grids for Chromium 56
+    if alvo.name == "app.bundle.js":
+        return js_tv(alvo, log)               # bug fixes (CORRECOES_JS)
+    return None
 
 
 if __name__ == "__main__":
-    if sys.argv[1:] == ["instalar"]:
-        try:
-            print(instalar())
-        except repos.Erro as e:
-            print(f"ERRO: {e}", file=sys.stderr)
-            sys.exit(1)
-    else:
-        print(__doc__)
-        sys.exit(2)
+    PACOTE.main(sys.argv[1:])

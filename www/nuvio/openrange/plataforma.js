@@ -39,24 +39,48 @@
     console.error = function () {
       try {
         var a = arguments[0];
-        enviar('log', 'console.error: ' + (a && a.stack ? a.stack : Array.prototype.map.call(arguments, String).join(' ')));
+        enviar('log', 'console.error: ' + (a && a.stack ? a.stack : Array.prototype.map.call(arguments, texto).join(' ')));
       } catch (e) {}
       return errOriginal.apply(console, arguments);
     };
+  }
+  // an object (Nuvio's "Video error:" details) as JSON, URLs without their query (tokens), long strings cut
+  function texto(v) {
+    if (!v || typeof v !== 'object') return String(v);
+    try {
+      return JSON.stringify(v, function (k, x) {
+        return typeof x === 'string' ? x.replace(/(https?:\/\/[^?#\s"]*)[?#][^\s"]*/g, '$1?…').slice(0, 160) : x;
+      });
+    } catch (e) { return String(v); }
   }
   // --- videos through the PC (the TV's own subtitles) ----------------------------------------------------------
   // The TV's native player draws a MKV's embedded default subtitle by itself, under Nuvio's own (the user saw both).
   // Video files from addons are loaded through the PC (/openrange/video, tools/mkvfiltro.py), which hides the file's
   // subtitle tracks byte for byte, or just redirects when there is nothing to hide. Nuvio still reads its own URL back
-  // from src/currentSrc. HLS/DASH playlists and plain MP4 go direct.
-  var VIA = '/openrange/video?u=', vistos = {};
+  // from src/currentSrc. HLS/DASH playlists go direct, and so does plain MP4 unless its source asks for request
+  // headers: an addon stream may name some (behaviorHints.proxyHeaders: Referer, Origin…), which Tizen/webOS send
+  // through AVPlay or a local service; a <video> can't, so the PC sends them (h=; Nuvio's play() leaves them in
+  // window.__orCab, patch in tools/nuvio.py). The PC also sends the TV's User-Agent. TV 2026-12-14: two sources
+  // answered 403 to the PC.
+  var VIA = '/openrange/video?u=', vistos = {}, cabs = {};
+  function cabDe(url) {              // '&h=…' for a source that asked for headers, '' otherwise
+    var c = w.__orCab;
+    if (c && c.u === url && c.h && cabs[url] === undefined) {
+      var h = {}, n = [];
+      for (var k in c.h) if (String(k).trim() && c.h[k] != null && String(c.h[k]).trim()) { h[k] = String(c.h[k]); n.push(k); }
+      cabs[url] = n.length ? '&h=' + encodeURIComponent(JSON.stringify(h)) : '';
+      if (n.length) enviar('log', 'a fonte pede cabeçalhos (' + n.join(', ') + '): o PC os envia');
+    }
+    return cabs[url] || '';
+  }
   function viaPc(url, tipo) {
     if (typeof url !== 'string' || !/^https?:\/\//i.test(url) || /mpegurl|dash/i.test(tipo || '')) return '';
-    var a = document.createElement('a');
+    var a = document.createElement('a'), cab = cabDe(url);
     a.href = url;
-    if (a.host === location.host || /\.(m3u8|mpd|ts|mp4|m4v|mov|mp3|aac|m4a)$/i.test(a.pathname)) return '';
+    if (a.host === location.host || /\.(m3u8|mpd)$/i.test(a.pathname)) return '';
+    if (!cab && /\.(ts|mp4|m4v|mov|mp3|aac|m4a)$/i.test(a.pathname)) return '';
     if (!vistos[a.host]) { vistos[a.host] = 1; enviar('log', 'vídeo pelo PC (legendas do arquivo ocultas): ' + a.host); }
-    return location.protocol + '//' + location.host + VIA + encodeURIComponent(url);
+    return location.protocol + '//' + location.host + VIA + encodeURIComponent(url) + cab;
   }
   function original(url) {           // the addon's URL (fully encoded in ours, so the first & ends it: &aud=…)
     if (typeof url === 'string' && convertidos[url.split('?')[0]]) return convertidos[url.split('?')[0]];
@@ -66,13 +90,14 @@
   // A file this TV can't play (AV1, 4K, HDR, DTS…) is converted by the PC into HLS (tools/conversao.py), when that
   // is on in the control panel. The TV's player takes HLS only from a URL with "m3u8" in it (2026-12-04: a redirect
   // from our URL to the playlist failed), so the PC is asked before the src is set — synchronously, as src is a
-  // setter; the PC answers within 5 s whatever happens. Nuvio still reads the addon's URL back (convertidos).
+  // setter; the PC answers within 9 s whatever happens. Nuvio still reads the addon's URL back (convertidos).
   var convertidos = {};
   function destino(url, aud) {
-    var pc = location.protocol + '//' + location.host + VIA + encodeURIComponent(url) + (aud >= 0 ? '&aud=' + aud : '');
+    var cab = cabDe(url);
+    var pc = location.protocol + '//' + location.host + VIA + encodeURIComponent(url) + (aud >= 0 ? '&aud=' + aud : '') + cab;
     try {
       var x = new XMLHttpRequest(), t0 = Date.now();
-      x.open('GET', LEG + 'decidir?u=' + encodeURIComponent(url) + (aud >= 0 ? '&aud=' + aud : ''), false);
+      x.open('GET', LEG + 'decidir?u=' + encodeURIComponent(url) + (aud >= 0 ? '&aud=' + aud : '') + cab, false);
       x.send();
       var r = x.status === 200 ? JSON.parse(x.responseText) : {};
       if (r && r.hls) {
@@ -370,7 +395,7 @@
     return new Promise(function (ok) {
       if (!/^https?:\/\//i.test(url || '')) return ok(null);
       var x = new XMLHttpRequest(), t0 = Date.now();
-      x.open('GET', LEG + 'hash?u=' + encodeURIComponent(url), true);
+      x.open('GET', LEG + 'hash?u=' + encodeURIComponent(url) + cabDe(url), true);
       x.timeout = 7000;
       x.onload = function () {
         var r = null;
@@ -450,6 +475,12 @@
       return a.length ? tirar.apply(this, a) : undefined;
     };
   }
+  // Nuvio 1.6.0's startup splash plays a Lottie SVG animation while its 4 MB bundle is parsed. Its boot-guard.js
+  // shows the still icon instead ("static") on engines below its modern bundle and on TVs its frame-pace watcher
+  // found slow — a watcher that never runs on platform "browser". On this TV the animation would compete with the
+  // bundle for the one slow core: the still icon, through Nuvio's own debug key (on platform "browser" it is read
+  // only by boot-guard.js). Nuvio's "Startup Splash" setting still turns the splash off.
+  try { if (!localStorage.getItem('nuvio.debug.forceTvTier')) localStorage.setItem('nuvio.debug.forceTvTier', 'constrained'); } catch (e) {}
   function forcar(el) { for (var k in FORCADAS) el.classList.add(k); }
   forcar(document.documentElement);
   document.addEventListener('DOMContentLoaded', function () { forcar(document.body); });
@@ -873,10 +904,11 @@
   };
 
   // --- time zone ----------------------------------------------------------------------------------------------
-  // Only when the engine believes it is in UTC while the PC is not (the TV): local getters and locale formatting
+  // Only when the engine's offset differs from the PC's (the TV: UTC, or Brasília with its stale DST rules, -02 in
+  // Nov–Feb): local getters and locale formatting
   // read a timestamp shifted by the PC's offset, as UTC. Timestamps (getTime, Date.now) stay true.
   var fuso = +cfg.fuso || 0;
-  if (fuso && new Date().getTimezoneOffset() === 0) {
+  if (new Date().getTimezoneOffset() !== -fuso) {
     var P = Date.prototype, desloc = fuso * 60000;
     var mapa = { getHours: 'getUTCHours', getMinutes: 'getUTCMinutes', getSeconds: 'getUTCSeconds', getDate: 'getUTCDate',
                  getDay: 'getUTCDay', getMonth: 'getUTCMonth', getFullYear: 'getUTCFullYear', getMilliseconds: 'getUTCMilliseconds' };

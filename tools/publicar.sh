@@ -6,6 +6,12 @@
 #   tools/publicar.sh [-m "message"]   sync HEAD into cache/publico (a clone of the public repo), scan, commit, push
 #   tools/publicar.sh --checar         only scan a temp snapshot of the working tree (gate: tools/sim/rodar.sh)
 #   tools/publicar.sh --tar FILE       working-tree snapshot as a GitHub-like tarball (openrange-main/…), for tests
+#   tools/publicar.sh --impressao      print the code fingerprint the gate seal uses (fails if code is uncommitted)
+#   tools/publicar.sh --selo           only check the gate seal (cache/portao-ok, written by `rodar.sh tudo`)
+#   tools/publicar.sh --sem-portao …   publish without the seal: only for an urgent fix the user asked for
+#
+# Publishing needs the gate seal: `tools/sim/rodar.sh tudo` passed on this exact code (docs/notes/*.md may differ).
+# config/apps-proprios.json is the user's local app list: its uncommitted changes are ignored (HEAD is published).
 #
 # Excluded: notes/ (agent journal and recon archive), CLAUDE.md, .claude/, docs/s20-root.md (personal plan).
 # Scan: fails on MAC addresses, e-mails, home paths, the local user name, NetRange portal/device ids, keys/tokens.
@@ -17,13 +23,17 @@ EXCLUIR=(notes CLAUDE.md .claude docs/s20-root.md)
 REMOTO=git@github.com:laurorual/openrange.git
 PUB="$RAIZ/cache/publico"
 
-MODO=publicar; MSG=""; TAR=""
+MODO=publicar; MSG=""; TAR=""; SEM_PORTAO=0
+SELO="$RAIZ/cache/portao-ok"
 while (( $# )); do
   case "$1" in
     --checar) MODO=checar ;;
     --tar) MODO=tar; TAR="$(realpath -m "${2:?--tar FILE}")"; shift ;;
+    --impressao) MODO=impressao ;;
+    --selo) MODO=selo ;;
+    --sem-portao) SEM_PORTAO=1 ;;
     -m) MSG="${2:?-m MENSAGEM}"; shift ;;
-    *) echo "uso: $0 [-m MENSAGEM] | --checar | --tar ARQUIVO" >&2; exit 2 ;;
+    *) echo "uso: $0 [--sem-portao] [-m MENSAGEM] | --checar | --tar ARQUIVO | --impressao | --selo" >&2; exit 2 ;;
   esac
   shift
 done
@@ -60,7 +70,21 @@ checar() {
   [[ -f $1/LICENSE && -f $1/README.md && -f $1/install.sh ]] || { echo "publicar: falta LICENSE, README.md ou install.sh"; return 1; }
 }
 
+# impressao: fingerprint of the committed code (docs, notes and *.md left out); fails if code changes are uncommitted
+impressao() {
+  [[ -z "$(git status --porcelain -- . ':!notes' ':!docs' ':!*.md' ':!config/apps-proprios.json')" ]] || return 1
+  git ls-tree -r HEAD | grep -vP '\t(notes/|docs/|.*\.md$)' | sha1sum | cut -c1-12
+}
+# selo_ok: the full gate (rodar.sh tudo) passed on this code
+selo_ok() {
+  local imp; imp="$(impressao)" || { echo "publicar: há mudanças de código sem commit" >&2; return 1; }
+  [[ -f $SELO && "$(cat "$SELO")" == "$imp" ]] && return 0
+  echo "publicar: o portão completo não passou neste código ($imp): rode tools/sim/rodar.sh tudo" >&2; return 1
+}
+
 case $MODO in
+  impressao) impressao; exit ;;
+  selo) selo_ok && echo "selo ok"; exit ;;
   checar|tar)
     T="$(mktemp -d)"; trap 'rm -rf "$T"' EXIT
     snapshot "$T/openrange-main"
@@ -72,8 +96,9 @@ case $MODO in
 esac
 
 # --- publish ---------------------------------------------------------------------------------------------------
-[[ -z "$(git status --porcelain --untracked-files=no -- . ':!notes')" ]] \
+[[ -z "$(git status --porcelain --untracked-files=no -- . ':!notes' ':!config/apps-proprios.json')" ]] \
   || { echo "Há mudanças sem commit: faça o commit antes (o público sai do HEAD)." >&2; exit 1; }
+(( SEM_PORTAO )) || selo_ok || exit 1
 if [[ ! -d $PUB/.git ]]; then rm -rf "$PUB"; git clone -q "$REMOTO" "$PUB"; fi
 [[ "$(git -C "$PUB" config user.email || true)" == *@users.noreply.github.com ]] || {
   echo "Defina o autor público uma vez: git -C cache/publico config user.name NOME;" \

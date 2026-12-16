@@ -186,6 +186,137 @@ def motivo(info, audio=-1):
     return ""
 
 
+# ffprobe's codec_name → the Matroska CodecID motivo() and NVDEC compare against
+IDS_FFPROBE = {"h264": "V_MPEG4/ISO/AVC", "hevc": "V_MPEGH/ISO/HEVC", "vp9": "V_VP9", "av1": "V_AV1",
+               "mpeg2video": "V_MPEG2", "mpeg4": "V_MPEG4/ISO/ASP", "vp8": "V_VP8",
+               "aac": "A_AAC", "ac3": "A_AC3", "eac3": "A_EAC3", "mp3": "A_MPEG/L3", "flac": "A_FLAC", "opus": "A_OPUS",
+               "dts": "A_DTS", "truehd": "A_TRUEHD", "vorbis": "A_VORBIS", "mlp": "A_MLP"}
+
+
+# MP4 sample entries → the Matroska CodecIDs motivo() compares against (Dolby Vision dvh1/dvhe: HEVC + HDR)
+IDS_MP4 = {"avc1": "V_MPEG4/ISO/AVC", "avc3": "V_MPEG4/ISO/AVC", "hvc1": "V_MPEGH/ISO/HEVC", "hev1": "V_MPEGH/ISO/HEVC",
+           "dvh1": "V_MPEGH/ISO/HEVC", "dvhe": "V_MPEGH/ISO/HEVC", "vp09": "V_VP9", "av01": "V_AV1",
+           "mp4v": "V_MPEG4/ISO/ASP", "mp4a": "A_AAC", "ac-3": "A_AC3", "ec-3": "A_EAC3", ".mp3": "A_MPEG/L3",
+           "fLaC": "A_FLAC", "Opus": "A_OPUS", "dtsc": "A_DTS", "dtsh": "A_DTS", "dtsl": "A_DTS", "dtse": "A_DTS",
+           "dtsx": "A_DTS", "mlpa": "A_TRUEHD"}
+
+
+def _caixas(b, i, fim):
+    """(type, content start, end) of the ISO BMFF boxes in b[i:fim]; stops at one that runs past the buffer."""
+    while i + 8 <= fim:
+        n, h = int.from_bytes(b[i:i + 4], "big"), 8
+        if n == 1:
+            n, h = int.from_bytes(b[i + 8:i + 16], "big"), 16
+        elif n == 0:
+            n = fim - i
+        if n < h or i + n > fim:
+            return
+        yield b[i + 4:i + 8].decode("latin1"), i + h, i + n
+        i += n
+
+
+def info_mp4(b):
+    """motivo()'s summary of an MP4/MOV from its first bytes, when its index (moov) is there ("faststart", usual for
+    IPTV VOD): {codec, largura, altura, hdr, duracao, audios, audio_tv}. None when the index isn't in `b`, or when a
+    10-bit HEVC/AV1/VP9 track doesn't say its transfer (no colr box): only ffprobe can tell HDR then."""
+    moov = next(((s, e) for t, s, e in _caixas(b, 0, len(b)) if t == "moov"), None)
+    if not moov:
+        return None
+    filhos = lambda s, e: {t: (s2, e2) for t, s2, e2 in _caixas(b, s, e)}
+    m = filhos(*moov)
+    duracao = 0.0
+    if "mvhd" in m:
+        s = m["mvhd"][0]
+        if b[s] == 1:
+            escala, dur = int.from_bytes(b[s + 20:s + 24], "big"), int.from_bytes(b[s + 24:s + 32], "big")
+        else:
+            escala, dur = int.from_bytes(b[s + 12:s + 16], "big"), int.from_bytes(b[s + 16:s + 20], "big")
+        duracao = dur / escala if escala else 0.0
+    video, audios = None, []
+    for t, s, e in _caixas(b, *moov):
+        if t != "trak":
+            continue
+        stsd = filhos(*filhos(*filhos(*filhos(s, e).get("mdia", (0, 0))).get("minf", (0, 0))).get("stbl", (0, 0))).get("stsd")
+        if not stsd:
+            continue
+        for t2, s2, e2 in _caixas(b, stsd[0] + 8, stsd[1]):          # the track's first sample entry
+            if t2 in ("avc1", "avc3", "hvc1", "hev1", "dvh1", "dvhe", "vp09", "av01", "mp4v") and not video:
+                w, h = int.from_bytes(b[s2 + 24:s2 + 26], "big"), int.from_bytes(b[s2 + 26:s2 + 28], "big")
+                sub = filhos(s2 + 78, e2)
+                hdr = t2 in ("dvh1", "dvhe")
+                if "colr" in sub and b[sub["colr"][0]:sub["colr"][0] + 4] == b"nclx":
+                    hdr = hdr or int.from_bytes(b[sub["colr"][0] + 6:sub["colr"][0] + 8], "big") in (16, 18)  # PQ, HLG
+                elif not hdr:
+                    dez = (t2 in ("hvc1", "hev1") and "hvcC" in sub and (b[sub["hvcC"][0] + 17] & 7) >= 2) or \
+                          (t2 == "av01" and "av1C" in sub and b[sub["av1C"][0] + 2] & 0x40) or \
+                          (t2 == "vp09" and "vpcC" in sub and b[sub["vpcC"][0] + 6] >> 4 >= 10)
+                    if dez:
+                        return None
+                video = {"codec": IDS_MP4[t2], "largura": w, "altura": h, "hdr": hdr}
+            elif t2 in IDS_MP4 and IDS_MP4[t2].startswith("A_"):
+                audios.append({"codec": IDS_MP4[t2]})
+            break
+    if not video:
+        return None
+    return dict(video, duracao=duracao, audios=audios, audio_tv=0)
+
+
+def info_ffprobe(alvo, headers=None, limite=7.5):
+    """The same summary read by ffprobe from `alvo` (a file whose index isn't at the start: ffprobe seeks to it),
+    with the source's request headers. None when ffprobe can't tell within `limite` s."""
+    h = dict(headers or {})
+    ua = h.pop("User-Agent", "OpenRange")
+    cmd = ["ffprobe", "-v", "error", "-probesize", "1000000", "-analyzeduration", "0", "-user_agent", ua]
+    if h:
+        cmd += ["-headers", "".join(f"{k}: {v}\r\n" for k, v in h.items())]
+    try:
+        r = subprocess.run(cmd + ["-show_entries", "format=duration:stream=codec_type,codec_name,width,height,"
+                                  "color_transfer:stream_disposition=default", "-of", "json", alvo],
+                           capture_output=True, text=True, timeout=limite)
+        j = json.loads(r.stdout or "{}")
+    except (subprocess.SubprocessError, ValueError, OSError):
+        return None
+    ss = j.get("streams") or []
+    v = next((x for x in ss if x.get("codec_type") == "video"), None)
+    if not v:
+        return None
+
+    def cid(x):
+        n = str(x.get("codec_name") or "")
+        return IDS_FFPROBE.get(n, n.upper() or "?")
+    auds = [x for x in ss if x.get("codec_type") == "audio"]
+    padrao = next((i for i, x in enumerate(auds) if (x.get("disposition") or {}).get("default")), 0)
+    return {"codec": cid(v), "largura": int(v.get("width") or 0), "altura": int(v.get("height") or 0),
+            "hdr": v.get("color_transfer") in ("smpte2084", "arib-std-b67"),
+            "duracao": float((j.get("format") or {}).get("duration") or 0),
+            "audios": [{"codec": cid(x)} for x in auds], "audio_tv": padrao}
+
+
+_infos = {}                                  # url → (when, summary): reopening a file asks nothing again
+
+
+def info_arquivo(url, headers, inicio=b"", final=None, limite=7.5):
+    """Summary of a file that isn't Matroska, for the official TV apps (they don't say what a file holds): from its
+    first bytes when the PC already read them (a link without extension: mkvfiltro.cabeca) and the MP4 index is
+    there, else ffprobe (on the final URL when known: IPTV redirects take 1–2 s). Kept per URL: if the app's wait
+    ran out, the file opened again is answered at once. Returns (summary or None, how it was read).
+    A .mp4/.ts URL goes straight to ffprobe: one tool, connections one after another (IPTV accounts often allow one;
+    a read then ffprobe took 8.3 s on the user's provider, ffprobe alone 3.1 s, 2026-12-15)."""
+    with _trava:
+        c = _infos.get(url)
+    if c and time.time() - c[0] < 6 * 3600:
+        return c[1], "lembrado"
+    info, como = (info_mp4(inicio), "índice do MP4") if inicio else (None, "")
+    if not info:
+        info, como = info_ffprobe(final or url, headers, limite), "ffprobe"
+    if info:
+        with _trava:
+            _infos[url] = (time.time(), info)
+            while len(_infos) > 64:
+                _infos.pop(next(iter(_infos)))
+    return info, como
+
+
 def de_url(url):
     """The newest session of a source URL (any audio): {motivo, codificador} for the page's notice, or None."""
     with _trava:

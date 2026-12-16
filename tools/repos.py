@@ -15,7 +15,8 @@ swaps the two back (rollback; doing it again redoes the update). Names starting 
 Apps that live in the repository are served by tools/portal.py at http://<slug>.apps.openrange.lan/<folder>/: one
 origin per repository (our DNS answers *.apps.openrange.lan with this PC), so a third-party app can't read the
 localStorage of our own apps (Jellyfin tokens) nor of another repository's apps. /lib/ (tv.js, fonts) and /relatorio
-work on those hosts too. The official Nuvio TV repository is special: its release build is installed (tools/nuvio.py).
+work on those hosts too. Official TV apps are special (OFICIAIS): their release's TV package is installed instead of the
+repository's files (tools/pacote_tv.py: Nuvio TV, SaimoTV).
 
   python3 tools/repos.py adicionar <url>   |   atualizar <slug>   |   restaurar <slug>   |   remover <slug>   |   listar
 OPENRANGE_REPOS_BASE=http://127.0.0.1:PORT → tarballs from there instead of codeload.github.com (simulation gate).
@@ -360,11 +361,25 @@ def instalar_pasta(slug, tmp, manifesto, reg):
     return contas
 
 
+# Official TV apps: their release's TV package (tools/pacote_tv.py), with OpenRange's platform layer over it
+# (SOBREPOSICOES). owner/repo (lowercase) → (slug, module in tools/)
+OFICIAIS = {"nuviomedia/nuviotvsmart": ("nuviotv", "nuvio"), "saimotv/saimo-downloads": ("saimotv", "saimo")}
+
+
+def oficial(slug=None, repo=None):
+    """The module (tools/nuvio.py, tools/saimo.py) of an official TV app, by slug or owner/repo; None otherwise."""
+    for r, (s, mod) in OFICIAIS.items():
+        if (slug and slug == s) or (repo and repo.lower() == r):
+            import importlib
+            return importlib.import_module(mod)
+    return None
+
+
 def adicionar(url, log=print):
     dono, repo, ref = analisar_url(url)
-    if f"{dono}/{repo}".lower() == "nuviomedia/nuviotvsmart":      # official Nuvio TV: its release build (tools/nuvio.py)
-        import nuvio
-        return nuvio.instalar(log)
+    m = oficial(repo=f"{dono}/{repo}")
+    if m:
+        return m.instalar(log)
     slug = fazer_slug(dono, repo)
     dados = baixar(dono, repo, ref)
     with _trava:
@@ -407,9 +422,8 @@ def restaurar(slug, log=print):
         reg = dict(info["registro"], slug=slug)
         manifesto = info.get("manifesto")
         if not manifesto:                                          # kept from an install older than rollback
-            if slug == "nuviotv":
-                import nuvio
-                manifesto = nuvio.manifesto(reg.get("versao", "?"))
+            if oficial(slug=slug):
+                manifesto = oficial(slug=slug).manifesto(reg.get("versao", "?"))
             else:
                 manifesto = ler_manifesto(ant)
         atual = _ler_json(final / INSTALACAO, {}).get("registro") or registro(slug)
@@ -450,8 +464,8 @@ def remover(slug, log=print):
 
 
 # --- serving -------------------------------------------------------------------------------------------------
-# OpenRange's own files laid over a downloaded app (they win): Nuvio TV's platform layer (tools/nuvio.py)
-SOBREPOSICOES = {"nuviotv": RAIZ / "www" / "nuvio"}
+# OpenRange's own files laid over a downloaded app (they win): the official TV apps' platform layers
+SOBREPOSICOES = {"nuviotv": RAIZ / "www" / "nuvio", "saimotv": RAIZ / "www" / "saimo"}
 
 
 def _dentro(raiz, caminho):

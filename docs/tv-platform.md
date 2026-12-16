@@ -13,7 +13,8 @@ Measured on the TV since 2026-11-15.
 - Host (Bazzite) SELinux is **enforcing**: systemd (`init_t`) can't execute or append to `user_home_t` files
   (verified with `sesearch` on the host policy) → system units run `/usr/bin/bash|python3 <script>` and log
   to the journal.
-- The TV honors the manual DNS and asks only for A records. TV clock runs in **UTC**.
+- The TV honors the manual DNS and asks only for A records. TV clock: never trust its local time zone (it was **UTC**;
+  on 2026-12-15 it said Brasília with stale DST rules, -02 in Nov–Feb). Pages use UTC getters + the PC's `fuso_min`.
 - Manual network setup has **one DNS field** (no DNS 2). With DNS = PC and the PC/service off, the TV has no DNS
   at all: the store and everything else fail with a network error (TV check 2026-11-16).
 - **DNS setup (recommended):** router DHCP DNS1 = PC, DNS2 = 1.1.1.1, TV network on automatic (TV check
