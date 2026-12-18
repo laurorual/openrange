@@ -1,0 +1,1926 @@
+{
+ "caminho": "/content/v2/discover/{conta}/recommendations?locale=pt-BR&n=6",
+ "status": 200,
+ "corpo": {
+  "total": 6,
+  "data": [
+   {
+    "id": "GRE50KV36",
+    "external_id": "SRZ.274357",
+    "channel_id": "crunchyroll",
+    "linked_resource_key": "cms:/series/GRE50KV36",
+    "new": false,
+    "title": "Black Clover",
+    "description": "Asta e Yuno disputam ser Rei Mago; um sem magia, o outro prodígio, ambos buscam grandeza.",
+    "promo_title": "Black Clover",
+    "promo_description": "Asta e Yuno disputam ser Rei Mago; um sem magia, o outro prodígio, ambos buscam grandeza.",
+    "type": "series",
+    "slug": "",
+    "slug_title": "black-clover",
+    "last_public": "2026-12-12T15:00:00.000Z",
+    "images": {
+     "poster_wide": [
+      [
+       {
+        "width": 320,
+        "height": 180,
+        "type": "poster_wide",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/320x180/catalog/crunchyroll/903a5414c9cd97a298eaf4c25b52d8bf.png"
+       },
+       {
+        "width": 600,
+        "height": 338,
+        "type": "poster_wide",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/600x338/catalog/crunchyroll/903a5414c9cd97a298eaf4c25b52d8bf.png"
+       },
+       {
+        "width": 640,
+        "height": 360,
+        "type": "poster_wide",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/640x360/catalog/crunchyroll/903a5414c9cd97a298eaf4c25b52d8bf.png"
+       },
+       {
+        "width": 800,
+        "height": 450,
+        "type": "poster_wide",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/800x450/catalog/crunchyroll/903a5414c9cd97a298eaf4c25b52d8bf.png"
+       },
+       {
+        "width": 1200,
+        "height": 675,
+        "type": "poster_wide",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x675/catalog/crunchyroll/903a5414c9cd97a298eaf4c25b52d8bf.png"
+       },
+       {
+        "width": 1440,
+        "height": 810,
+        "type": "poster_wide",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1440x810/catalog/crunchyroll/903a5414c9cd97a298eaf4c25b52d8bf.png"
+       },
+       {
+        "width": 1600,
+        "height": 900,
+        "type": "poster_wide",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1600x900/catalog/crunchyroll/903a5414c9cd97a298eaf4c25b52d8bf.png"
+       },
+       {
+        "width": 1920,
+        "height": 1080,
+        "type": "poster_wide",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1920x1080/catalog/crunchyroll/903a5414c9cd97a298eaf4c25b52d8bf.png"
+       }
+      ]
+     ],
+     "poster_tall": [
+      [
+       {
+        "width": 60,
+        "height": 90,
+        "type": "poster_tall",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/60x90/catalog/crunchyroll/768bec8741badd2e6b9c47c43af11554.png"
+       },
+       {
+        "width": 120,
+        "height": 180,
+        "type": "poster_tall",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/120x180/catalog/crunchyroll/768bec8741badd2e6b9c47c43af11554.png"
+       },
+       {
+        "width": 240,
+        "height": 360,
+        "type": "poster_tall",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/240x360/catalog/crunchyroll/768bec8741badd2e6b9c47c43af11554.png"
+       },
+       {
+        "width": 480,
+        "height": 720,
+        "type": "poster_tall",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/768bec8741badd2e6b9c47c43af11554.png"
+       },
+       {
+        "width": 750,
+        "height": 1125,
+        "type": "poster_tall",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/750x1125/catalog/crunchyroll/768bec8741badd2e6b9c47c43af11554.png"
+       },
+       {
+        "width": 960,
+        "height": 1440,
+        "type": "poster_tall",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/960x1440/catalog/crunchyroll/768bec8741badd2e6b9c47c43af11554.png"
+       },
+       {
+        "width": 1125,
+        "height": 1688,
+        "type": "poster_tall",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1125x1688/catalog/crunchyroll/768bec8741badd2e6b9c47c43af11554.png"
+       },
+       {
+        "width": 1200,
+        "height": 1800,
+        "type": "poster_tall",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x1800/catalog/crunchyroll/768bec8741badd2e6b9c47c43af11554.png"
+       },
+       {
+        "width": 1560,
+        "height": 2340,
+        "type": "poster_tall",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1560x2340/catalog/crunchyroll/768bec8741badd2e6b9c47c43af11554.png"
+       }
+      ]
+     ],
+     "promo_image": [
+      [
+       {
+        "width": 260,
+        "height": 288,
+        "type": "promo_image",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/260x288/catalog/crunchyroll/768bec8741badd2e6b9c47c43af11554.png"
+       }
+      ]
+     ]
+    },
+    "images_localized": {
+     "centered_background_small": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00002115-centered_background_small-ZXX",
+      "behavior": "localized",
+      "locale": "pt-BR"
+     },
+     "hero_background": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00002115-hero_background-ZXX",
+      "behavior": "localized",
+      "locale": "pt-BR"
+     },
+     "tile_artwork": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00002115-tile_artwork-ZXX",
+      "behavior": "localized",
+      "locale": "pt-BR"
+     },
+     "ultra_tall": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00002115-ultra_tall-ZXX",
+      "behavior": "localized",
+      "locale": "pt-BR"
+     },
+     "ultra_wide": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00002115-ultra_wide-ZXX",
+      "behavior": "localized",
+      "locale": "pt-BR"
+     },
+     "base_asset_16x9": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00002115-base_asset_16x9-en-US",
+      "behavior": "fallback",
+      "locale": "en-US"
+     },
+     "base_asset_2x3": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00002115-base_asset_2x3-en-US",
+      "behavior": "fallback",
+      "locale": "en-US"
+     },
+     "content_logo_monochromatic": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00002115-content_logo_monochromatic-en-US",
+      "behavior": "fallback",
+      "locale": "en-US"
+     },
+     "content_logo_polychromatic": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00002115-content_logo_polychromatic-en-US",
+      "behavior": "fallback",
+      "locale": "en-US"
+     },
+     "cover_artwork_horizontal": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00002115-cover_artwork_horizontal-en-US",
+      "behavior": "fallback",
+      "locale": "en-US"
+     },
+     "cover_artwork_square": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00002115-cover_artwork_square-en-US",
+      "behavior": "fallback",
+      "locale": "en-US"
+     },
+     "cover_artwork_vertical": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00002115-cover_artwork_vertical-en-US",
+      "behavior": "fallback",
+      "locale": "en-US"
+     },
+     "ultra_logo": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00002115-ultra_logo-en-US",
+      "behavior": "fallback",
+      "locale": "en-US"
+     }
+    },
+    "series_metadata": {
+     "availability_status": "available",
+     "extended_description": "",
+     "episode_count": 182,
+     "season_count": 6,
+     "extended_maturity_rating": {
+      "system": "cr-br-tv",
+      "rating": "A14",
+      "level": "M2",
+      "advisories": []
+     },
+     "maturity_ratings": [
+      "A14"
+     ],
+     "content_descriptors": [
+      "Linguagem Imprópria",
+      "Violência",
+      "Conteúdo Sexual",
+      "Drogas Lícitas"
+     ],
+     "content_descriptors_with_symbol": [
+      {
+       "label": "Linguagem Imprópria"
+      },
+      {
+       "label": "Violência"
+      },
+      {
+       "label": "Conteúdo Sexual"
+      },
+      {
+       "label": "Drogas Lícitas"
+      }
+     ],
+     "is_mature": false,
+     "mature_blocked": false,
+     "is_subbed": true,
+     "is_dubbed": true,
+     "is_simulcast": false,
+     "linked_guid": "GR2PQVD7R",
+     "availability_notes": "",
+     "audio_locales": [
+      "pl-PL",
+      "es-419",
+      "es-ES",
+      "ja-JP",
+      "pt-BR",
+      "fr-FR",
+      "it-IT",
+      "ru-RU",
+      "ar-SA",
+      "en-US",
+      "de-DE"
+     ],
+     "subtitle_locales": [
+      "de-DE",
+      "pt-BR",
+      "en-US",
+      "es-ES",
+      "ru-RU",
+      "ar-SA",
+      "pl-PL",
+      "es-419",
+      "it-IT",
+      "fr-FR"
+     ],
+     "series_launch_year": 2017,
+     "tenant_categories": [
+      "Action",
+      "Adventure",
+      "Comedy",
+      "Fantasy",
+      "Shonen"
+     ],
+     "language_presentation": {
+      "audio_notation": "BR",
+      "text_notation": "BR",
+      "is_original_audio": false,
+      "audio_locale": "pt-BR",
+      "text_locale": "pt-BR",
+      "audio_notation_reason": "default",
+      "text_notation_reason": "default"
+     }
+    },
+    "language_presentation": {
+     "audio_notation": "BR",
+     "text_notation": "BR",
+     "is_original_audio": false,
+     "audio_locale": "pt-BR",
+     "text_locale": "pt-BR",
+     "audio_notation_reason": "default",
+     "text_notation_reason": "default"
+    }
+   },
+   {
+    "id": "G3KHEVDJ7",
+    "external_id": "SRZ.283766",
+    "channel_id": "crunchyroll",
+    "linked_resource_key": "cms:/series/G3KHEVDJ7",
+    "new": false,
+    "title": "Diários de uma Apotecária",
+    "description": "The Apothecary Diaries é uma cativante série de anime que junta mistério, intriga histórica e ciência médica no mundo ricamente detalhado de uma corte imperial. No centro da história está Maomao, uma jovem sagaz obcecada por medicina e venenos. Após ser sequestrada e vendida como serva no palácio interno, ela planeja passar despercebida até terminar seu aprendizado. No entanto, ao ouvir rumores...",
+    "promo_title": "Diários de uma Apotecária",
+    "promo_description": "The Apothecary Diaries é uma cativante série de anime que junta mistério, intriga histórica e ciência médica no mundo ricamente detalhado de uma corte imperial. No centro da história está Maomao, uma jovem sagaz obcecada por medicina e venenos. Após ser sequestrada e vendida como serva no palácio interno, ela planeja passar despercebida até terminar seu aprendizado. No entanto, ao ouvir rumores...",
+    "type": "series",
+    "slug": "",
+    "slug_title": "the-apothecary-diaries",
+    "last_public": "2026-12-11T15:15:00.000Z",
+    "images": {
+     "poster_wide": [
+      [
+       {
+        "width": 320,
+        "height": 180,
+        "type": "poster_wide",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/320x180/catalog/crunchyroll/c901fab14c0f8c004937f09126020e19.png"
+       },
+       {
+        "width": 600,
+        "height": 338,
+        "type": "poster_wide",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/600x338/catalog/crunchyroll/c901fab14c0f8c004937f09126020e19.png"
+       },
+       {
+        "width": 640,
+        "height": 360,
+        "type": "poster_wide",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/640x360/catalog/crunchyroll/c901fab14c0f8c004937f09126020e19.png"
+       },
+       {
+        "width": 800,
+        "height": 450,
+        "type": "poster_wide",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/800x450/catalog/crunchyroll/c901fab14c0f8c004937f09126020e19.png"
+       },
+       {
+        "width": 1200,
+        "height": 675,
+        "type": "poster_wide",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x675/catalog/crunchyroll/c901fab14c0f8c004937f09126020e19.png"
+       },
+       {
+        "width": 1440,
+        "height": 810,
+        "type": "poster_wide",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1440x810/catalog/crunchyroll/c901fab14c0f8c004937f09126020e19.png"
+       },
+       {
+        "width": 1600,
+        "height": 900,
+        "type": "poster_wide",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1600x900/catalog/crunchyroll/c901fab14c0f8c004937f09126020e19.png"
+       },
+       {
+        "width": 1920,
+        "height": 1080,
+        "type": "poster_wide",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1920x1080/catalog/crunchyroll/c901fab14c0f8c004937f09126020e19.png"
+       }
+      ]
+     ],
+     "poster_tall": [
+      [
+       {
+        "width": 60,
+        "height": 90,
+        "type": "poster_tall",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/60x90/catalog/crunchyroll/48231a71ecbe4d39a69d79b43adc9efd.png"
+       },
+       {
+        "width": 120,
+        "height": 180,
+        "type": "poster_tall",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/120x180/catalog/crunchyroll/48231a71ecbe4d39a69d79b43adc9efd.png"
+       },
+       {
+        "width": 240,
+        "height": 360,
+        "type": "poster_tall",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/240x360/catalog/crunchyroll/48231a71ecbe4d39a69d79b43adc9efd.png"
+       },
+       {
+        "width": 480,
+        "height": 720,
+        "type": "poster_tall",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/48231a71ecbe4d39a69d79b43adc9efd.png"
+       },
+       {
+        "width": 750,
+        "height": 1125,
+        "type": "poster_tall",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/750x1125/catalog/crunchyroll/48231a71ecbe4d39a69d79b43adc9efd.png"
+       },
+       {
+        "width": 960,
+        "height": 1440,
+        "type": "poster_tall",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/960x1440/catalog/crunchyroll/48231a71ecbe4d39a69d79b43adc9efd.png"
+       },
+       {
+        "width": 1125,
+        "height": 1688,
+        "type": "poster_tall",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1125x1688/catalog/crunchyroll/48231a71ecbe4d39a69d79b43adc9efd.png"
+       },
+       {
+        "width": 1200,
+        "height": 1800,
+        "type": "poster_tall",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x1800/catalog/crunchyroll/48231a71ecbe4d39a69d79b43adc9efd.png"
+       },
+       {
+        "width": 1560,
+        "height": 2340,
+        "type": "poster_tall",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1560x2340/catalog/crunchyroll/48231a71ecbe4d39a69d79b43adc9efd.png"
+       }
+      ]
+     ],
+     "promo_image": [
+      [
+       {
+        "width": 260,
+        "height": 288,
+        "type": "promo_image",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/260x288/catalog/crunchyroll/48231a71ecbe4d39a69d79b43adc9efd.png"
+       }
+      ]
+     ]
+    },
+    "images_localized": {
+     "centered_background_small": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00325113-centered_background_small-ZXX",
+      "behavior": "localized",
+      "locale": "pt-BR"
+     },
+     "hero_background": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00325113-hero_background-ZXX",
+      "behavior": "localized",
+      "locale": "pt-BR"
+     },
+     "tile_artwork": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00325113-tile_artwork-ZXX",
+      "behavior": "localized",
+      "locale": "pt-BR"
+     },
+     "ultra_tall": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00325113-ultra_tall-ZXX",
+      "behavior": "localized",
+      "locale": "pt-BR"
+     },
+     "ultra_wide": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00325113-ultra_wide-ZXX",
+      "behavior": "localized",
+      "locale": "pt-BR"
+     },
+     "base_asset_16x9": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00325113-base_asset_16x9-en-US",
+      "behavior": "fallback",
+      "locale": "en-US"
+     },
+     "base_asset_2x3": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00325113-base_asset_2x3-en-US",
+      "behavior": "fallback",
+      "locale": "en-US"
+     },
+     "content_logo_monochromatic": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00325113-content_logo_monochromatic-en-US",
+      "behavior": "fallback",
+      "locale": "en-US"
+     },
+     "content_logo_polychromatic": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00325113-content_logo_polychromatic-en-US",
+      "behavior": "fallback",
+      "locale": "en-US"
+     },
+     "cover_artwork_horizontal": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00325113-cover_artwork_horizontal-en-US",
+      "behavior": "fallback",
+      "locale": "en-US"
+     },
+     "cover_artwork_square": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00325113-cover_artwork_square-en-US",
+      "behavior": "fallback",
+      "locale": "en-US"
+     },
+     "cover_artwork_vertical": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00325113-cover_artwork_vertical-en-US",
+      "behavior": "fallback",
+      "locale": "en-US"
+     },
+     "ultra_logo": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00325113-ultra_logo-en-US",
+      "behavior": "fallback",
+      "locale": "en-US"
+     }
+    },
+    "series_metadata": {
+     "availability_status": "available",
+     "extended_description": "",
+     "episode_count": 59,
+     "season_count": 3,
+     "extended_maturity_rating": {
+      "system": "cr-br-tv",
+      "rating": "A14",
+      "level": "M2",
+      "advisories": []
+     },
+     "maturity_ratings": [
+      "A14"
+     ],
+     "content_descriptors": [
+      "Conteúdo Sexual",
+      "Drogas",
+      "Violência",
+      "Temas Sensíveis"
+     ],
+     "content_descriptors_with_symbol": [
+      {
+       "label": "Conteúdo Sexual"
+      },
+      {
+       "label": "Drogas"
+      },
+      {
+       "label": "Violência"
+      },
+      {
+       "label": "Temas Sensíveis"
+      }
+     ],
+     "is_mature": false,
+     "mature_blocked": false,
+     "is_subbed": true,
+     "is_dubbed": true,
+     "is_simulcast": false,
+     "linked_guid": "",
+     "availability_notes": "",
+     "audio_locales": [
+      "ja-JP",
+      "te-IN",
+      "it-IT",
+      "hi-IN",
+      "ar-SA",
+      "de-DE",
+      "ta-IN",
+      "es-ES",
+      "pt-BR",
+      "pl-PL",
+      "en-US",
+      "fr-FR",
+      "es-419"
+     ],
+     "subtitle_locales": [
+      "ar-SA",
+      "en-US",
+      "es-ES",
+      "de-DE",
+      "it-IT",
+      "ru-RU",
+      "ta-IN",
+      "pl-PL",
+      "es-419",
+      "pt-BR",
+      "hi-IN",
+      "fr-FR",
+      "te-IN"
+     ],
+     "series_launch_year": 2023,
+     "awards": [
+      {
+       "text": "Indicado - Anime Awards 2025",
+       "icon_url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/width=48,height=48/awards/anime_award_icon.png",
+       "is_current_award": false,
+       "is_winner": false
+      },
+      {
+       "text": "Vencedor - Anime Awards 2025",
+       "icon_url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/width=48,height=48/awards/anime_award_icon.png",
+       "is_current_award": false,
+       "is_winner": true
+      },
+      {
+       "text": "Indicado - Anime Awards 2026",
+       "icon_url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/width=48,height=48/awards/anime_award_icon.png",
+       "is_current_award": false,
+       "is_winner": false
+      },
+      {
+       "text": "Vencedor - Anime Awards 2026",
+       "icon_url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/width=48,height=48/awards/anime_award_icon.png",
+       "is_current_award": false,
+       "is_winner": true
+      }
+     ],
+     "tenant_categories": [
+      "Drama",
+      "Romance",
+      "Seinen"
+     ],
+     "language_presentation": {
+      "audio_notation": "BR",
+      "text_notation": "BR",
+      "is_original_audio": false,
+      "audio_locale": "pt-BR",
+      "text_locale": "pt-BR",
+      "audio_notation_reason": "default",
+      "text_notation_reason": "default"
+     }
+    },
+    "language_presentation": {
+     "audio_notation": "BR",
+     "text_notation": "BR",
+     "is_original_audio": false,
+     "audio_locale": "pt-BR",
+     "text_locale": "pt-BR",
+     "audio_notation_reason": "default",
+     "text_notation_reason": "default"
+    }
+   },
+   {
+    "id": "G6NQ5DWZ6",
+    "external_id": "SRZ.272617",
+    "channel_id": "crunchyroll",
+    "linked_resource_key": "cms:/series/G6NQ5DWZ6",
+    "new": false,
+    "title": "My Hero Academia",
+    "description": "Por toda a sua vida, Izuku sonhou ser um heroi — um objetivo ambicioso para qualquer um, mas especialmente desafiador para um garoto sem superpoderes. Isso mesmo: em um mundo onde 80% da população tem algum tipo de Dom especial, Izuku teve a má sorte de nascer completamente normal. Mas isso não vai impedi-lo de se matricular em uma das academias de herois mais prestigiosas do mundo.",
+    "promo_title": "My Hero Academia",
+    "promo_description": "Por toda a sua vida, Izuku sonhou ser um heroi — um objetivo ambicioso para qualquer um, mas especialmente desafiador para um garoto sem superpoderes. Isso mesmo: em um mundo onde 80% da população tem algum tipo de Dom especial, Izuku teve a má sorte de nascer completamente normal. Mas isso não vai impedi-lo de se matricular em uma das academias de herois mais prestigiosas do mundo.",
+    "type": "series",
+    "slug": "",
+    "slug_title": "my-hero-academia",
+    "last_public": "2026-11-28T14:00:00.000Z",
+    "images": {
+     "poster_wide": [
+      [
+       {
+        "width": 320,
+        "height": 180,
+        "type": "poster_wide",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/320x180/catalog/crunchyroll/cc4876e3d3252aff165e9ae3646e6adf.png"
+       },
+       {
+        "width": 600,
+        "height": 338,
+        "type": "poster_wide",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/600x338/catalog/crunchyroll/cc4876e3d3252aff165e9ae3646e6adf.png"
+       },
+       {
+        "width": 640,
+        "height": 360,
+        "type": "poster_wide",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/640x360/catalog/crunchyroll/cc4876e3d3252aff165e9ae3646e6adf.png"
+       },
+       {
+        "width": 800,
+        "height": 450,
+        "type": "poster_wide",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/800x450/catalog/crunchyroll/cc4876e3d3252aff165e9ae3646e6adf.png"
+       },
+       {
+        "width": 1200,
+        "height": 675,
+        "type": "poster_wide",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x675/catalog/crunchyroll/cc4876e3d3252aff165e9ae3646e6adf.png"
+       },
+       {
+        "width": 1440,
+        "height": 810,
+        "type": "poster_wide",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1440x810/catalog/crunchyroll/cc4876e3d3252aff165e9ae3646e6adf.png"
+       },
+       {
+        "width": 1600,
+        "height": 900,
+        "type": "poster_wide",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1600x900/catalog/crunchyroll/cc4876e3d3252aff165e9ae3646e6adf.png"
+       },
+       {
+        "width": 1920,
+        "height": 1080,
+        "type": "poster_wide",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1920x1080/catalog/crunchyroll/cc4876e3d3252aff165e9ae3646e6adf.png"
+       }
+      ]
+     ],
+     "poster_tall": [
+      [
+       {
+        "width": 60,
+        "height": 90,
+        "type": "poster_tall",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/60x90/catalog/crunchyroll/acae9f5a7c079cd575a64aab3f6343b6.png"
+       },
+       {
+        "width": 120,
+        "height": 180,
+        "type": "poster_tall",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/120x180/catalog/crunchyroll/acae9f5a7c079cd575a64aab3f6343b6.png"
+       },
+       {
+        "width": 240,
+        "height": 360,
+        "type": "poster_tall",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/240x360/catalog/crunchyroll/acae9f5a7c079cd575a64aab3f6343b6.png"
+       },
+       {
+        "width": 480,
+        "height": 720,
+        "type": "poster_tall",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/acae9f5a7c079cd575a64aab3f6343b6.png"
+       },
+       {
+        "width": 750,
+        "height": 1125,
+        "type": "poster_tall",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/750x1125/catalog/crunchyroll/acae9f5a7c079cd575a64aab3f6343b6.png"
+       },
+       {
+        "width": 960,
+        "height": 1440,
+        "type": "poster_tall",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/960x1440/catalog/crunchyroll/acae9f5a7c079cd575a64aab3f6343b6.png"
+       },
+       {
+        "width": 1125,
+        "height": 1688,
+        "type": "poster_tall",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1125x1688/catalog/crunchyroll/acae9f5a7c079cd575a64aab3f6343b6.png"
+       },
+       {
+        "width": 1200,
+        "height": 1800,
+        "type": "poster_tall",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x1800/catalog/crunchyroll/acae9f5a7c079cd575a64aab3f6343b6.png"
+       },
+       {
+        "width": 1560,
+        "height": 2340,
+        "type": "poster_tall",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1560x2340/catalog/crunchyroll/acae9f5a7c079cd575a64aab3f6343b6.png"
+       }
+      ]
+     ],
+     "promo_image": [
+      [
+       {
+        "width": 260,
+        "height": 288,
+        "type": "promo_image",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/260x288/catalog/crunchyroll/acae9f5a7c079cd575a64aab3f6343b6.png"
+       }
+      ]
+     ]
+    },
+    "images_localized": {
+     "centered_background_small": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00002328-centered_background_small-ZXX",
+      "behavior": "localized",
+      "locale": "pt-BR"
+     },
+     "hero_background": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00002328-hero_background-ZXX",
+      "behavior": "localized",
+      "locale": "pt-BR"
+     },
+     "tile_artwork": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00002328-tile_artwork-ZXX",
+      "behavior": "localized",
+      "locale": "pt-BR"
+     },
+     "ultra_tall": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00002328-ultra_tall-ZXX",
+      "behavior": "localized",
+      "locale": "pt-BR"
+     },
+     "ultra_wide": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00002328-ultra_wide-ZXX",
+      "behavior": "localized",
+      "locale": "pt-BR"
+     },
+     "base_asset_16x9": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00002328-base_asset_16x9-en-US",
+      "behavior": "fallback",
+      "locale": "en-US"
+     },
+     "base_asset_2x3": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00002328-base_asset_2x3-en-US",
+      "behavior": "fallback",
+      "locale": "en-US"
+     },
+     "content_logo_monochromatic": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00002328-content_logo_monochromatic-en-US",
+      "behavior": "fallback",
+      "locale": "en-US"
+     },
+     "content_logo_polychromatic": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00002328-content_logo_polychromatic-en-US",
+      "behavior": "fallback",
+      "locale": "en-US"
+     },
+     "cover_artwork_horizontal": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00002328-cover_artwork_horizontal-en-US",
+      "behavior": "fallback",
+      "locale": "en-US"
+     },
+     "cover_artwork_square": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00002328-cover_artwork_square-en-US",
+      "behavior": "fallback",
+      "locale": "en-US"
+     },
+     "cover_artwork_vertical": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00002328-cover_artwork_vertical-en-US",
+      "behavior": "fallback",
+      "locale": "en-US"
+     },
+     "ultra_logo": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00002328-ultra_logo-en-US",
+      "behavior": "fallback",
+      "locale": "en-US"
+     }
+    },
+    "series_metadata": {
+     "availability_status": "available",
+     "extended_description": "",
+     "episode_count": 182,
+     "season_count": 10,
+     "extended_maturity_rating": {
+      "system": "cr-br-tv",
+      "rating": "A14",
+      "level": "M2",
+      "advisories": []
+     },
+     "maturity_ratings": [
+      "A14"
+     ],
+     "content_descriptors": [
+      "Violência",
+      "Linguagem Imprópria",
+      "Drogas Lícitas"
+     ],
+     "content_descriptors_with_symbol": [
+      {
+       "label": "Violência"
+      },
+      {
+       "label": "Linguagem Imprópria"
+      },
+      {
+       "label": "Drogas Lícitas"
+      }
+     ],
+     "is_mature": false,
+     "mature_blocked": false,
+     "is_subbed": true,
+     "is_dubbed": true,
+     "is_simulcast": false,
+     "linked_guid": "GYE584D3R",
+     "availability_notes": "",
+     "audio_locales": [
+      "fr-FR",
+      "pl-PL",
+      "ar-SA",
+      "es-419",
+      "de-DE",
+      "ja-JP",
+      "pt-BR",
+      "es-ES",
+      "en-US",
+      "it-IT"
+     ],
+     "subtitle_locales": [
+      "de-DE",
+      "fr-FR",
+      "en-US",
+      "pl-PL",
+      "ru-RU",
+      "es-419",
+      "ar-SA",
+      "pt-BR",
+      "it-IT",
+      "es-ES"
+     ],
+     "series_launch_year": 2016,
+     "awards": [
+      {
+       "text": "Indicado - Anime Awards 2023",
+       "icon_url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/width=48,height=48/awards/anime_award_icon.png",
+       "is_current_award": false,
+       "is_winner": false
+      },
+      {
+       "text": "Vencedor - Anime Awards 2021",
+       "icon_url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/width=48,height=48/awards/anime_award_icon.png",
+       "is_current_award": false,
+       "is_winner": true
+      },
+      {
+       "text": "Vencedor - Anime Awards 2019",
+       "icon_url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/width=48,height=48/awards/anime_award_icon.png",
+       "is_current_award": false,
+       "is_winner": true
+      },
+      {
+       "text": "Vencedor - Anime Awards 2018",
+       "icon_url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/width=48,height=48/awards/anime_award_icon.png",
+       "is_current_award": false,
+       "is_winner": true
+      },
+      {
+       "text": "Vencedor - Anime Awards 2017",
+       "icon_url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/width=48,height=48/awards/anime_award_icon.png",
+       "is_current_award": false,
+       "is_winner": true
+      },
+      {
+       "text": "Indicado - Anime Awards 2025",
+       "icon_url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/width=48,height=48/awards/anime_award_icon.png",
+       "is_current_award": false,
+       "is_winner": false
+      },
+      {
+       "text": "Indicado - Anime Awards 2026",
+       "icon_url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/width=48,height=48/awards/anime_award_icon.png",
+       "is_current_award": false,
+       "is_winner": false
+      },
+      {
+       "text": "Vencedor - Anime Awards 2026",
+       "icon_url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/width=48,height=48/awards/anime_award_icon.png",
+       "is_current_award": false,
+       "is_winner": true
+      }
+     ],
+     "tenant_categories": [
+      "Action",
+      "Adventure",
+      "Fantasy",
+      "Sci-Fi",
+      "Shonen"
+     ],
+     "language_presentation": {
+      "audio_notation": "BR",
+      "text_notation": "BR",
+      "is_original_audio": false,
+      "audio_locale": "pt-BR",
+      "text_locale": "pt-BR",
+      "audio_notation_reason": "default",
+      "text_notation_reason": "default"
+     }
+    },
+    "language_presentation": {
+     "audio_notation": "BR",
+     "text_notation": "BR",
+     "is_original_audio": false,
+     "audio_locale": "pt-BR",
+     "text_locale": "pt-BR",
+     "audio_notation_reason": "default",
+     "text_notation_reason": "default"
+    }
+   },
+   {
+    "id": "GDKHZEJ0K",
+    "external_id": "SRZ.283771",
+    "channel_id": "crunchyroll",
+    "linked_resource_key": "cms:/series/GDKHZEJ0K",
+    "new": false,
+    "title": "Solo Leveling",
+    "description": "Solo Leveling é a aclamada adaptação em anime da web novel e webtoon de Chugong e DUBU, animada pelo estúdio A-1 Pictures. A história acompanha Sung Jinwoo, o “caçador mais fraco do mundo”, que foi escolhido por um misterioso “sistema” depois de sobreviver por pouco a uma raid mortal em uma masmorra. O sistema permite que ele evolua além dos limites humanos, transformando-se de presa em...",
+    "promo_title": "Solo Leveling",
+    "promo_description": "Solo Leveling é a aclamada adaptação em anime da web novel e webtoon de Chugong e DUBU, animada pelo estúdio A-1 Pictures. A história acompanha Sung Jinwoo, o “caçador mais fraco do mundo”, que foi escolhido por um misterioso “sistema” depois de sobreviver por pouco a uma raid mortal em uma masmorra. O sistema permite que ele evolua além dos limites humanos, transformando-se de presa em...",
+    "type": "series",
+    "slug": "",
+    "slug_title": "solo-leveling",
+    "last_public": "2026-07-01T15:00:00.000Z",
+    "images": {
+     "poster_tall": [
+      [
+       {
+        "width": 60,
+        "height": 90,
+        "type": "poster_tall",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/60x90/catalog/crunchyroll/13ae20d389c66a1f0c8bf190a66ac9ad.png"
+       },
+       {
+        "width": 120,
+        "height": 180,
+        "type": "poster_tall",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/120x180/catalog/crunchyroll/13ae20d389c66a1f0c8bf190a66ac9ad.png"
+       },
+       {
+        "width": 240,
+        "height": 360,
+        "type": "poster_tall",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/240x360/catalog/crunchyroll/13ae20d389c66a1f0c8bf190a66ac9ad.png"
+       },
+       {
+        "width": 480,
+        "height": 720,
+        "type": "poster_tall",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/13ae20d389c66a1f0c8bf190a66ac9ad.png"
+       },
+       {
+        "width": 750,
+        "height": 1125,
+        "type": "poster_tall",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/750x1125/catalog/crunchyroll/13ae20d389c66a1f0c8bf190a66ac9ad.png"
+       },
+       {
+        "width": 960,
+        "height": 1440,
+        "type": "poster_tall",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/960x1440/catalog/crunchyroll/13ae20d389c66a1f0c8bf190a66ac9ad.png"
+       },
+       {
+        "width": 1125,
+        "height": 1688,
+        "type": "poster_tall",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1125x1688/catalog/crunchyroll/13ae20d389c66a1f0c8bf190a66ac9ad.png"
+       },
+       {
+        "width": 1200,
+        "height": 1800,
+        "type": "poster_tall",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x1800/catalog/crunchyroll/13ae20d389c66a1f0c8bf190a66ac9ad.png"
+       },
+       {
+        "width": 1560,
+        "height": 2340,
+        "type": "poster_tall",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1560x2340/catalog/crunchyroll/13ae20d389c66a1f0c8bf190a66ac9ad.png"
+       }
+      ]
+     ],
+     "poster_wide": [
+      [
+       {
+        "width": 320,
+        "height": 180,
+        "type": "poster_wide",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/320x180/catalog/crunchyroll/63a794225740973c620183d8b75c7330.png"
+       },
+       {
+        "width": 600,
+        "height": 338,
+        "type": "poster_wide",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/600x338/catalog/crunchyroll/63a794225740973c620183d8b75c7330.png"
+       },
+       {
+        "width": 640,
+        "height": 360,
+        "type": "poster_wide",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/640x360/catalog/crunchyroll/63a794225740973c620183d8b75c7330.png"
+       },
+       {
+        "width": 800,
+        "height": 450,
+        "type": "poster_wide",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/800x450/catalog/crunchyroll/63a794225740973c620183d8b75c7330.png"
+       },
+       {
+        "width": 1200,
+        "height": 675,
+        "type": "poster_wide",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x675/catalog/crunchyroll/63a794225740973c620183d8b75c7330.png"
+       },
+       {
+        "width": 1440,
+        "height": 810,
+        "type": "poster_wide",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1440x810/catalog/crunchyroll/63a794225740973c620183d8b75c7330.png"
+       },
+       {
+        "width": 1600,
+        "height": 900,
+        "type": "poster_wide",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1600x900/catalog/crunchyroll/63a794225740973c620183d8b75c7330.png"
+       },
+       {
+        "width": 1920,
+        "height": 1080,
+        "type": "poster_wide",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1920x1080/catalog/crunchyroll/63a794225740973c620183d8b75c7330.png"
+       }
+      ]
+     ],
+     "promo_image": [
+      [
+       {
+        "width": 260,
+        "height": 288,
+        "type": "promo_image",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/260x288/catalog/crunchyroll/13ae20d389c66a1f0c8bf190a66ac9ad.png"
+       }
+      ]
+     ]
+    },
+    "images_localized": {
+     "centered_background_small": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00320667-centered_background_small-ZXX",
+      "behavior": "localized",
+      "locale": "pt-BR"
+     },
+     "hero_background": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00320667-hero_background-ZXX",
+      "behavior": "localized",
+      "locale": "pt-BR"
+     },
+     "tile_artwork": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00320667-tile_artwork-ZXX",
+      "behavior": "localized",
+      "locale": "pt-BR"
+     },
+     "ultra_tall": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00320667-ultra_tall-ZXX",
+      "behavior": "localized",
+      "locale": "pt-BR"
+     },
+     "ultra_wide": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00320667-ultra_wide-ZXX",
+      "behavior": "localized",
+      "locale": "pt-BR"
+     },
+     "base_asset_16x9": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00320667-base_asset_16x9-en-US",
+      "behavior": "fallback",
+      "locale": "en-US"
+     },
+     "base_asset_2x3": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00320667-base_asset_2x3-en-US",
+      "behavior": "fallback",
+      "locale": "en-US"
+     },
+     "content_logo_monochromatic": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00320667-content_logo_monochromatic-en-US",
+      "behavior": "fallback",
+      "locale": "en-US"
+     },
+     "content_logo_polychromatic": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00320667-content_logo_polychromatic-en-US",
+      "behavior": "fallback",
+      "locale": "en-US"
+     },
+     "cover_artwork_horizontal": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00320667-cover_artwork_horizontal-en-US",
+      "behavior": "fallback",
+      "locale": "en-US"
+     },
+     "cover_artwork_square": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00320667-cover_artwork_square-en-US",
+      "behavior": "fallback",
+      "locale": "en-US"
+     },
+     "cover_artwork_vertical": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00320667-cover_artwork_vertical-en-US",
+      "behavior": "fallback",
+      "locale": "en-US"
+     },
+     "ultra_logo": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00320667-ultra_logo-en-US",
+      "behavior": "fallback",
+      "locale": "en-US"
+     }
+    },
+    "series_metadata": {
+     "availability_status": "available",
+     "extended_description": "",
+     "episode_count": 26,
+     "season_count": 2,
+     "extended_maturity_rating": {
+      "system": "cr-br-tv",
+      "rating": "18",
+      "level": "M3",
+      "advisories": []
+     },
+     "maturity_ratings": [
+      "18"
+     ],
+     "content_descriptors": [
+      "Drogas Lícitas",
+      "Violência Extrema",
+      "Linguagem Imprópria"
+     ],
+     "content_descriptors_with_symbol": [
+      {
+       "label": "Drogas Lícitas"
+      },
+      {
+       "label": "Violência Extrema"
+      },
+      {
+       "label": "Linguagem Imprópria"
+      }
+     ],
+     "is_mature": true,
+     "mature_blocked": false,
+     "is_subbed": true,
+     "is_dubbed": true,
+     "is_simulcast": false,
+     "linked_guid": "",
+     "availability_notes": "",
+     "audio_locales": [
+      "en-US",
+      "de-DE",
+      "es-419",
+      "pl-PL",
+      "fr-FR",
+      "hi-IN",
+      "ar-SA",
+      "pt-BR",
+      "it-IT",
+      "ja-JP",
+      "ko-KR",
+      "te-IN",
+      "th-TH",
+      "ta-IN",
+      "es-ES"
+     ],
+     "subtitle_locales": [
+      "id-ID",
+      "es-ES",
+      "fr-FR",
+      "th-TH",
+      "en-US",
+      "ar-SA",
+      "vi-VN",
+      "zh-CN",
+      "ms-MY",
+      "pt-BR",
+      "ru-RU",
+      "de-DE",
+      "es-419",
+      "it-IT",
+      "zh-HK",
+      "pl-PL"
+     ],
+     "series_launch_year": 2024,
+     "awards": [
+      {
+       "text": "Indicado - Anime Awards 2025",
+       "icon_url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/width=48,height=48/awards/anime_award_icon.png",
+       "is_current_award": false,
+       "is_winner": false
+      },
+      {
+       "text": "Vencedor - Anime Awards 2025",
+       "icon_url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/width=48,height=48/awards/anime_award_icon.png",
+       "is_current_award": false,
+       "is_winner": true
+      },
+      {
+       "text": "Indicado - Anime Awards 2026",
+       "icon_url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/width=48,height=48/awards/anime_award_icon.png",
+       "is_current_award": false,
+       "is_winner": false
+      },
+      {
+       "text": "Vencedor - Anime Awards 2026",
+       "icon_url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/width=48,height=48/awards/anime_award_icon.png",
+       "is_current_award": false,
+       "is_winner": true
+      }
+     ],
+     "tenant_categories": [
+      "Fantasy",
+      "Action",
+      "Adventure"
+     ],
+     "language_presentation": {
+      "audio_notation": "BR",
+      "text_notation": "BR",
+      "is_original_audio": false,
+      "audio_locale": "pt-BR",
+      "text_locale": "pt-BR",
+      "audio_notation_reason": "default",
+      "text_notation_reason": "default"
+     }
+    },
+    "language_presentation": {
+     "audio_notation": "BR",
+     "text_notation": "BR",
+     "is_original_audio": false,
+     "audio_locale": "pt-BR",
+     "text_locale": "pt-BR",
+     "audio_notation_reason": "default",
+     "text_notation_reason": "default"
+    }
+   },
+   {
+    "id": "G79H23Z8P",
+    "external_id": "SRZ.283734",
+    "channel_id": "crunchyroll",
+    "linked_resource_key": "cms:/series/G79H23Z8P",
+    "new": false,
+    "title": "Shangri-La Frontier",
+    "description": "\"Quando foi a última vez que joguei um jogo que não fosse um lixo?\" Este é um mundo num futuro próximo em que os jogos que usam telas para exibição são classificados como retrô. Qualquer coisa que não consiga acompanhar a tecnologia de VR de última geração é chamada de \"jogo porcaria\", e vários jogos porcaria são lançados dia após dia. Aqueles que dedicam suas vidas a dominar esses jogos são...",
+    "promo_title": "Shangri-La Frontier",
+    "promo_description": "\"Quando foi a última vez que joguei um jogo que não fosse um lixo?\" Este é um mundo num futuro próximo em que os jogos que usam telas para exibição são classificados como retrô. Qualquer coisa que não consiga acompanhar a tecnologia de VR de última geração é chamada de \"jogo porcaria\", e vários jogos porcaria são lançados dia após dia. Aqueles que dedicam suas vidas a dominar esses jogos são...",
+    "type": "series",
+    "slug": "",
+    "slug_title": "shangri-la-frontier",
+    "last_public": "2026-10-16T15:00:00.000Z",
+    "images": {
+     "poster_tall": [
+      [
+       {
+        "width": 60,
+        "height": 90,
+        "type": "poster_tall",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/60x90/catalog/crunchyroll/2060f63d21f0e55ec492721b1d5dfc3c.png"
+       },
+       {
+        "width": 120,
+        "height": 180,
+        "type": "poster_tall",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/120x180/catalog/crunchyroll/2060f63d21f0e55ec492721b1d5dfc3c.png"
+       },
+       {
+        "width": 240,
+        "height": 360,
+        "type": "poster_tall",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/240x360/catalog/crunchyroll/2060f63d21f0e55ec492721b1d5dfc3c.png"
+       },
+       {
+        "width": 480,
+        "height": 720,
+        "type": "poster_tall",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/2060f63d21f0e55ec492721b1d5dfc3c.png"
+       },
+       {
+        "width": 750,
+        "height": 1125,
+        "type": "poster_tall",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/750x1125/catalog/crunchyroll/2060f63d21f0e55ec492721b1d5dfc3c.png"
+       },
+       {
+        "width": 960,
+        "height": 1440,
+        "type": "poster_tall",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/960x1440/catalog/crunchyroll/2060f63d21f0e55ec492721b1d5dfc3c.png"
+       },
+       {
+        "width": 1125,
+        "height": 1688,
+        "type": "poster_tall",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1125x1688/catalog/crunchyroll/2060f63d21f0e55ec492721b1d5dfc3c.png"
+       },
+       {
+        "width": 1200,
+        "height": 1800,
+        "type": "poster_tall",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x1800/catalog/crunchyroll/2060f63d21f0e55ec492721b1d5dfc3c.png"
+       },
+       {
+        "width": 1560,
+        "height": 2340,
+        "type": "poster_tall",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1560x2340/catalog/crunchyroll/2060f63d21f0e55ec492721b1d5dfc3c.png"
+       }
+      ]
+     ],
+     "poster_wide": [
+      [
+       {
+        "width": 320,
+        "height": 180,
+        "type": "poster_wide",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/320x180/catalog/crunchyroll/e94ebb4c29b0a4da6faab80ee4e3c121.png"
+       },
+       {
+        "width": 600,
+        "height": 338,
+        "type": "poster_wide",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/600x338/catalog/crunchyroll/e94ebb4c29b0a4da6faab80ee4e3c121.png"
+       },
+       {
+        "width": 640,
+        "height": 360,
+        "type": "poster_wide",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/640x360/catalog/crunchyroll/e94ebb4c29b0a4da6faab80ee4e3c121.png"
+       },
+       {
+        "width": 800,
+        "height": 450,
+        "type": "poster_wide",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/800x450/catalog/crunchyroll/e94ebb4c29b0a4da6faab80ee4e3c121.png"
+       },
+       {
+        "width": 1200,
+        "height": 675,
+        "type": "poster_wide",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x675/catalog/crunchyroll/e94ebb4c29b0a4da6faab80ee4e3c121.png"
+       },
+       {
+        "width": 1440,
+        "height": 810,
+        "type": "poster_wide",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1440x810/catalog/crunchyroll/e94ebb4c29b0a4da6faab80ee4e3c121.png"
+       },
+       {
+        "width": 1600,
+        "height": 900,
+        "type": "poster_wide",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1600x900/catalog/crunchyroll/e94ebb4c29b0a4da6faab80ee4e3c121.png"
+       },
+       {
+        "width": 1920,
+        "height": 1080,
+        "type": "poster_wide",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1920x1080/catalog/crunchyroll/e94ebb4c29b0a4da6faab80ee4e3c121.png"
+       }
+      ]
+     ],
+     "promo_image": [
+      [
+       {
+        "width": 260,
+        "height": 288,
+        "type": "promo_image",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/260x288/catalog/crunchyroll/2060f63d21f0e55ec492721b1d5dfc3c.png"
+       }
+      ]
+     ]
+    },
+    "images_localized": {
+     "centered_background_small": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00117483-centered_background_small-ZXX",
+      "behavior": "localized",
+      "locale": "pt-BR"
+     },
+     "hero_background": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00117483-hero_background-ZXX",
+      "behavior": "localized",
+      "locale": "pt-BR"
+     },
+     "tile_artwork": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00117483-tile_artwork-ZXX",
+      "behavior": "localized",
+      "locale": "pt-BR"
+     },
+     "ultra_tall": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00117483-ultra_tall-ZXX",
+      "behavior": "localized",
+      "locale": "pt-BR"
+     },
+     "ultra_wide": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00117483-ultra_wide-ZXX",
+      "behavior": "localized",
+      "locale": "pt-BR"
+     },
+     "base_asset_16x9": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00117483-base_asset_16x9-en-US",
+      "behavior": "fallback",
+      "locale": "en-US"
+     },
+     "base_asset_2x3": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00117483-base_asset_2x3-en-US",
+      "behavior": "fallback",
+      "locale": "en-US"
+     },
+     "content_logo_monochromatic": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00117483-content_logo_monochromatic-en-US",
+      "behavior": "fallback",
+      "locale": "en-US"
+     },
+     "content_logo_polychromatic": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00117483-content_logo_polychromatic-en-US",
+      "behavior": "fallback",
+      "locale": "en-US"
+     },
+     "cover_artwork_horizontal": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00117483-cover_artwork_horizontal-en-US",
+      "behavior": "fallback",
+      "locale": "en-US"
+     },
+     "cover_artwork_square": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00117483-cover_artwork_square-en-US",
+      "behavior": "fallback",
+      "locale": "en-US"
+     },
+     "cover_artwork_vertical": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00117483-cover_artwork_vertical-en-US",
+      "behavior": "fallback",
+      "locale": "en-US"
+     },
+     "ultra_logo": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00117483-ultra_logo-en-US",
+      "behavior": "fallback",
+      "locale": "en-US"
+     }
+    },
+    "series_metadata": {
+     "availability_status": "available",
+     "extended_description": "",
+     "episode_count": 51,
+     "season_count": 2,
+     "extended_maturity_rating": {
+      "system": "cr-br-tv",
+      "rating": "A14",
+      "level": "M2",
+      "advisories": []
+     },
+     "maturity_ratings": [
+      "A14"
+     ],
+     "content_descriptors": [
+      "Linguagem Imprópria",
+      "Violência Fantasiosa",
+      "Drogas Lícitas"
+     ],
+     "content_descriptors_with_symbol": [
+      {
+       "label": "Linguagem Imprópria"
+      },
+      {
+       "label": "Violência Fantasiosa"
+      },
+      {
+       "label": "Drogas Lícitas"
+      }
+     ],
+     "is_mature": false,
+     "mature_blocked": false,
+     "is_subbed": true,
+     "is_dubbed": true,
+     "is_simulcast": false,
+     "linked_guid": "",
+     "availability_notes": "",
+     "audio_locales": [
+      "hi-IN",
+      "ar-SA",
+      "it-IT",
+      "ja-JP",
+      "pt-BR",
+      "en-US",
+      "fr-FR",
+      "te-IN",
+      "es-419",
+      "ta-IN",
+      "de-DE",
+      "es-ES"
+     ],
+     "subtitle_locales": [
+      "id-ID",
+      "de-DE",
+      "vi-VN",
+      "fr-FR",
+      "ms-MY",
+      "pl-PL",
+      "es-ES",
+      "zh-CN",
+      "en-US",
+      "ru-RU",
+      "ar-SA",
+      "zh-HK",
+      "th-TH",
+      "es-419",
+      "it-IT",
+      "pt-BR"
+     ],
+     "series_launch_year": 2023,
+     "awards": [
+      {
+       "text": "Indicado - Anime Awards 2025",
+       "icon_url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/width=48,height=48/awards/anime_award_icon.png",
+       "is_current_award": false,
+       "is_winner": false
+      }
+     ],
+     "tenant_categories": [
+      "Action",
+      "Fantasy",
+      "Shonen"
+     ],
+     "language_presentation": {
+      "audio_notation": "BR",
+      "text_notation": "BR",
+      "is_original_audio": false,
+      "audio_locale": "pt-BR",
+      "text_locale": "pt-BR",
+      "audio_notation_reason": "default",
+      "text_notation_reason": "default"
+     }
+    },
+    "language_presentation": {
+     "audio_notation": "BR",
+     "text_notation": "BR",
+     "is_original_audio": false,
+     "audio_locale": "pt-BR",
+     "text_locale": "pt-BR",
+     "audio_notation_reason": "default",
+     "text_notation_reason": "default"
+    }
+   },
+   {
+    "id": "GYZJ43JMR",
+    "external_id": "SRZ.277041",
+    "channel_id": "crunchyroll",
+    "linked_resource_key": "cms:/series/GYZJ43JMR",
+    "new": false,
+    "title": "That Time I Got Reincarnated as a Slime",
+    "description": "Mikami Satoru, funcionário de uma megacorporação, é apunhalado por um assassino nas ruas e renasce num mundo paralelo... Mas ele renasce como um slime! Jogado neste novo mundo com o nome Rimuru, ele assume a missão de criar um mundo que seja acolhedor para todas as raças.",
+    "promo_title": "That Time I Got Reincarnated as a Slime",
+    "promo_description": "Mikami Satoru, funcionário de uma megacorporação, é apunhalado por um assassino nas ruas e renasce num mundo paralelo... Mas ele renasce como um slime! Jogado neste novo mundo com o nome Rimuru, ele assume a missão de criar um mundo que seja acolhedor para todas as raças.",
+    "type": "series",
+    "slug": "",
+    "slug_title": "that-time-i-got-reincarnated-as-a-slime",
+    "last_public": "2026-10-16T15:00:00.000Z",
+    "images": {
+     "poster_tall": [
+      [
+       {
+        "width": 60,
+        "height": 90,
+        "type": "poster_tall",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/60x90/catalog/crunchyroll/73e5f88d8820852b8320290637ab7c49.png"
+       },
+       {
+        "width": 120,
+        "height": 180,
+        "type": "poster_tall",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/120x180/catalog/crunchyroll/73e5f88d8820852b8320290637ab7c49.png"
+       },
+       {
+        "width": 240,
+        "height": 360,
+        "type": "poster_tall",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/240x360/catalog/crunchyroll/73e5f88d8820852b8320290637ab7c49.png"
+       },
+       {
+        "width": 480,
+        "height": 720,
+        "type": "poster_tall",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/73e5f88d8820852b8320290637ab7c49.png"
+       },
+       {
+        "width": 750,
+        "height": 1125,
+        "type": "poster_tall",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/750x1125/catalog/crunchyroll/73e5f88d8820852b8320290637ab7c49.png"
+       },
+       {
+        "width": 960,
+        "height": 1440,
+        "type": "poster_tall",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/960x1440/catalog/crunchyroll/73e5f88d8820852b8320290637ab7c49.png"
+       },
+       {
+        "width": 1125,
+        "height": 1688,
+        "type": "poster_tall",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1125x1688/catalog/crunchyroll/73e5f88d8820852b8320290637ab7c49.png"
+       },
+       {
+        "width": 1200,
+        "height": 1800,
+        "type": "poster_tall",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x1800/catalog/crunchyroll/73e5f88d8820852b8320290637ab7c49.png"
+       },
+       {
+        "width": 1560,
+        "height": 2340,
+        "type": "poster_tall",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1560x2340/catalog/crunchyroll/73e5f88d8820852b8320290637ab7c49.png"
+       }
+      ]
+     ],
+     "poster_wide": [
+      [
+       {
+        "width": 320,
+        "height": 180,
+        "type": "poster_wide",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/320x180/catalog/crunchyroll/7a4cae45857540d3f7ade36ce9fae160.png"
+       },
+       {
+        "width": 600,
+        "height": 338,
+        "type": "poster_wide",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/600x338/catalog/crunchyroll/7a4cae45857540d3f7ade36ce9fae160.png"
+       },
+       {
+        "width": 640,
+        "height": 360,
+        "type": "poster_wide",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/640x360/catalog/crunchyroll/7a4cae45857540d3f7ade36ce9fae160.png"
+       },
+       {
+        "width": 800,
+        "height": 450,
+        "type": "poster_wide",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/800x450/catalog/crunchyroll/7a4cae45857540d3f7ade36ce9fae160.png"
+       },
+       {
+        "width": 1200,
+        "height": 675,
+        "type": "poster_wide",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x675/catalog/crunchyroll/7a4cae45857540d3f7ade36ce9fae160.png"
+       },
+       {
+        "width": 1440,
+        "height": 810,
+        "type": "poster_wide",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1440x810/catalog/crunchyroll/7a4cae45857540d3f7ade36ce9fae160.png"
+       },
+       {
+        "width": 1600,
+        "height": 900,
+        "type": "poster_wide",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1600x900/catalog/crunchyroll/7a4cae45857540d3f7ade36ce9fae160.png"
+       },
+       {
+        "width": 1920,
+        "height": 1080,
+        "type": "poster_wide",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1920x1080/catalog/crunchyroll/7a4cae45857540d3f7ade36ce9fae160.png"
+       }
+      ]
+     ],
+     "promo_image": [
+      [
+       {
+        "width": 260,
+        "height": 288,
+        "type": "promo_image",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/260x288/catalog/crunchyroll/73e5f88d8820852b8320290637ab7c49.png"
+       }
+      ]
+     ]
+    },
+    "images_localized": {
+     "centered_background_small": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00050707-centered_background_small-ZXX",
+      "behavior": "localized",
+      "locale": "pt-BR"
+     },
+     "hero_background": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00050707-hero_background-ZXX",
+      "behavior": "localized",
+      "locale": "pt-BR"
+     },
+     "tile_artwork": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00050707-tile_artwork-ZXX",
+      "behavior": "localized",
+      "locale": "pt-BR"
+     },
+     "ultra_tall": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00050707-ultra_tall-ZXX",
+      "behavior": "localized",
+      "locale": "pt-BR"
+     },
+     "ultra_wide": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00050707-ultra_wide-ZXX",
+      "behavior": "localized",
+      "locale": "pt-BR"
+     },
+     "base_asset_16x9": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00050707-base_asset_16x9-en-US",
+      "behavior": "fallback",
+      "locale": "en-US"
+     },
+     "base_asset_2x3": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00050707-base_asset_2x3-en-US",
+      "behavior": "fallback",
+      "locale": "en-US"
+     },
+     "content_logo_monochromatic": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00050707-content_logo_monochromatic-en-US",
+      "behavior": "fallback",
+      "locale": "en-US"
+     },
+     "content_logo_polychromatic": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00050707-content_logo_polychromatic-en-US",
+      "behavior": "fallback",
+      "locale": "en-US"
+     },
+     "cover_artwork_horizontal": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00050707-cover_artwork_horizontal-en-US",
+      "behavior": "fallback",
+      "locale": "en-US"
+     },
+     "cover_artwork_square": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00050707-cover_artwork_square-en-US",
+      "behavior": "fallback",
+      "locale": "en-US"
+     },
+     "cover_artwork_vertical": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00050707-cover_artwork_vertical-en-US",
+      "behavior": "fallback",
+      "locale": "en-US"
+     },
+     "ultra_logo": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00050707-ultra_logo-en-US",
+      "behavior": "fallback",
+      "locale": "en-US"
+     }
+    },
+    "series_metadata": {
+     "availability_status": "available",
+     "extended_description": "",
+     "episode_count": 109,
+     "season_count": 6,
+     "extended_maturity_rating": {
+      "system": "cr-br-tv",
+      "rating": "A14",
+      "level": "M2",
+      "advisories": []
+     },
+     "maturity_ratings": [
+      "A14"
+     ],
+     "content_descriptors": [
+      "Violência",
+      "Conteúdo Sexual",
+      "Drogas Lícitas",
+      "Linguagem Imprópria"
+     ],
+     "content_descriptors_with_symbol": [
+      {
+       "label": "Violência"
+      },
+      {
+       "label": "Conteúdo Sexual"
+      },
+      {
+       "label": "Drogas Lícitas"
+      },
+      {
+       "label": "Linguagem Imprópria"
+      }
+     ],
+     "is_mature": false,
+     "mature_blocked": false,
+     "is_subbed": true,
+     "is_dubbed": true,
+     "is_simulcast": false,
+     "linked_guid": "",
+     "availability_notes": "",
+     "audio_locales": [
+      "ru-RU",
+      "es-419",
+      "fr-FR",
+      "pt-BR",
+      "en-US",
+      "es-ES",
+      "de-DE",
+      "ar-SA",
+      "it-IT",
+      "ja-JP"
+     ],
+     "subtitle_locales": [
+      "id-ID",
+      "pt-BR",
+      "es-419",
+      "it-IT",
+      "es-ES",
+      "ru-RU",
+      "fr-FR",
+      "ar-SA",
+      "en-US",
+      "pl-PL",
+      "de-DE",
+      "th-TH",
+      "vi-VN",
+      "ms-MY"
+     ],
+     "series_launch_year": 2018,
+     "awards": [
+      {
+       "text": "Vencedor - Anime Awards 2022",
+       "icon_url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/width=48,height=48/awards/anime_award_icon.png",
+       "is_current_award": false,
+       "is_winner": true
+      },
+      {
+       "text": "Vencedor - Anime Awards 2019",
+       "icon_url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/width=48,height=48/awards/anime_award_icon.png",
+       "is_current_award": false,
+       "is_winner": true
+      },
+      {
+       "text": "Indicado - Anime Awards 2025",
+       "icon_url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/width=48,height=48/awards/anime_award_icon.png",
+       "is_current_award": false,
+       "is_winner": false
+      }
+     ],
+     "tenant_categories": [
+      "Fantasy",
+      "Adventure",
+      "Comedy"
+     ],
+     "language_presentation": {
+      "audio_notation": "BR",
+      "text_notation": "BR",
+      "is_original_audio": false,
+      "audio_locale": "pt-BR",
+      "text_locale": "pt-BR",
+      "audio_notation_reason": "default",
+      "text_notation_reason": "default"
+     }
+    },
+    "language_presentation": {
+     "audio_notation": "BR",
+     "text_notation": "BR",
+     "is_original_audio": false,
+     "audio_locale": "pt-BR",
+     "text_locale": "pt-BR",
+     "audio_notation_reason": "default",
+     "text_notation_reason": "default"
+    }
+   }
+  ],
+  "meta": {}
+ }
+}

@@ -66,14 +66,15 @@ async function chegarNaHome() {
     return (b||document.body).innerText||''})()`)).replace(/\s+/g, ' ').slice(0, 300);
 }
 
-// a WebM (Matroska) with two text subtitles of its own, like the MKVs addons hand out: the PC must hide them
+// a WebM (Matroska) with two text subtitles of its own, like the MKVs addons hand out: the PC must hide them. 60 s:
+// the seek checks run ~20 s into it (with 20 s, +6 s went past the end)
 let LEGENDAS = '';
 function fazerLegendas() {
   try {
     const dir = fs.mkdtempSync(path.join(require('os').tmpdir(), 'or-nuvio-'));
-    fs.writeFileSync(path.join(dir, 'en.srt'), '1\n00:00:00,000 --> 00:00:20,000\nEnglish line\n');
-    fs.writeFileSync(path.join(dir, 'pt.srt'), '1\n00:00:00,000 --> 00:00:20,000\nLinha em português\n');
-    execFileSync('ffmpeg', ['-loglevel', 'error', '-y', '-f', 'lavfi', '-i', 'testsrc=size=320x240:rate=25:duration=20', '-f', 'lavfi', '-i', 'sine=duration=20',
+    fs.writeFileSync(path.join(dir, 'en.srt'), '1\n00:00:00,000 --> 00:01:00,000\nEnglish line\n');
+    fs.writeFileSync(path.join(dir, 'pt.srt'), '1\n00:00:00,000 --> 00:01:00,000\nLinha em português\n');
+    execFileSync('ffmpeg', ['-loglevel', 'error', '-y', '-f', 'lavfi', '-i', 'testsrc=size=320x240:rate=25:duration=60', '-f', 'lavfi', '-i', 'sine=duration=60',
       '-i', path.join(dir, 'en.srt'), '-i', path.join(dir, 'pt.srt'), '-map', '0', '-map', '1', '-map', '2', '-map', '3',
       '-c:v', 'libvpx-vp9', '-b:v', '300k', '-deadline', 'realtime', '-cpu-used', '8', '-c:a', 'libopus', '-c:s', 'webvtt', '-disposition:s:0', 'default',
       '-metadata:s:s:0', 'language=eng', '-metadata:s:s:1', 'language=por', path.join(dir, 'legendas.webm')]);
@@ -271,8 +272,20 @@ function addon() {
         const itens = await pg(`JSON.stringify([].map.call(document.querySelectorAll('.player-dialog-item'), function(e){return (e.textContent||'').trim().replace(/\\s+/g,' ')}))`);
         const fora = await pg(`(function(){var v=window.__orVideo(); return v.ownerDocument===parent.document && document.documentElement.classList.contains('or-video-fora') && getComputedStyle(document.body).backgroundColor})()`);
         ok(fora === 'rgba(0, 0, 0, 0)', 'o <video> do Nuvio toca fora do quadro reduzido (tela cheia, sem escala; quadro transparente por cima): ' + fora);
-        // Nuvio turns a subtitle on with mode "showing": the TV keeps it hidden and we draw it (the TV's font)
-        await pg(`(function(){var ts=window.__orVideo().textTracks; for(var i=0;i<ts.length;i++) ts[i].mode = /^pt/.test(ts[i].language) ? 'showing' : 'disabled'; return 1})()`);
+        // Nuvio turns a subtitle on with mode "showing": the TV keeps it hidden and we draw it (the TV's font). Chosen
+        // in Nuvio's own panel (← to its language rail, OK on "Portuguese" = its built-in track): since 1.6.1 Nuvio owns
+        // the choice and undoes a mode set from outside within ~150 ms (2026-12-18)
+        const FOCADO = `(function(){var f=document.querySelector('.player-dialog-item.focused'); return f ? f.getAttribute('data-subtitle-rail')+'|'+(f.textContent||'').trim().replace(/\\s+/g,' ') : ''})()`;
+        await c.tecla(37, 'ArrowLeft'); await espera(400);
+        for (let k = 0; k < 60; k++) {
+          const f = await pg(FOCADO);
+          if (/^language\|Portuguese\d/.test(f)) break;
+          const lista = JSON.parse(await pg(`JSON.stringify([].map.call(document.querySelectorAll('.player-dialog-item[data-subtitle-rail="language"]'), function(e){return (e.textContent||'').trim().replace(/\\s+/g,' ')}))`));
+          const atual = lista.indexOf(f.replace(/^language\|/, '')), alvo = lista.findIndex((x) => /^Portuguese\d/.test(x));
+          if (alvo < 0 || !/^language\|/.test(f)) break;
+          await c.tecla(atual > alvo ? 38 : 40, atual > alvo ? 'ArrowUp' : 'ArrowDown'); await espera(200);
+        }
+        await c.tecla(13, 'Enter'); await espera(1000);
         const fala = await ateQue(async () => pg(`(function(){var ts=window.__orVideo().textTracks; for(var i=0;i<ts.length;i++) if(/^pt/.test(ts[i].language) && ts[i].cues && ts[i].cues.length) return ts[i].cues[0].text; return ''})()`), 12000);
         ok(faixas && /Portugu/.test(itens) && fala === 'Linha em português',
            'legendas do arquivo no painel do Nuvio, lidas pelo PC (' + faixas + ' · ' + JSON.stringify(fala) + ' · ' + itens.slice(0, 120) + ')');

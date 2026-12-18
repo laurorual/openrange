@@ -1,0 +1,137 @@
+{
+ "caminho": "/accounts/v1/me/multiprofile",
+ "status": 200,
+ "corpo": {
+  "tier_max_profiles": 5,
+  "max_profiles": 5,
+  "profiles": [
+   {
+    "profile_id": "00000000-0000-4000-8000-000000000001",
+    "profile_name": "Perfil 1",
+    "profile_type": "aggretsuko",
+    "can_switch": true,
+    "is_primary": true,
+    "is_selected": true,
+    "avatar": "1021-to-your-eternity-fushi.png",
+    "wallpaper": "iminlovewiththevillainess_avatarbackground_background_03.png",
+    "maturity_rating": "M3",
+    "manga_maturity_rating": "18",
+    "extended_maturity_rating": {
+     "AU": "R 18+",
+     "BR": "18",
+     "IN": "A",
+     "KR": "15",
+     "UN": "18"
+    },
+    "preferred_communication_language": "en-US",
+    "preferred_content_audio_language": "ja-JP",
+    "preferred_content_subtitle_language": "pt-BR",
+    "prefer_description_audio_role": false,
+    "prefer_closed_captions": false,
+    "do_not_sell": true
+   },
+   {
+    "profile_id": "00000000-0000-4000-8000-000000000014",
+    "profile_name": "Perfil 2",
+    "profile_type": "aggretsuko",
+    "can_switch": true,
+    "is_primary": false,
+    "is_selected": false,
+    "avatar": "02_yuno-avatar.png",
+    "wallpaper": "areturnersmagicshouldbespecial_s2_background.png",
+    "maturity_rating": "M3",
+    "manga_maturity_rating": "18",
+    "extended_maturity_rating": {
+     "AU": "R 18+",
+     "BR": "18",
+     "IN": "A",
+     "KR": "15",
+     "UN": "18"
+    },
+    "preferred_communication_language": "en-US",
+    "preferred_content_audio_language": "pt-BR",
+    "preferred_content_subtitle_language": "pt-BR",
+    "prefer_description_audio_role": false,
+    "prefer_closed_captions": false,
+    "do_not_sell": false,
+    "age_consent": false
+   },
+   {
+    "profile_id": "00000000-0000-4000-8000-000000000015",
+    "profile_name": "Perfil 3",
+    "profile_type": "aggretsuko",
+    "can_switch": true,
+    "is_primary": false,
+    "is_selected": false,
+    "avatar": "1022-to-your-eternity-joann.png",
+    "wallpaper": "towerofgod_avatarbackground_02_background.png",
+    "maturity_rating": "M3",
+    "manga_maturity_rating": "18",
+    "extended_maturity_rating": {
+     "AU": "R 18+",
+     "BR": "18",
+     "IN": "A",
+     "KR": "15",
+     "UN": "18"
+    },
+    "preferred_communication_language": "en-US",
+    "prefer_description_audio_role": false,
+    "prefer_closed_captions": false,
+    "do_not_sell": false,
+    "age_consent": false
+   },
+   {
+    "profile_id": "00000000-0000-4000-8000-000000000016",
+    "profile_name": "Perfil 4",
+    "profile_type": "aggretsuko",
+    "can_switch": true,
+    "is_primary": false,
+    "is_selected": false,
+    "avatar": "1044-jujutsu-kaisen-satoru-gojo.png",
+    "wallpaper": "default.png",
+    "maturity_rating": "M2",
+    "manga_maturity_rating": "16",
+    "extended_maturity_rating": {
+     "AU": "MA 15+",
+     "BR": "16",
+     "IN": "U/A 16+",
+     "KR": "15",
+     "UN": "16"
+    },
+    "preferred_communication_language": "en-US",
+    "preferred_content_audio_language": "pt-BR",
+    "preferred_content_subtitle_language": "pt-BR",
+    "prefer_description_audio_role": false,
+    "prefer_closed_captions": false,
+    "do_not_sell": false,
+    "age_consent": false
+   },
+   {
+    "profile_id": "00000000-0000-4000-8000-000000000017",
+    "profile_name": "Perfil 5",
+    "profile_type": "aggretsuko",
+    "can_switch": true,
+    "is_primary": false,
+    "is_selected": false,
+    "avatar": "01_asta-avatar.png",
+    "wallpaper": "iminlovewiththevillainess_avatarbackground_background_04.png",
+    "maturity_rating": "M3",
+    "manga_maturity_rating": "18",
+    "extended_maturity_rating": {
+     "AU": "MA 15+",
+     "BR": "18",
+     "IN": "U/A 16+",
+     "KR": "15",
+     "UN": "16"
+    },
+    "preferred_communication_language": "en-US",
+    "preferred_content_audio_language": "ja-JP",
+    "preferred_content_subtitle_language": "pt-BR",
+    "prefer_description_audio_role": false,
+    "prefer_closed_captions": false,
+    "do_not_sell": false,
+    "age_consent": false
+   }
+  ]
+ }
+}

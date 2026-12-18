@@ -1,0 +1,523 @@
+{
+ "caminho": "/content/v2/discover/seasonal_tags?locale=pt-BR",
+ "status": 200,
+ "corpo": {
+  "total": 73,
+  "data": [
+   {
+    "id": "winter-2027",
+    "localization": {
+     "title": "Inverno 2027",
+     "description": ""
+    }
+   },
+   {
+    "id": "fall-2026",
+    "localization": {
+     "title": "Outono 2026",
+     "description": ""
+    }
+   },
+   {
+    "id": "summer-2026",
+    "localization": {
+     "title": "Verão 2026",
+     "description": ""
+    }
+   },
+   {
+    "id": "spring-2026",
+    "localization": {
+     "title": "Primavera 2026",
+     "description": ""
+    }
+   },
+   {
+    "id": "winter-2026",
+    "localization": {
+     "title": "Inverno 2026",
+     "description": ""
+    }
+   },
+   {
+    "id": "fall-2025",
+    "localization": {
+     "title": "Outono 2025",
+     "description": ""
+    }
+   },
+   {
+    "id": "summer-2025",
+    "localization": {
+     "title": "Verão 2025",
+     "description": ""
+    }
+   },
+   {
+    "id": "spring-2025",
+    "localization": {
+     "title": "Primavera 2025",
+     "description": ""
+    }
+   },
+   {
+    "id": "winter-2025",
+    "localization": {
+     "title": "Inverno 2025",
+     "description": ""
+    }
+   },
+   {
+    "id": "fall-2024",
+    "localization": {
+     "title": "Outono 2024",
+     "description": ""
+    }
+   },
+   {
+    "id": "summer-2024",
+    "localization": {
+     "title": "Verão 2024",
+     "description": ""
+    }
+   },
+   {
+    "id": "spring-2024",
+    "localization": {
+     "title": "Primavera 2024",
+     "description": ""
+    }
+   },
+   {
+    "id": "winter-2024",
+    "localization": {
+     "title": "Inverno 2024",
+     "description": ""
+    }
+   },
+   {
+    "id": "fall-2023",
+    "localization": {
+     "title": "Outono 2023",
+     "description": ""
+    }
+   },
+   {
+    "id": "summer-2023",
+    "localization": {
+     "title": "Verão 2023",
+     "description": ""
+    }
+   },
+   {
+    "id": "spring-2023",
+    "localization": {
+     "title": "Primavera 2023",
+     "description": ""
+    }
+   },
+   {
+    "id": "winter-2023",
+    "localization": {
+     "title": "Inverno 2023",
+     "description": ""
+    }
+   },
+   {
+    "id": "fall-2022",
+    "localization": {
+     "title": "Outono 2022",
+     "description": ""
+    }
+   },
+   {
+    "id": "summer-2022",
+    "localization": {
+     "title": "Verão 2022",
+     "description": ""
+    }
+   },
+   {
+    "id": "spring-2022",
+    "localization": {
+     "title": "Primavera 2022",
+     "description": ""
+    }
+   },
+   {
+    "id": "winter-2022",
+    "localization": {
+     "title": "Inverno 2022",
+     "description": ""
+    }
+   },
+   {
+    "id": "fall-2021",
+    "localization": {
+     "title": "Outono 2021",
+     "description": ""
+    }
+   },
+   {
+    "id": "summer-2021",
+    "localization": {
+     "title": "Verão 2021",
+     "description": ""
+    }
+   },
+   {
+    "id": "spring-2021",
+    "localization": {
+     "title": "Primavera 2021",
+     "description": ""
+    }
+   },
+   {
+    "id": "winter-2021",
+    "localization": {
+     "title": "Inverno 2021",
+     "description": ""
+    }
+   },
+   {
+    "id": "fall-2020",
+    "localization": {
+     "title": "Outono 2020",
+     "description": ""
+    }
+   },
+   {
+    "id": "summer-2020",
+    "localization": {
+     "title": "Verão 2020",
+     "description": ""
+    }
+   },
+   {
+    "id": "spring-2020",
+    "localization": {
+     "title": "Primavera 2020",
+     "description": ""
+    }
+   },
+   {
+    "id": "winter-2020",
+    "localization": {
+     "title": "Inverno 2020",
+     "description": ""
+    }
+   },
+   {
+    "id": "fall-2019",
+    "localization": {
+     "title": "Outono 2019",
+     "description": ""
+    }
+   },
+   {
+    "id": "summer-2019",
+    "localization": {
+     "title": "Verão 2019",
+     "description": ""
+    }
+   },
+   {
+    "id": "spring-2019",
+    "localization": {
+     "title": "Primavera 2019",
+     "description": ""
+    }
+   },
+   {
+    "id": "winter-2019",
+    "localization": {
+     "title": "Inverno 2019",
+     "description": ""
+    }
+   },
+   {
+    "id": "fall-2018",
+    "localization": {
+     "title": "Outono 2018",
+     "description": ""
+    }
+   },
+   {
+    "id": "summer-2018",
+    "localization": {
+     "title": "Verão 2018",
+     "description": ""
+    }
+   },
+   {
+    "id": "spring-2018",
+    "localization": {
+     "title": "Primavera 2018",
+     "description": ""
+    }
+   },
+   {
+    "id": "winter-2018",
+    "localization": {
+     "title": "Inverno 2018",
+     "description": ""
+    }
+   },
+   {
+    "id": "fall-2017",
+    "localization": {
+     "title": "Outono 2017",
+     "description": ""
+    }
+   },
+   {
+    "id": "summer-2017",
+    "localization": {
+     "title": "Verão 2017",
+     "description": ""
+    }
+   },
+   {
+    "id": "spring-2017",
+    "localization": {
+     "title": "Primavera 2017",
+     "description": ""
+    }
+   },
+   {
+    "id": "winter-2017",
+    "localization": {
+     "title": "Inverno 2017",
+     "description": ""
+    }
+   },
+   {
+    "id": "fall-2016",
+    "localization": {
+     "title": "Outono 2016",
+     "description": ""
+    }
+   },
+   {
+    "id": "summer-2016",
+    "localization": {
+     "title": "Verão 2016",
+     "description": ""
+    }
+   },
+   {
+    "id": "spring-2016",
+    "localization": {
+     "title": "Primavera 2016",
+     "description": ""
+    }
+   },
+   {
+    "id": "winter-2016",
+    "localization": {
+     "title": "Inverno 2016",
+     "description": ""
+    }
+   },
+   {
+    "id": "fall-2015",
+    "localization": {
+     "title": "Outono 2015",
+     "description": ""
+    }
+   },
+   {
+    "id": "summer-2015",
+    "localization": {
+     "title": "Verão 2015",
+     "description": ""
+    }
+   },
+   {
+    "id": "spring-2015",
+    "localization": {
+     "title": "Primavera 2015",
+     "description": ""
+    }
+   },
+   {
+    "id": "winter-2015",
+    "localization": {
+     "title": "Inverno 2015",
+     "description": ""
+    }
+   },
+   {
+    "id": "fall-2014",
+    "localization": {
+     "title": "Outono 2014",
+     "description": ""
+    }
+   },
+   {
+    "id": "summer-2014",
+    "localization": {
+     "title": "Verão 2014",
+     "description": ""
+    }
+   },
+   {
+    "id": "spring-2014",
+    "localization": {
+     "title": "Primavera 2014",
+     "description": ""
+    }
+   },
+   {
+    "id": "winter-2014",
+    "localization": {
+     "title": "Inverno 2014",
+     "description": ""
+    }
+   },
+   {
+    "id": "fall-2013",
+    "localization": {
+     "title": "Outono 2013",
+     "description": ""
+    }
+   },
+   {
+    "id": "summer-2013",
+    "localization": {
+     "title": "Verão 2013",
+     "description": ""
+    }
+   },
+   {
+    "id": "spring-2013",
+    "localization": {
+     "title": "Primavera 2013",
+     "description": ""
+    }
+   },
+   {
+    "id": "winter-2013",
+    "localization": {
+     "title": "Inverno 2013",
+     "description": ""
+    }
+   },
+   {
+    "id": "fall-2012",
+    "localization": {
+     "title": "Outono 2012",
+     "description": ""
+    }
+   },
+   {
+    "id": "summer-2012",
+    "localization": {
+     "title": "Verão 2012",
+     "description": ""
+    }
+   },
+   {
+    "id": "spring-2012",
+    "localization": {
+     "title": "Primavera 2012",
+     "description": ""
+    }
+   },
+   {
+    "id": "winter-2012",
+    "localization": {
+     "title": "Inverno 2012",
+     "description": ""
+    }
+   },
+   {
+    "id": "fall-2011",
+    "localization": {
+     "title": "Outono 2011",
+     "description": ""
+    }
+   },
+   {
+    "id": "summer-2011",
+    "localization": {
+     "title": "Verão 2011",
+     "description": ""
+    }
+   },
+   {
+    "id": "spring-2011",
+    "localization": {
+     "title": "Primavera 2011",
+     "description": ""
+    }
+   },
+   {
+    "id": "winter-2011",
+    "localization": {
+     "title": "Inverno 2011",
+     "description": ""
+    }
+   },
+   {
+    "id": "fall-2010",
+    "localization": {
+     "title": "Outono 2010",
+     "description": ""
+    }
+   },
+   {
+    "id": "summer-2010",
+    "localization": {
+     "title": "Verão 2010",
+     "description": ""
+    }
+   },
+   {
+    "id": "spring-2010",
+    "localization": {
+     "title": "Primavera 2010",
+     "description": ""
+    }
+   },
+   {
+    "id": "winter-2010",
+    "localization": {
+     "title": "Inverno 2010",
+     "description": ""
+    }
+   },
+   {
+    "id": "fall-2009",
+    "localization": {
+     "title": "Outono 2009",
+     "description": ""
+    }
+   },
+   {
+    "id": "summer-2009",
+    "localization": {
+     "title": "Verão 2009",
+     "description": ""
+    }
+   },
+   {
+    "id": "spring-2009",
+    "localization": {
+     "title": "Primavera 2009",
+     "description": ""
+    }
+   },
+   {
+    "id": "winter-2009",
+    "localization": {
+     "title": "Inverno 2009",
+     "description": ""
+    }
+   }
+  ],
+  "meta": {
+   "locale": "pt-BR"
+  }
+ }
+}

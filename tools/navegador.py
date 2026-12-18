@@ -194,6 +194,7 @@ class Navegador:
         self.v_janela, self.v_inicio_hls = JANELA, None
         self.pausas = []            # [first, last] segments captured while the page was paused (last None: still)
         self.v_pausado = None       # the page's video paused, as last reported
+        self.v_fluir_ate = 0.0      # until then no pause is cut (the TV is unloading its player: fluir())
         threading.Thread(target=self._zelador, daemon=True).start()
 
     # ---------- start / stop ----------
@@ -467,8 +468,14 @@ class Navegador:
                 novo = dados["estado"]
                 if novo.get("modo") != self.estado.get("modo"):
                     _log(f"modo {novo.get('modo')} ({_sem_query(novo.get('url', ''))})")
-                pausado = (novo.get("video") or {}).get("pausado")
-                if pausado is not None and pausado != self.v_pausado:
+                v = novo.get("video") or {}
+                # Only a real pause is cut out of the TV's stream (the TV paused its own <video> too). A video that
+                # played to its end, or a page out of video mode, keeps the stream flowing: the TV's player kept
+                # waiting for segments the cut left out, and unloading it then froze the TV's page for minutes,
+                # until the stream grew again (2026-12-17, end of a Crunchyroll episode, then Back).
+                pausado = (bool(v.get("pausado")) and not v.get("fim") and novo.get("modo") == "video"
+                           and time.time() > self.v_fluir_ate)
+                if pausado != self.v_pausado:
                     self.v_pausado = pausado
                     self._pausa(pausado)
                 self.estado = novo
@@ -555,7 +562,7 @@ class Navegador:
             pasta.mkdir(parents=True)
             self.sessao_v = sid
             self.v_inicio = time.time()
-            self.pausas, self.v_pausado = [], None
+            self.pausas, self.v_pausado, self.v_fluir_ate = [], None, 0.0
             self.v_seg = seg if seg in SEGS_OK else SEG
             self.v_janela = janela if isinstance(janela, int) and 1 <= janela <= 6 else JANELA
             self.v_inicio_hls = inicio if isinstance(inicio, float) and -10 <= inicio < 0 else None
@@ -612,6 +619,15 @@ class Navegador:
                 _log(f"vídeo ao vivo: pausa cortada da transmissão (segmentos {self.pausas[-1][0]}–{k - 1})")
             else:
                 self.pausas.pop()                             # too short to cut a whole segment
+
+    def fluir(self, s=30):
+        """The TV is about to unload its player: an open pause cut ends now and none starts for s seconds, so the
+        live playlist grows again (unloading a player starved of segments froze the TV's page, 2026-12-17)."""
+        with _mudou:
+            self.v_fluir_ate = time.time() + s
+            if self.v_pausado:
+                self.v_pausado = False
+                self._pausa(False)
 
     def _cortado(self, k):
         return any(ini <= k and (fim is None or k <= fim) for ini, fim in self.pausas)
@@ -841,7 +857,10 @@ def get(h, caminho, q):
         if not NAV.garantir():
             return _json(h, {"erro": NAV.erro, "fase": NAV.fase}, 503)
         url = NAV.estado.get("url", "")
-        if not any(urllib.parse.urlsplit(url).netloc.endswith(d) for d in site["dominios"]) or um("inicio") == "1":
+        partes = urllib.parse.urlsplit(url)
+        # the native Crunchyroll app parks the tab on the site's robots.txt (tools/crunchyroll.py): not the site
+        if (not any(partes.netloc.endswith(d) for d in site["dominios"]) or partes.path == "/robots.txt"
+                or um("inicio") == "1"):
             NAV.comando({"tipo": "abrir", "url": site["url"]})
         NAV.comando({"tipo": "tv"})                    # the TV is (back) on it: the extension resends its state
         return _json(h, {"ok": True, "versao": NAV.versao})

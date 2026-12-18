@@ -37,7 +37,7 @@ browser.webNavigation.onCommitted.addListener(function (d) {
 
 function modo() {
   if (topo.forcaModo) return topo.forcaModo;
-  return video && video.grande && (video.tocando || video.t > 1) ? 'video' : 'nav';
+  return video && video.grande && (video.tocando || video.t > 1) && !video.acabou ? 'video' : 'nav';
 }
 
 function relatar(ja) {
@@ -45,7 +45,7 @@ function relatar(ja) {
     modo: modo(), url: topo.url || '', titulo: topo.titulo || '', foco: topo.foco || null,
     editavel: !!topo.editavel, inicial: !!topo.inicial, site: topo.site || '', aviso: topo.aviso || '',
     controles: !!topo.controles, pular: topo.pular || '',
-    video: video ? { t: video.t, dur: video.dur, pausado: video.pausado, carregando: video.carregando,
+    video: video ? { t: video.t, dur: video.dur, pausado: video.pausado, fim: !!video.fim, carregando: video.carregando,
                      titulo: video.titulo || topo.tituloVideo || '' } : null
   };
   var semTempo = JSON.stringify(e, function (k, v) { return k === 't' ? undefined : v; });
@@ -67,10 +67,34 @@ browser.runtime.onMessage.addListener(function (m, sender) {
       }
     } else if (quadroVideo === sender.frameId) { video = null; quadroVideo = null; }
     relatar(false);
+  } else if (m.tipo === 'cr-cred') {
+    return Promise.resolve(/(^|\.)crunchyroll\.com$/.test(new URL(sender.url).hostname) ? crCred : null);
   } else if (m.tipo === 'para-video') {
     return paraVideo(m.cmd);
   }
 });
+
+// ---------------- Crunchyroll's API credentials (www/crunchyroll/, tools/crunchyroll.py) ----------------
+// The site's own token request is watched (its Basic client header and form: device id/type, profile), so the
+// Crunchyroll tab can ask for fresh tokens by itself, even parked on a page without the site's app. The token and
+// these values never leave Firefox: API calls run in the tab (sites.js, crunchyroll.api).
+var CR_TOKEN = 'https://www.crunchyroll.com/auth/v1/token';
+var crCred = null, crForms = {};
+browser.storage.local.get('crCred').then(function (r) { if (r && r.crCred && !crCred) crCred = r.crCred; }, function () {});
+browser.webRequest.onBeforeRequest.addListener(function (d) {
+  if (d.method === 'POST' && d.requestBody && d.requestBody.formData) crForms[d.requestId] = d.requestBody.formData;
+}, { urls: [CR_TOKEN] }, ['requestBody']);
+browser.webRequest.onBeforeSendHeaders.addListener(function (d) {
+  var form = crForms[d.requestId]; delete crForms[d.requestId];
+  if (d.tabId < 0) return;                                      // ours (the extension's own) are not the site's
+  var auth = (d.requestHeaders || []).filter(function (h) { return /^authorization$/i.test(h.name); })[0];
+  if (!auth || !/^Basic /.test(auth.value) || !form) return;
+  var f = {};
+  Object.keys(form).forEach(function (k) { f[k] = form[k][0]; });
+  if (f.grant_type !== 'etp_rt_cookie') return;
+  crCred = { basic: auth.value, form: f, em: Date.now() };
+  browser.storage.local.set({ crCred: crCred }).catch(function () {});
+}, { urls: [CR_TOKEN] }, ['requestHeaders']);
 
 function paraVideo(cmd) {
   if (quadroVideo === null) return Promise.resolve({ erro: 'sem vídeo' });
@@ -92,7 +116,9 @@ function executar(c) {
 
 function ciclo() {
   fetch(BASE + 'comandos?espera=20&s=' + OR_CFG.segredo).then(function (r) { return r.json(); }).then(function (cmds) {
-    return (cmds || []).reduce(function (p, c) { return p.then(function () { return executar(c); }); }, Promise.resolve());
+    // the native app's API calls run at once, side by side: a slow one never holds a key back
+    var seq = (cmds || []).filter(function (c) { if (/^cr-/.test(c.tipo)) { executar(c); return false; } return true; });
+    return seq.reduce(function (p, c) { return p.then(function () { return executar(c); }); }, Promise.resolve());
   }).catch(function () { return new Promise(function (r) { setTimeout(r, 1000); }); }).then(ciclo);
 }
 ciclo();

@@ -68,6 +68,7 @@ import repos  # noqa: E402  (apps from GitHub repositories, served on <repo>.app
 import mkvfiltro  # noqa: E402  (MKV with its embedded subtitles switched off, for the TV's player)
 import conversao  # noqa: E402  (what the TV can't play, converted by the PC into HLS, M4.4)
 import navegador  # noqa: E402  (DRM sites in an invisible Firefox on the PC, shown on the TV, M4.1)
+import crunchyroll  # noqa: E402  (the native Crunchyroll app's API through that Firefox, M4.8)
 import atualizacoes  # noqa: E402  (update check of repository apps: launcher + panel banner)
 
 RAIZ = Path(__file__).resolve().parent.parent
@@ -92,6 +93,7 @@ LOJA_JANELA_S = 15
 loja_liberada = {}                                   # client IP -> time.monotonic() deadline
 ICONES_REAL = "https://icons.netrange.com/"
 MAX_CORPO = 512 * 1024
+MAX_CORPO_EXT = 16 * 1024 * 1024
 CFG = config.carregar()
 PORTA_HTTP = int(os.environ.get("PORTA_HTTP", CFG["portas"]["http"]))
 PORTA_HTTPS = int(os.environ.get("PORTA_HTTPS", CFG["portas"]["https"]))
@@ -538,6 +540,8 @@ class Handler(BaseHTTPRequestHandler):
             return self.hls(caminho)
         if caminho.startswith("/api/nav/"):
             return navegador.get(self, caminho, parse_qs(urlsplit(self.path).query))
+        if caminho.startswith("/api/cr/") and self.host != HOST_API:
+            return crunchyroll.get(self, caminho, parse_qs(urlsplit(self.path).query))
         if caminho.startswith("/openrange/controle"):    # our own TV pages (www/lib/controle.js), like Nuvio's
             return self.controle("GET", caminho, b"")
         return self.estatico(caminho)
@@ -985,8 +989,10 @@ class Handler(BaseHTTPRequestHandler):
     def do_POST(self):
         self.preparar()
         n = int(self.headers.get("Content-Length") or 0)
-        corpo = self.rfile.read(min(n, MAX_CORPO))
         caminho = urlsplit(self.path).path
+        # the PC browser extension's results carry whole API answers (a long season's episodes: over 512 KB)
+        grande = caminho == "/api/nav/ext/estado" and self.client_address[0] == "127.0.0.1"
+        corpo = self.rfile.read(min(n, MAX_CORPO_EXT if grande else MAX_CORPO))
         if self.host != HOST_API and caminho.startswith("/openrange/conta/") and self._oficial():
             return self.conta("POST", caminho, corpo)
         if self.host != HOST_API and caminho.startswith("/api/par/"):
@@ -999,6 +1005,8 @@ class Handler(BaseHTTPRequestHandler):
             return self.controle("POST", caminho, corpo)
         if self.host != HOST_API and caminho.startswith("/api/nav/"):
             return navegador.post(self, caminho, corpo)
+        if self.host != HOST_API and caminho.startswith("/api/cr/"):
+            return crunchyroll.post(self, caminho, corpo)
         if self.host != HOST_API and caminho == "/relatorio":
             RELATORIOS.mkdir(parents=True, exist_ok=True)
             try:

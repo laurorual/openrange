@@ -120,13 +120,68 @@ OR_SITES.lista.crunchyroll = {
     if (b) return (b.getAttribute('aria-label') || b.textContent).trim();
     return t ? cr.ROTULOS[t.tipo] : '';
   },
+  // the segment's end through the timeline when the segment is known: the site's own button pauses the video (its
+  // "Pular créditos" left it paused at 1419.9 of 1420: no "ended", no autoplay, 2026-12-17); a seek to 0.5 s before
+  // the end keeps it playing and the site's autoplay loads the next episode
   pular: function () {
     var cr = OR_SITES.lista.crunchyroll, b = cr.botaoPular(), t = cr.trechoAtual();
-    if (b) { b.click(); return true; }
-    if (!t) return false;
     var v = document.querySelector('#player-container video') || document.querySelector('video');
-    if (!cr.seek(v, Math.min(t.fim, (cr.duracao(v) || t.fim) - 0.5))) v.currentTime = t.fim;
-    return true;
+    if (t && v) {
+      if (!cr.seek(v, Math.min(t.fim, (cr.duracao(v) || t.fim) - 0.5))) v.currentTime = t.fim;
+      return true;
+    }
+    if (b) { b.click(); return true; }
+    return false;
+  },
+  // ---------------- the native TV app's API (www/crunchyroll/ → tools/crunchyroll.py → here) ----------------
+  // A token of our own from the site's token request (its client header and form, watched by fundo.js), made as
+  // the page (content.fetch: the site's cookies and Cloudflare clearance); refreshed after 4 min (they last 5).
+  tk: null,
+  pedir: function (url, o) { return (typeof content !== 'undefined' && content.fetch ? content.fetch : fetch)(url, o); },
+  credencial: function () {
+    return browser.runtime.sendMessage({ tipo: 'cr-cred' }).then(function (cred) {
+      if (!cred || !cred.basic) throw new Error('sem-credencial');
+      return cred;
+    });
+  },
+  // grant etp_rt_cookie: the session's current profile; refresh_token_profile_id + profile_id: switches the profile of
+  // the API and of the site alike (its cookie follows, 2026-12-17)
+  token: function (forcar, perfil) {
+    var cr = OR_SITES.lista.crunchyroll;
+    if (!forcar && !perfil && cr.tk && Date.now() - cr.tk.em < 240000) return Promise.resolve(cr.tk);
+    return cr.credencial().then(function (cred) {
+      var f = { grant_type: perfil ? 'refresh_token_profile_id' : 'etp_rt_cookie', device_id: cred.form.device_id,
+                device_type: cred.form.device_type };
+      if (perfil) f.profile_id = perfil;
+      var corpo = Object.keys(f).map(function (k) { return encodeURIComponent(k) + '=' + encodeURIComponent(f[k] || ''); }).join('&');
+      return cr.pedir('https://www.crunchyroll.com/auth/v1/token', { method: 'POST', credentials: 'include', body: corpo,
+        headers: { Authorization: cred.basic, 'Content-Type': 'application/x-www-form-urlencoded' } });
+    }).then(function (r) {
+      if (r.status === 400 || r.status === 401) throw new Error('sem-login');
+      if (!r.ok) throw new Error('token HTTP ' + r.status);
+      return r.json();
+    }).then(function (j) {
+      cr.tk = { bearer: j.access_token, em: Date.now(), conta: j.account_id || '', perfil: j.profile_id || '' };
+      return cr.tk;
+    });
+  },
+  trocarPerfil: function (id) {
+    return OR_SITES.lista.crunchyroll.token(true, id).then(function (tk) { return { ok: tk.perfil === id }; },
+                                                             function (e) { return { erro: String(e.message || e) }; });
+  },
+  // c: {metodo, caminho ("/content/v2/…", "{conta}" = the account), corpo (JSON)} → {status, corpo (text)}
+  api: function (c) {
+    var cr = OR_SITES.lista.crunchyroll;
+    function uma(forcar) {
+      return cr.token(forcar).then(function (tk) {
+        var o = { method: c.metodo || 'GET', headers: { Authorization: 'Bearer ' + tk.bearer } };
+        if (c.corpo !== undefined && c.corpo !== null) { o.body = JSON.stringify(c.corpo); o.headers['Content-Type'] = 'application/json'; }
+        return cr.pedir('https://www.crunchyroll.com' + c.caminho.split('{conta}').join(tk.conta), o);
+      });
+    }
+    return uma(false).then(function (r) { return r.status === 401 ? uma(true) : r; })
+      .then(function (r) { return r.text().then(function (t) { return { status: r.status, corpo: t, conta: cr.tk && cr.tk.conta }; }); },
+            function (e) { return { status: 0, erro: String(e.message || e) }; });
   },
   paginaInicial: function () { return /^\/([a-z]{2}(-[a-z]{2})?\/?)?(discover\/?)?$/.test(location.pathname); },
   // the whole controls layer (bar, buttons, menus, "skip" pill, rating notice): the TV draws its own. Subtitles are

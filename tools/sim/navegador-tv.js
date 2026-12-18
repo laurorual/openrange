@@ -10,7 +10,7 @@ const fs = require('fs'), path = require('path');
 const { JSDOM } = require('jsdom');
 const WWW = path.resolve(__dirname, '../../www');
 const html = fs.readFileSync(WWW + '/navegador/index.html', 'utf8').replace(/<script[^>]*><\/script>/g, '');
-const dom = new JSDOM(html, { url: 'http://192.168.15.69/navegador/?site=crunchyroll', pretendToBeVisual: true, runScripts: 'outside-only' });
+const dom = new JSDOM(html, { url: 'http://192.168.15.69/navegador/?site=crunchyroll&completo=1', pretendToBeVisual: true, runScripts: 'outside-only' });
 const w = dom.window, d = w.document;
 let falhas = 0;
 const ok = (c, m) => { console.log((c ? '  ok  ' : '  ERRO ') + m); if (!c) falhas++; };
@@ -72,7 +72,7 @@ w.HTMLMediaElement.prototype.play = function () { return Promise.resolve(); };
 w.HTMLMediaElement.prototype.load = function () {};
 w.scrollTo = () => {};
 w.OR_OSD_PULAR_MS = 300;                             // the bar + "Pular" hide after 8 s on the TV
-for (const f of ['/lib/tv.js', '/navegador/nav.js', '/lib/controle.js']) w.eval(fs.readFileSync(WWW + f, 'utf8'));
+for (const f of ['/lib/tv.js', '/navegador/pcplayer.js', '/navegador/nav.js', '/lib/controle.js']) w.eval(fs.readFileSync(WWW + f, 'utf8'));
 
 const ultimoPost = (u) => { for (let i = postados.length - 1; i >= 0; i--) if (postados[i][0] === u) return postados[i][1]; return null; };
 const teclasPostadas = () => postados.filter((p) => p[0] === '/api/nav/tecla').map((p) => p[1]);
@@ -183,13 +183,13 @@ const teclasPostadas = () => postados.filter((p) => p[0] === '/api/nav/tecla').m
   tecla(39); tecla(13);
   await espera(20);
   const itens = () => Array.from(d.querySelectorAll('#osd-lista .it')).map((i) => i.textContent + (/foco/.test(i.className) ? '*' : ''));
-  ok(d.getElementById('osd-lista').style.display === 'block' && itens().join(',') === 'Japonês*,English,Português (Brasil)',
-     'OK em Áudio: lista das faixas, foco na marcada (' + itens().join(',') + ')');
-  tecla(40); tecla(40); tecla(13);
+  ok(d.getElementById('osd-lista').style.display === 'block' && itens().join(',') === 'Japonês*,Português (Brasil),English',
+     'OK em Áudio: lista das faixas (a 1ª do site, depois Português), foco na marcada (' + itens().join(',') + ')');
+  tecla(40); tecla(13);
   await espera(80);
   const esc = postados.filter((p) => p[0] === '/api/nav/player' && p[1].acao === 'escolher').pop();
   ok(esc && esc[1].menu === '0|Seleção de faixa de áudio' && esc[1].item === 2 && d.getElementById('osd-lista').style.display === 'none' &&
-     pbs()[1] === 'Português', 'escolher Português: vai para a página e o botão mostra a nova faixa (' + pbs()[1] + ')');
+     pbs()[1] === 'Português', 'escolher Português: vai para a página na posição do site (2) e o botão mostra a nova faixa (' + pbs()[1] + ')');
   tecla(39); tecla(13);
   await espera(20);
   ok(itens().length === 8 && itens()[0] === 'Leg e' && itens()[5] === 'Leg j*' && /10 de 12/.test(d.querySelector('#osd-lista .mais').textContent),
@@ -233,7 +233,7 @@ const teclasPostadas = () => postados.filter((p) => p[0] === '/api/nav/tecla').m
      'de volta à navegação: quadros de novo, vídeo descarregado');
   tecla(8);
   await espera(20);
-  ok(postados.some((p) => p[0] === '/api/nav/sair'), 'Voltar na página inicial do site: avisa o PC e sai para o launcher');
+  ok(!postados.some((p) => p[0] === '/api/nav/sair'), 'site completo (aberto pelo app nativo): Voltar na página inicial volta ao app, o Firefox fica aberto');
   // remote control from the PC (tests on the real TV): a JS snippet and a key press, answers posted back
   comandosPC.push({ id: '7', js: 'return document.body.className + "|" + location.pathname' }); entregarPC();
   await espera(40);

@@ -27,8 +27,16 @@
     var td = A.tempo ? A.tempo(v) : null, dur = td ? td.dur : v.duration;   // the site's own timeline, when it knows better
     if (!(dur > 30)) return null;
     var r = v.getBoundingClientRect(), vista = innerWidth * innerHeight;
+    // the video played to its end and stayed there 2 s (not a next episode loading in its place): the TV leaves the
+    // video for the page, which shows the site's end screen (Crunchyroll's last episode: a recommendations dialog,
+    // 2026-12-17; the TV sat on a frozen picture and nothing happened)
+    // Paused within 1.5 s of the end counts too: Crunchyroll's own "Pular créditos" pauses at 1419.9 of 1420 and never
+    // reaches "ended", so no autoplay either (2026-12-17, E11 → E12).
+    var t = td ? td.t : v.currentTime, noFim = v.ended || (v.paused && dur - t < 1.5);
+    if (!noFim) v._orFim = 0; else if (!v._orFim) v._orFim = Date.now();
     return {
-      t: Math.round((td ? td.t : v.currentTime) * 10) / 10, dur: Math.round(dur), pausado: v.paused,
+      t: Math.round(t * 10) / 10, dur: Math.round(dur), pausado: v.paused,
+      fim: noFim, acabou: !!v._orFim && Date.now() - v._orFim >= 2000,
       tocando: !v.paused && v.readyState > 2, carregando: !v.paused && v.readyState < 3,
       area: r.width * r.height, grande: vista > 0 && r.width * r.height >= vista * 0.25 && innerWidth >= 400,
       titulo: A.tituloVideo ? A.tituloVideo() : ''
@@ -113,6 +121,8 @@
   browser.runtime.onMessage.addListener(function (c) {
     if (c.tipo === 'seek' || c.tipo === 'pausar' || c.tipo === 'video') return Promise.resolve(acaoVideo(c));
     if (c.tipo === 'player') return player(c);
+    if (c.tipo === 'cr-api') return A.api ? A.api(c) : Promise.resolve({ status: 0, erro: 'fora do site' });
+    if (c.tipo === 'cr-perfil') return A.trocarPerfil ? A.trocarPerfil(c.perfil) : Promise.resolve({ erro: 'fora do site' });
     if (c.tipo === 'js') {
       try {
         return Promise.resolve(new Function(c.codigo)()).then(function (r) { return JSON.parse(JSON.stringify(r === undefined ? null : r)); },
@@ -323,6 +333,9 @@
     if (!anel.isConnected) (document.body || document.documentElement).appendChild(anel);
     if (!atual || (!controles && (modoAtual === 'video' || emTelaCheia()))) { anel.style.display = 'none'; return; }
     var dono = document.fullscreenElement && !controles ? null : document.fullscreenElement;
+    // a modal <dialog> sits in the browser's top layer, above any z-index: the ring is drawn inside it (Crunchyroll's
+    // end-of-series recommendations, 2026-12-17)
+    if (!dono) dono = atual.closest('dialog[open]');
     if (dono && anel.parentNode !== dono) dono.appendChild(anel);           // drawn inside the fullscreen element
     else if (!dono && anel.parentNode !== (document.body || document.documentElement)) (document.body || document.documentElement).appendChild(anel);
     var r = retangulo(atual);
@@ -334,6 +347,9 @@
   addEventListener('resize', function () { desenhar(); });
   setInterval(function () {            // the page moved things (lazy loading, animations)
     if (atual && !document.contains(atual)) { atual = null; }
+    // a modal opened by itself (Crunchyroll's end-of-series dialog when the last episode ends): the ring moves into it
+    var m = !controles && modoAtual === 'nav' && atual ? modal() : null;
+    if (m && !m.contains(atual)) { atual = null; novaPagina(); }   // on its main action once it is drawn
     desenhar();
   }, 400);
 
@@ -483,7 +499,10 @@
   // the TV's mode follows the background's verdict; the ring hides while a video is the screen
   var ultimoModo = '', ultimoPular = '';
   setInterval(function () {
-    var e = estadoVideo(), m = (A.modo && A.modo()) || (e && e.grande && (e.tocando || e.t > 1) ? 'video' : '');
+    var e = estadoVideo(), m = (A.modo && A.modo()) || (e && e.grande && (e.tocando || e.t > 1) && !e.acabou ? 'video' : '');
+    if (e && e.acabou && emTelaCheia() && !controles) {        // the end screen is the page's: out of our "fullscreen"
+      if (document.fullscreenElement) document.exitFullscreen(); else sairTelaCheia();
+    }
     // a video in another frame: the background decides; here only this frame's view of it
     modoAtual = m || (emTelaCheia() ? 'video' : 'nav');
     if (modoAtual !== ultimoModo) { ultimoModo = modoAtual; desenhar(); }

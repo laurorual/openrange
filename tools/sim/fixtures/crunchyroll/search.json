@@ -1,0 +1,705 @@
+{
+ "caminho": "/content/v2/discover/search?locale=pt-BR&q=overgeared&n=6&type=series,movie_listing,episode",
+ "status": 200,
+ "corpo": {
+  "data": [
+   {
+    "type": "series",
+    "items": [
+     {
+      "id": "GT00384004",
+      "external_id": "SRZ.GT00384004",
+      "channel_id": "crunchyroll",
+      "linked_resource_key": "cms:/series/GT00384004",
+      "new": false,
+      "title": "Overgeared",
+      "description": "Escape everyday life in SATISFY, a VR game where players earn real-world fame and fortune. One player, Grid, can’t seem to catch a break in the game or in real life. That all changes when a challenging quest leads him to becoming the heir to a legendary blacksmith. His stats are reset to zero, but he’s leveling up and crafting some seriously god-tier goods.",
+      "promo_title": "Overgeared",
+      "promo_description": "Escape everyday life in SATISFY, a VR game where players earn real-world fame and fortune. One player, Grid, can’t seem to catch a break in the game or in real life. That all changes when a challenging quest leads him to becoming the heir to a legendary blacksmith. His stats are reset to zero, but he’s leveling up and crafting some seriously god-tier goods.",
+      "type": "series",
+      "slug": "",
+      "slug_title": "overgeared",
+      "last_public": "2026-12-13T14:30:00.000Z",
+      "images": {
+       "poster_tall": [
+        [
+         {
+          "width": 60,
+          "height": 90,
+          "type": "poster_tall",
+          "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/60x90/catalog/crunchyroll/6fa02d19fff5ee11129efa61a0bf89ac.png"
+         },
+         {
+          "width": 120,
+          "height": 180,
+          "type": "poster_tall",
+          "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/120x180/catalog/crunchyroll/6fa02d19fff5ee11129efa61a0bf89ac.png"
+         },
+         {
+          "width": 240,
+          "height": 360,
+          "type": "poster_tall",
+          "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/240x360/catalog/crunchyroll/6fa02d19fff5ee11129efa61a0bf89ac.png"
+         },
+         {
+          "width": 480,
+          "height": 720,
+          "type": "poster_tall",
+          "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/6fa02d19fff5ee11129efa61a0bf89ac.png"
+         },
+         {
+          "width": 750,
+          "height": 1125,
+          "type": "poster_tall",
+          "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/750x1125/catalog/crunchyroll/6fa02d19fff5ee11129efa61a0bf89ac.png"
+         },
+         {
+          "width": 960,
+          "height": 1440,
+          "type": "poster_tall",
+          "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/960x1440/catalog/crunchyroll/6fa02d19fff5ee11129efa61a0bf89ac.png"
+         },
+         {
+          "width": 1125,
+          "height": 1688,
+          "type": "poster_tall",
+          "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1125x1688/catalog/crunchyroll/6fa02d19fff5ee11129efa61a0bf89ac.png"
+         },
+         {
+          "width": 1200,
+          "height": 1800,
+          "type": "poster_tall",
+          "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x1800/catalog/crunchyroll/6fa02d19fff5ee11129efa61a0bf89ac.png"
+         },
+         {
+          "width": 1560,
+          "height": 2340,
+          "type": "poster_tall",
+          "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1560x2340/catalog/crunchyroll/6fa02d19fff5ee11129efa61a0bf89ac.png"
+         }
+        ]
+       ],
+       "poster_wide": [
+        [
+         {
+          "width": 320,
+          "height": 180,
+          "type": "poster_wide",
+          "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/320x180/catalog/crunchyroll/31c733dd5cf9c907e344e63b3332a054.png"
+         },
+         {
+          "width": 600,
+          "height": 338,
+          "type": "poster_wide",
+          "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/600x338/catalog/crunchyroll/31c733dd5cf9c907e344e63b3332a054.png"
+         },
+         {
+          "width": 640,
+          "height": 360,
+          "type": "poster_wide",
+          "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/640x360/catalog/crunchyroll/31c733dd5cf9c907e344e63b3332a054.png"
+         },
+         {
+          "width": 800,
+          "height": 450,
+          "type": "poster_wide",
+          "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/800x450/catalog/crunchyroll/31c733dd5cf9c907e344e63b3332a054.png"
+         },
+         {
+          "width": 1200,
+          "height": 675,
+          "type": "poster_wide",
+          "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x675/catalog/crunchyroll/31c733dd5cf9c907e344e63b3332a054.png"
+         },
+         {
+          "width": 1440,
+          "height": 810,
+          "type": "poster_wide",
+          "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1440x810/catalog/crunchyroll/31c733dd5cf9c907e344e63b3332a054.png"
+         },
+         {
+          "width": 1600,
+          "height": 900,
+          "type": "poster_wide",
+          "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1600x900/catalog/crunchyroll/31c733dd5cf9c907e344e63b3332a054.png"
+         },
+         {
+          "width": 1920,
+          "height": 1080,
+          "type": "poster_wide",
+          "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1920x1080/catalog/crunchyroll/31c733dd5cf9c907e344e63b3332a054.png"
+         }
+        ]
+       ],
+       "promo_image": [
+        [
+         {
+          "width": 260,
+          "height": 288,
+          "type": "promo_image",
+          "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/260x288/catalog/crunchyroll/6fa02d19fff5ee11129efa61a0bf89ac.png"
+         }
+        ]
+       ]
+      },
+      "images_localized": {
+       "centered_background_small": {
+        "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00384004-centered_background_small-ZXX",
+        "behavior": "localized",
+        "locale": "pt-BR"
+       },
+       "hero_background": {
+        "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00384004-hero_background-ZXX",
+        "behavior": "localized",
+        "locale": "pt-BR"
+       },
+       "tile_artwork": {
+        "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00384004-tile_artwork-ZXX",
+        "behavior": "localized",
+        "locale": "pt-BR"
+       },
+       "ultra_tall": {
+        "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00384004-ultra_tall-ZXX",
+        "behavior": "localized",
+        "locale": "pt-BR"
+       },
+       "ultra_wide": {
+        "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00384004-ultra_wide-ZXX",
+        "behavior": "localized",
+        "locale": "pt-BR"
+       },
+       "base_asset_16x9": {
+        "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00384004-base_asset_16x9-en-US",
+        "behavior": "fallback",
+        "locale": "en-US"
+       },
+       "base_asset_2x3": {
+        "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00384004-base_asset_2x3-en-US",
+        "behavior": "fallback",
+        "locale": "en-US"
+       },
+       "content_logo_monochromatic": {
+        "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00384004-content_logo_monochromatic-en-US",
+        "behavior": "fallback",
+        "locale": "en-US"
+       },
+       "content_logo_polychromatic": {
+        "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00384004-content_logo_polychromatic-en-US",
+        "behavior": "fallback",
+        "locale": "en-US"
+       },
+       "cover_artwork_horizontal": {
+        "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00384004-cover_artwork_horizontal-en-US",
+        "behavior": "fallback",
+        "locale": "en-US"
+       },
+       "cover_artwork_square": {
+        "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00384004-cover_artwork_square-en-US",
+        "behavior": "fallback",
+        "locale": "en-US"
+       },
+       "cover_artwork_vertical": {
+        "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00384004-cover_artwork_vertical-en-US",
+        "behavior": "fallback",
+        "locale": "en-US"
+       },
+       "ultra_logo": {
+        "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/T00384004-ultra_logo-en-US",
+        "behavior": "fallback",
+        "locale": "en-US"
+       }
+      },
+      "series_metadata": {
+       "availability_status": "available",
+       "extended_description": "",
+       "episode_count": 12,
+       "season_count": 1,
+       "extended_maturity_rating": {
+        "system": "cr-br-tv",
+        "rating": "A14",
+        "level": "M2",
+        "advisories": []
+       },
+       "maturity_ratings": [
+        "A14"
+       ],
+       "content_descriptors": [
+        "Linguagem Imprópria",
+        "Violência",
+        "Temas Sensíveis"
+       ],
+       "content_descriptors_with_symbol": [
+        {
+         "label": "Linguagem Imprópria"
+        },
+        {
+         "label": "Violência"
+        },
+        {
+         "label": "Temas Sensíveis"
+        }
+       ],
+       "is_mature": false,
+       "mature_blocked": false,
+       "is_subbed": true,
+       "is_dubbed": true,
+       "is_simulcast": false,
+       "linked_guid": "",
+       "availability_notes": "",
+       "audio_locales": [
+        "th-TH",
+        "ar-SA",
+        "tl-PH",
+        "en-US",
+        "ta-IN",
+        "es-ES",
+        "fr-FR",
+        "es-419",
+        "hi-IN",
+        "te-IN",
+        "pl-PL",
+        "ja-JP",
+        "de-DE",
+        "pt-BR",
+        "it-IT"
+       ],
+       "subtitle_locales": [
+        "id-ID",
+        "ms-MY",
+        "hi-IN",
+        "zh-HK",
+        "pl-PL",
+        "tl-PH",
+        "te-IN",
+        "pt-BR",
+        "zh-CN",
+        "es-ES",
+        "ta-IN",
+        "th-TH",
+        "vi-VN",
+        "fr-FR",
+        "en-US",
+        "ru-RU",
+        "ar-SA",
+        "es-419",
+        "it-IT",
+        "de-DE"
+       ],
+       "series_launch_year": 2026,
+       "tenant_categories": [
+        "Action",
+        "Fantasy",
+        "Comedy",
+        "Adventure"
+       ],
+       "language_presentation": {
+        "audio_notation": "BR",
+        "text_notation": "BR",
+        "is_original_audio": false,
+        "audio_locale": "pt-BR",
+        "text_locale": "pt-BR",
+        "audio_notation_reason": "default",
+        "text_notation_reason": "default"
+       }
+      },
+      "search_metadata": {
+       "score": 735.47687,
+       "rank": 0,
+       "popularity_score": 0
+      },
+      "language_presentation": {
+       "audio_notation": "BR",
+       "text_notation": "BR",
+       "is_original_audio": false,
+       "audio_locale": "pt-BR",
+       "text_locale": "pt-BR",
+       "audio_notation_reason": "default",
+       "text_notation_reason": "default"
+      }
+     }
+    ],
+    "count": 1
+   },
+   {
+    "type": "movie_listing",
+    "items": [],
+    "count": 0
+   },
+   {
+    "type": "episode",
+    "items": [
+     {
+      "id": "GN7UNXDZV",
+      "external_id": "EPI.938692",
+      "channel_id": "crunchyroll",
+      "linked_resource_key": "cms:/episodes/GN7UNXDZV",
+      "new": false,
+      "title": "Que calor! A dança do Calorumba!",
+      "description": "O Lorde Akudai Khan perdeu a paciência com Calorumba e já prepara sua próxima empreitada. Para provar seu valor, Calorumba usa seus melhores passos de dança para derrotar as Pretty Cure e retomar a Nascente da Árvore.",
+      "promo_title": "Que calor! A dança do Calorumba!",
+      "promo_description": "O Lorde Akudai Khan perdeu a paciência com Calorumba e já prepara sua próxima empreitada. Para provar seu valor, Calorumba usa seus melhores passos de dança para derrotar as Pretty Cure e retomar a Nascente da Árvore.",
+      "type": "episode",
+      "slug": "",
+      "slug_title": "overheated-the-moerumba-dance",
+      "images": {
+       "thumbnail": [
+        [
+         {
+          "width": 320,
+          "height": 180,
+          "type": "thumbnail",
+          "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/320x180/catalog/crunchyroll/998ba7ec0b8dd30b9b411fdb767c7dbf.png"
+         },
+         {
+          "width": 600,
+          "height": 338,
+          "type": "thumbnail",
+          "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/600x338/catalog/crunchyroll/998ba7ec0b8dd30b9b411fdb767c7dbf.png"
+         },
+         {
+          "width": 640,
+          "height": 360,
+          "type": "thumbnail",
+          "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/640x360/catalog/crunchyroll/998ba7ec0b8dd30b9b411fdb767c7dbf.png"
+         },
+         {
+          "width": 800,
+          "height": 450,
+          "type": "thumbnail",
+          "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/800x450/catalog/crunchyroll/998ba7ec0b8dd30b9b411fdb767c7dbf.png"
+         },
+         {
+          "width": 1200,
+          "height": 675,
+          "type": "thumbnail",
+          "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x675/catalog/crunchyroll/998ba7ec0b8dd30b9b411fdb767c7dbf.png"
+         },
+         {
+          "width": 1440,
+          "height": 810,
+          "type": "thumbnail",
+          "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1440x810/catalog/crunchyroll/998ba7ec0b8dd30b9b411fdb767c7dbf.png"
+         },
+         {
+          "width": 1600,
+          "height": 900,
+          "type": "thumbnail",
+          "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1600x900/catalog/crunchyroll/998ba7ec0b8dd30b9b411fdb767c7dbf.png"
+         },
+         {
+          "width": 1920,
+          "height": 1080,
+          "type": "thumbnail",
+          "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1920x1080/catalog/crunchyroll/998ba7ec0b8dd30b9b411fdb767c7dbf.png"
+         }
+        ]
+       ]
+      },
+      "streams_link": "/cms/v2/cr/videos/GN7UNXDZVV/streams",
+      "episode_metadata": {
+       "series_id": "GVDHX85JN",
+       "series_title": "PreCure Splash Star",
+       "series_slug_title": "precure-splash-star",
+       "season_id": "GYNQCJQ2Z",
+       "season_title": "Precure Splash Star",
+       "season_slug_title": "precure-splash-star",
+       "season_number": 1,
+       "episode_number": 13,
+       "episode": "13",
+       "sequence_number": 13,
+       "season_display_number": "",
+       "season_sequence_number": 1,
+       "duration_ms": 1455061,
+       "ad_breaks": [
+        {
+         "type": "preroll",
+         "offset_ms": 0
+        },
+        {
+         "type": "midroll",
+         "offset_ms": 363765
+        },
+        {
+         "type": "midroll",
+         "offset_ms": 727530
+        },
+        {
+         "type": "midroll",
+         "offset_ms": 1091295
+        }
+       ],
+       "episode_air_date": "2006-04-30T00:00:00.000Z",
+       "upload_date": "2006-04-30T00:00:00.000Z",
+       "availability_starts": "2024-08-27T23:00:00.000Z",
+       "availability_ends": "9998-12-01T07:59:00.000Z",
+       "eligible_region": "BR",
+       "is_premium_only": true,
+       "extended_maturity_rating": {
+        "system": "cr-br-tv",
+        "rating": "A10",
+        "level": "M1",
+        "advisories": []
+       },
+       "maturity_ratings": [
+        "A10"
+       ],
+       "content_descriptors": [
+        "Violência"
+       ],
+       "content_descriptors_with_symbol": [
+        {
+         "label": "Violência"
+        }
+       ],
+       "is_mature": false,
+       "mature_blocked": false,
+       "available_date": null,
+       "free_available_date": "9998-11-30T17:45:00.000Z",
+       "premium_date": null,
+       "premium_available_date": "2024-08-27T23:00:00.000Z",
+       "is_subbed": true,
+       "is_dubbed": false,
+       "is_clip": false,
+       "available_offline": true,
+       "linked_guid": "",
+       "tenant_categories": [
+        "Fantasy",
+        "Action",
+        "Comedy"
+       ],
+       "subtitle_locales": [
+        "es-ES",
+        "en-US",
+        "es-419",
+        "pt-BR"
+       ],
+       "availability_notes": "",
+       "audio_locale": "ja-JP",
+       "versions": [
+        {
+         "audio_locale": "ja-JP",
+         "guid": "GN7UNXDZV",
+         "original": true,
+         "variant": "",
+         "season_guid": "GYNQCJQ2Z",
+         "media_guid": "GN7UNXDZVV",
+         "is_premium_only": true,
+         "roles": [
+          "main"
+         ]
+        }
+       ],
+       "closed_captions_available": false,
+       "identifier": "GVDHX85JN|S00341246|E13",
+       "availability_status": "available",
+       "roles": [
+        "main"
+       ],
+       "stream_guid": "GN7UNXDZVV",
+       "language_presentation": {
+        "audio_notation": "",
+        "text_notation": "BR",
+        "text_locale": "pt-BR",
+        "text_notation_reason": "default"
+       }
+      },
+      "search_metadata": {
+       "score": 25.150187,
+       "rank": 0,
+       "popularity_score": 0
+      },
+      "language_presentation": {
+       "audio_notation": "",
+       "text_notation": "BR",
+       "text_locale": "pt-BR",
+       "text_notation_reason": "default"
+      }
+     },
+     {
+      "id": "G8WU7NJWQ",
+      "external_id": "EPI.979380",
+      "channel_id": "crunchyroll",
+      "linked_resource_key": "cms:/episodes/G8WU7NJWQ",
+      "new": false,
+      "title": "Our Worst Anime Takes Aged TERRIBLY, We Admit It | The Anime Effect 131",
+      "description": "Crunchyroll’s Fall 2026 anime lineup is officially here! We’re breaking down the biggest new and returning anime of the season, including Black Clover Season 2, The Apothecary Diaries Season 3, Aoashi Season 2, Magic Knight Rayearth, Firefly Wedding, Overgeared, PSYREN, and more. Plus, Michael B. Jordan reveals his anime ambitions, and The Anime Effect launches its Anime Apology Tour by...",
+      "promo_title": "Our Worst Anime Takes Aged TERRIBLY, We Admit It | The Anime Effect 131",
+      "promo_description": "Crunchyroll’s Fall 2026 anime lineup is officially here! We’re breaking down the biggest new and returning anime of the season, including Black Clover Season 2, The Apothecary Diaries Season 3, Aoashi Season 2, Magic Knight Rayearth, Firefly Wedding, Overgeared, PSYREN, and more. Plus, Michael B. Jordan reveals his anime ambitions, and The Anime Effect launches its Anime Apology Tour by...",
+      "type": "episode",
+      "slug": "",
+      "slug_title": "our-worst-anime-takes-aged-terribly-we-admit-it--the-anime-effect-131",
+      "images": {
+       "thumbnail": [
+        [
+         {
+          "width": 320,
+          "height": 180,
+          "type": "thumbnail",
+          "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/320x180/catalog/crunchyroll/28e1c4b2e53931894ecd8c48f049eac9.png"
+         },
+         {
+          "width": 600,
+          "height": 338,
+          "type": "thumbnail",
+          "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/600x338/catalog/crunchyroll/28e1c4b2e53931894ecd8c48f049eac9.png"
+         },
+         {
+          "width": 640,
+          "height": 360,
+          "type": "thumbnail",
+          "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/640x360/catalog/crunchyroll/28e1c4b2e53931894ecd8c48f049eac9.png"
+         },
+         {
+          "width": 800,
+          "height": 450,
+          "type": "thumbnail",
+          "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/800x450/catalog/crunchyroll/28e1c4b2e53931894ecd8c48f049eac9.png"
+         },
+         {
+          "width": 1200,
+          "height": 675,
+          "type": "thumbnail",
+          "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x675/catalog/crunchyroll/28e1c4b2e53931894ecd8c48f049eac9.png"
+         },
+         {
+          "width": 1440,
+          "height": 810,
+          "type": "thumbnail",
+          "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1440x810/catalog/crunchyroll/28e1c4b2e53931894ecd8c48f049eac9.png"
+         },
+         {
+          "width": 1600,
+          "height": 900,
+          "type": "thumbnail",
+          "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1600x900/catalog/crunchyroll/28e1c4b2e53931894ecd8c48f049eac9.png"
+         },
+         {
+          "width": 1920,
+          "height": 1080,
+          "type": "thumbnail",
+          "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1920x1080/catalog/crunchyroll/28e1c4b2e53931894ecd8c48f049eac9.png"
+         }
+        ]
+       ]
+      },
+      "streams_link": "/cms/v2/cr/videos/G8WU7NJWQV/streams",
+      "episode_metadata": {
+       "series_id": "G4PH0WJPQ",
+       "series_title": "Crunchyroll Presents: The Anime Effect",
+       "series_slug_title": "crunchyroll-presents-the-anime-effect",
+       "season_id": "GR75CDMXJ",
+       "season_title": "Season 3",
+       "season_slug_title": "season-3",
+       "season_number": 3,
+       "episode_number": 131,
+       "episode": "131",
+       "sequence_number": 14,
+       "season_display_number": "",
+       "season_sequence_number": 3,
+       "duration_ms": 2843761,
+       "ad_breaks": [
+        {
+         "type": "preroll",
+         "offset_ms": 0
+        },
+        {
+         "type": "midroll",
+         "offset_ms": 406251
+        },
+        {
+         "type": "midroll",
+         "offset_ms": 812502
+        },
+        {
+         "type": "midroll",
+         "offset_ms": 1218753
+        },
+        {
+         "type": "midroll",
+         "offset_ms": 1625004
+        },
+        {
+         "type": "midroll",
+         "offset_ms": 2031255
+        },
+        {
+         "type": "midroll",
+         "offset_ms": 2437506
+        }
+       ],
+       "episode_air_date": "2026-09-25T00:00:00.000Z",
+       "upload_date": "2026-09-25T00:00:00.000Z",
+       "availability_starts": "2026-09-25T23:00:00.000Z",
+       "availability_ends": "9998-12-01T07:59:00.000Z",
+       "eligible_region": "BR",
+       "is_premium_only": true,
+       "extended_maturity_rating": {
+        "system": "cr-br-tv",
+        "rating": "A10",
+        "level": "M1",
+        "advisories": []
+       },
+       "maturity_ratings": [
+        "A10"
+       ],
+       "is_mature": false,
+       "mature_blocked": false,
+       "available_date": null,
+       "free_available_date": "9998-11-30T17:45:00.000Z",
+       "premium_date": null,
+       "premium_available_date": "2026-09-25T23:00:00.000Z",
+       "is_subbed": true,
+       "is_dubbed": false,
+       "is_clip": false,
+       "available_offline": true,
+       "linked_guid": "",
+       "tenant_categories": [
+        "Slice of Life"
+       ],
+       "subtitle_locales": [],
+       "availability_notes": "",
+       "audio_locale": "en-US",
+       "versions": [
+        {
+         "audio_locale": "en-US",
+         "guid": "G8WU7NJWQ",
+         "original": true,
+         "variant": "",
+         "season_guid": "GR75CDMXJ",
+         "media_guid": "G8WU7NJWQV",
+         "is_premium_only": true,
+         "roles": [
+          "main"
+         ]
+        }
+       ],
+       "closed_captions_available": false,
+       "identifier": "G4PH0WJPQ|S00379949|E14",
+       "availability_status": "available",
+       "roles": [
+        "main"
+       ],
+       "stream_guid": "G8WU7NJWQV",
+       "language_presentation": {
+        "audio_notation": "",
+        "text_notation": ""
+       }
+      },
+      "search_metadata": {
+       "score": 3.7544894,
+       "rank": 1,
+       "popularity_score": 0
+      },
+      "language_presentation": {
+       "audio_notation": "",
+       "text_notation": ""
+      }
+     }
+    ],
+    "count": 2
+   }
+  ],
+  "total": 3,
+  "meta": {}
+ }
+}

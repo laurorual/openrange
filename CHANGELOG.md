@@ -2,6 +2,16 @@
 
 Newest first. Dates are when the change reached `main`.
 
+## 2026-12-18
+- **Crunchyroll, now a native TV app**: the Crunchyroll tile opens screens drawn by the TV itself, modelled on
+  Crunchyroll's TV apps: home with a featured banner and rows, series pages with seasons and "Continuar", search
+  with live results, Minha Lista (list, Crunchylists, history), Navegar, Simulcast with a weekly calendar, profile
+  picker and Ajustes (audio/subtitle languages of your account, autoplay). Every key answers at once; only the
+  episode itself still plays in the PC's browser. A next-episode card appears in the credits. The whole site stays
+  available from Ajustes or the red key.
+- **Crunchyroll in the PC browser**: the end of an episode no longer freezes the TV on Back; "Pular créditos" works.
+- Checked with **Nuvio TV 1.6.3** and **SaimoTV 3.7.0**.
+
 ## 2026-12-15
 - **SaimoTV** (new official app): the SaimoTV TV app for your own M3U/Xtream lists, Stremio addons and radios, installed
   and updated from the control panel ("Repositórios de apps" → SaimoTV). Live channels play straight from the source;

@@ -1,0 +1,276 @@
+{
+ "caminho": "/content/v2/discover/up_next/GVDHX8DM5?locale=pt-BR",
+ "status": 200,
+ "corpo": {
+  "total": 1,
+  "data": [
+   {
+    "fully_watched": false,
+    "never_watched": true,
+    "panel": {
+     "id": "G0DUN93DE",
+     "external_id": "EPI.814028",
+     "channel_id": "crunchyroll",
+     "title": "Undertaker",
+     "description": "A República de San Magnolia, embora se promova como uma nação igualitária, exclui aqueles que não possuem o \"sangue puro\" dos Albas e os obriga a lutar e morrer em combate. Em meio a uma sociedade indiferente, Lena, uma Major das Forças Armadas, é uma das poucas a ver os integrantes desse grupo marginalizado, o \"Eighty-Six\", como humanos.",
+     "type": "episode",
+     "slug": "",
+     "slug_title": "undertaker",
+     "images": {
+      "thumbnail": [
+       [
+        {
+         "width": 320,
+         "height": 180,
+         "type": "thumbnail",
+         "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/320x180/catalog/crunchyroll/b85f16821750b94bde724d2b68ace466.png"
+        },
+        {
+         "width": 600,
+         "height": 338,
+         "type": "thumbnail",
+         "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/600x338/catalog/crunchyroll/b85f16821750b94bde724d2b68ace466.png"
+        },
+        {
+         "width": 640,
+         "height": 360,
+         "type": "thumbnail",
+         "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/640x360/catalog/crunchyroll/b85f16821750b94bde724d2b68ace466.png"
+        },
+        {
+         "width": 800,
+         "height": 450,
+         "type": "thumbnail",
+         "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/800x450/catalog/crunchyroll/b85f16821750b94bde724d2b68ace466.png"
+        },
+        {
+         "width": 1200,
+         "height": 675,
+         "type": "thumbnail",
+         "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x675/catalog/crunchyroll/b85f16821750b94bde724d2b68ace466.png"
+        },
+        {
+         "width": 1440,
+         "height": 810,
+         "type": "thumbnail",
+         "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1440x810/catalog/crunchyroll/b85f16821750b94bde724d2b68ace466.png"
+        },
+        {
+         "width": 1600,
+         "height": 900,
+         "type": "thumbnail",
+         "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1600x900/catalog/crunchyroll/b85f16821750b94bde724d2b68ace466.png"
+        },
+        {
+         "width": 1920,
+         "height": 1080,
+         "type": "thumbnail",
+         "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1920x1080/catalog/crunchyroll/b85f16821750b94bde724d2b68ace466.png"
+        }
+       ]
+      ]
+     },
+     "episode_metadata": {
+      "series_id": "GVDHX8DM5",
+      "series_title": "86 EIGHTY-SIX",
+      "series_slug_title": "86-eighty-six",
+      "season_id": "G65VCD2NN",
+      "season_title": "86 EIGHTY-SIX",
+      "season_slug_title": "86-eighty-six",
+      "season_number": 1,
+      "season_display_number": "",
+      "season_sequence_number": 1,
+      "episode": "1",
+      "episode_number": 1,
+      "sequence_number": 1,
+      "duration_ms": 1420011,
+      "episode_air_date": "2021-04-11T00:00:00Z",
+      "upload_date": "2021-04-11T00:00:00Z",
+      "availability_starts": "2026-08-13T15:00:00Z",
+      "availability_ends": "9998-12-01T07:59:00Z",
+      "eligible_region": "BR",
+      "is_premium_only": true,
+      "extended_maturity_rating": {
+       "system": "cr-br-tv",
+       "rating": "A16",
+       "level": "M2"
+      },
+      "maturity_ratings": [
+       "A16"
+      ],
+      "content_descriptors": [
+       "Violência",
+       "Linguagem Imprópria",
+       "Nudez"
+      ],
+      "content_descriptors_with_symbol": [
+       {
+        "label": "Violência"
+       },
+       {
+        "label": "Linguagem Imprópria"
+       },
+       {
+        "label": "Nudez"
+       }
+      ],
+      "is_mature": false,
+      "mature_blocked": false,
+      "available_date": "9998-11-30T17:45:00Z",
+      "free_available_date": "9998-11-30T17:45:00Z",
+      "premium_date": null,
+      "premium_available_date": "2026-08-13T15:00:00Z",
+      "stream_guid": "G0DUN93DEV",
+      "is_subbed": true,
+      "is_dubbed": true,
+      "is_clip": false,
+      "available_offline": true,
+      "tenant_categories": [
+       "Ação",
+       "Ficção Científica"
+      ],
+      "subtitle_locales": [
+       "ar-SA",
+       "de-DE",
+       "en-US",
+       "es-419",
+       "es-ES",
+       "fr-FR",
+       "id-ID",
+       "it-IT",
+       "ms-MY",
+       "pt-BR",
+       "ru-RU",
+       "th-TH",
+       "vi-VN",
+       "zh-CN",
+       "zh-HK"
+      ],
+      "availability_notes": "",
+      "audio_locale": "pt-BR",
+      "versions": [
+       {
+        "audio_locale": "ja-JP",
+        "guid": "GEVUZ8ZEW",
+        "original": true,
+        "variant": "",
+        "season_guid": "GR09CXQJ5",
+        "media_guid": "GEVUZ8ZEWV",
+        "is_premium_only": true,
+        "roles": [
+         "main"
+        ]
+       },
+       {
+        "audio_locale": "pt-BR",
+        "guid": "G0DUN93DE",
+        "original": false,
+        "variant": "",
+        "season_guid": "G65VCD2NN",
+        "media_guid": "G0DUN93DEV",
+        "is_premium_only": true,
+        "roles": [
+         "dub"
+        ]
+       },
+       {
+        "audio_locale": "de-DE",
+        "guid": "GEVUZ8PX1",
+        "original": false,
+        "variant": "",
+        "season_guid": "GYGGCVM52",
+        "media_guid": "GEVUZ8PX1V",
+        "is_premium_only": true,
+        "roles": [
+         "dub"
+        ]
+       },
+       {
+        "audio_locale": "es-419",
+        "guid": "G9DUEDX5X",
+        "original": false,
+        "variant": "",
+        "season_guid": "G6Q4CZD0N",
+        "media_guid": "G9DUEDX5XV",
+        "is_premium_only": true,
+        "roles": [
+         "dub"
+        ]
+       },
+       {
+        "audio_locale": "fr-FR",
+        "guid": "G7PU4W5MK",
+        "original": false,
+        "variant": "",
+        "season_guid": "GYWEC39M3",
+        "media_guid": "G7PU4W5MKV",
+        "is_premium_only": true,
+        "roles": [
+         "dub"
+        ]
+       },
+       {
+        "audio_locale": "en-US",
+        "guid": "GN7UDWZ29",
+        "original": false,
+        "variant": "",
+        "season_guid": "GR09CX3WM",
+        "media_guid": "GN7UDWZ29V",
+        "is_premium_only": true,
+        "roles": [
+         "dub"
+        ]
+       },
+       {
+        "audio_locale": "ru-RU",
+        "guid": "G9DUEP41Q",
+        "original": false,
+        "variant": "",
+        "season_guid": "G619CP3E0",
+        "media_guid": "G9DUEP41QV",
+        "is_premium_only": true,
+        "roles": [
+         "dub"
+        ]
+       }
+      ],
+      "closed_captions_available": false,
+      "identifier": "GVDHX8DM5|S00171143|E1",
+      "availability_status": "available",
+      "roles": [
+       "dub"
+      ]
+     },
+     "rating": {
+      "up": {
+       "displayed": "4.3",
+       "unit": "K"
+      },
+      "down": {
+       "displayed": "70",
+       "unit": ""
+      },
+      "total": 4349
+     },
+     "linked_resource_key": "cms:/episodes/G0DUN93DE",
+     "streams_link": "/content/v2/cms/videos/G0DUN93DEV/streams",
+     "language_presentation": {
+      "audio_notation": "BR",
+      "text_notation": "BR",
+      "is_original_audio": false,
+      "audio_locale": "pt-BR",
+      "text_locale": "pt-BR",
+      "audio_notation_reason": "default",
+      "text_notation_reason": "default"
+     },
+     "recent_audio_locale": "pt-BR"
+    },
+    "playhead": 0,
+    "shortcut": false
+   }
+  ],
+  "meta": {
+   "versions_considered": true
+  }
+ }
+}

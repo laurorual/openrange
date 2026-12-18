@@ -40,6 +40,9 @@ TESTES=(
   "navegador-tv.js      navegador   base  ^www/navegador/"
   "sites-crunchyroll.js navegador   base  ^tools/navegador_ext/"
   "navegador.py         navegador   base  ^(tools/(navegador|navctl)\.py$|tools/navegador_ext/)"
+  "crunchyroll.py       crunchyroll base  ^(tools/(crunchyroll|navegador)\.py$|tools/navegador_ext/|tools/sim/fixtures/crunchyroll/)"
+  "crunchyroll-tv.js    crunchyroll base  ^(www/crunchyroll/|www/navegador/pcplayer\.js$|tools/sim/cr-fixtures\.js$|tools/sim/fixtures/crunchyroll/)"
+  "crunchyroll-web.js   crunchyroll tudo  ^(www/crunchyroll/|www/navegador/pcplayer\.js$|tools/sim/cr-fixtures\.js$|tools/sim/fixtures/crunchyroll/|tools/sim/chrome56)"
   "jellyfin-real.js     jellyfin    tudo  ^www/jellyfin/"
   "jellyfin-web.js      jfweb       tudo  ^(www/jellyfin/web/|tools/(jfweb|jfweb_compat)\.py$|tools/sim/chrome56)"
   "nuvio-web.js         nuvio       tudo  ^(www/nuvio/|tools/(nuvio|pacote_tv)\.py$|tools/sim/chrome56)"
@@ -162,6 +165,9 @@ executar() {
     controle.py) r "controle remoto das páginas da TV (tvctl, alvos)" "ERRO|controle ok" timeout 60 python3 "$AQUI/controle.py" ;;
     navegador-tv.js) r "navegador no PC: página da TV (quadros, teclas, modo vídeo)" "ERRO|ok$" timeout 60 node "$AQUI/navegador-tv.js" ;;
     sites-crunchyroll.js) r "navegador no PC: adaptador do Crunchyroll (tempo após propaganda, Pular)" "ERRO|ok$" timeout 30 node "$AQUI/sites-crunchyroll.js" ;;
+    crunchyroll.py) r "Crunchyroll nativo: API pelo PC (extensão falsa, fixtures)" "ERRO|crunchyroll ok" timeout 60 python3 "$AQUI/crunchyroll.py" ;;
+    crunchyroll-tv.js) r "Crunchyroll nativo: app da TV (jsdom, fixtures)" "ERRO|ok$" timeout 60 node "$AQUI/crunchyroll-tv.js" ;;
+    crunchyroll-web.js) r "Crunchyroll nativo no Chrome 56 (como a TV)" "ERRO|crunchyroll web ok" timeout 300 node "$AQUI/crunchyroll-web.js" ;;
     navegador.py) r "navegador no PC: Firefox invisível, D-pad, captura ao vivo" "ERRO|navegador ok|pulado" timeout 400 python3 "$AQUI/navegador.py" ;;
     jellyfin-real.js) jellyfin_teste; r "servidor real (J3/J4)" "ERRO|suspeitos" timeout 180 node "$AQUI/jellyfin-real.js" ;;
     jellyfin-web.js) jellyfin_teste; r "modo web: interface do servidor no Chrome 56" "ERRO|modo web" timeout 400 node "$AQUI/jellyfin-web.js" ;;

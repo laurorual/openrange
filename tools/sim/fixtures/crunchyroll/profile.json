@@ -1,0 +1,26 @@
+{
+ "caminho": "/accounts/v1/me/profile",
+ "status": 200,
+ "corpo": {
+  "avatar": "1021-to-your-eternity-fushi.png",
+  "cr_beta_opt_in": true,
+  "crleg_email_verified": true,
+  "do_not_sell": true,
+  "extended_maturity_rating": {
+   "AU": "R 18+",
+   "BR": "18",
+   "IN": "A",
+   "KR": "15",
+   "UN": "18"
+  },
+  "manga_maturity_rating": "18",
+  "maturity_rating": "M3",
+  "preferred_app_language": "pt-BR",
+  "preferred_communication_language": "en-US",
+  "preferred_content_audio_language": "ja-JP",
+  "preferred_content_subtitle_language": "pt-BR",
+  "profile_name": "Perfil 1",
+  "profile_type": "aggretsuko",
+  "wallpaper": "iminlovewiththevillainess_avatarbackground_background_03.png"
+ }
+}

@@ -1,0 +1,201 @@
+{
+ "caminho": "/content/v2/cms/series/GVDHX8DM5/seasons?locale=pt-BR",
+ "status": 200,
+ "corpo": {
+  "data": [
+   {
+    "id": "G65VCD2NN",
+    "channel_id": "crunchyroll",
+    "title": "86 EIGHTY-SIX",
+    "slug_title": "86-eighty-six",
+    "series_id": "GVDHX8DM5",
+    "season_display_number": "",
+    "season_sequence_number": 1,
+    "season_number": 1,
+    "is_complete": false,
+    "description": "Juggernauts, os drones não-tripulados de guerra, desenvolvidos pela República de San Magnolia para conter os ataques dos Legion, os drones autônomos do fronteiriço Império de Giad. Mas os Juggernauts são não-tripulados apenas para a mídia. Na realidade, eles são pilotados pelos Eighty-sixers - humanos tratados como inferiores, e usados como meras ferramentas. Shin é o capitão do Esquadrão...",
+    "keywords": [
+     "spring-2021",
+     "fall-2021",
+     "winter-2022"
+    ],
+    "season_tags": [
+     "spring-2021",
+     "fall-2021",
+     "winter-2022"
+    ],
+    "images": {},
+    "images_localized": {
+     "centered_background_small": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/S00171143-centered_background_small-ZXX",
+      "behavior": "localized",
+      "locale": "pt-BR"
+     },
+     "hero_background": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/S00171143-hero_background-ZXX",
+      "behavior": "localized",
+      "locale": "pt-BR"
+     },
+     "tile_artwork": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/S00171143-tile_artwork-ZXX",
+      "behavior": "localized",
+      "locale": "pt-BR"
+     },
+     "ultra_tall": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/S00171143-ultra_tall-ZXX",
+      "behavior": "localized",
+      "locale": "pt-BR"
+     },
+     "ultra_wide": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/S00171143-ultra_wide-ZXX",
+      "behavior": "localized",
+      "locale": "pt-BR"
+     },
+     "base_asset_16x9": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/S00171143-base_asset_16x9-en-US",
+      "behavior": "fallback",
+      "locale": "en-US"
+     },
+     "base_asset_2x3": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/S00171143-base_asset_2x3-en-US",
+      "behavior": "fallback",
+      "locale": "en-US"
+     },
+     "content_logo_monochromatic": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/S00171143-content_logo_monochromatic-en-US",
+      "behavior": "fallback",
+      "locale": "en-US"
+     },
+     "content_logo_polychromatic": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/S00171143-content_logo_polychromatic-en-US",
+      "behavior": "fallback",
+      "locale": "en-US"
+     },
+     "cover_artwork_horizontal": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/S00171143-cover_artwork_horizontal-en-US",
+      "behavior": "fallback",
+      "locale": "en-US"
+     },
+     "cover_artwork_square": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/S00171143-cover_artwork_square-en-US",
+      "behavior": "fallback",
+      "locale": "en-US"
+     },
+     "cover_artwork_vertical": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/S00171143-cover_artwork_vertical-en-US",
+      "behavior": "fallback",
+      "locale": "en-US"
+     },
+     "ultra_logo": {
+      "url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/{:param}/display/keyart/S00171143-ultra_logo-en-US",
+      "behavior": "fallback",
+      "locale": "en-US"
+     }
+    },
+    "extended_maturity_rating": {
+     "system": "cr-br-tv",
+     "rating": "A16",
+     "level": "M2"
+    },
+    "maturity_ratings": [
+     "A16"
+    ],
+    "content_descriptors": [
+     "Violência",
+     "Linguagem Imprópria",
+     "Nudez"
+    ],
+    "content_descriptors_with_symbol": [
+     {
+      "label": "Violência"
+     },
+     {
+      "label": "Linguagem Imprópria"
+     },
+     {
+      "label": "Nudez"
+     }
+    ],
+    "is_mature": false,
+    "mature_blocked": false,
+    "is_subbed": true,
+    "is_dubbed": true,
+    "is_simulcast": false,
+    "seo_title": "",
+    "seo_description": "",
+    "availability_notes": "",
+    "audio_locales": [
+     "pt-BR"
+    ],
+    "subtitle_locales": [
+     "de-DE",
+     "es-ES",
+     "es-419",
+     "zh-CN",
+     "it-IT",
+     "zh-HK",
+     "id-ID",
+     "ar-SA",
+     "th-TH",
+     "vi-VN",
+     "pt-BR",
+     "en-US",
+     "ru-RU",
+     "ms-MY",
+     "fr-FR"
+    ],
+    "audio_locale": "pt-BR",
+    "versions": [
+     {
+      "audio_locale": "ja-JP",
+      "guid": "GR09CXQJ5",
+      "original": true,
+      "variant": ""
+     },
+     {
+      "audio_locale": "pt-BR",
+      "guid": "G65VCD2NN",
+      "original": false,
+      "variant": ""
+     },
+     {
+      "audio_locale": "de-DE",
+      "guid": "GYGGCVM52",
+      "original": false,
+      "variant": ""
+     },
+     {
+      "audio_locale": "es-419",
+      "guid": "G6Q4CZD0N",
+      "original": false,
+      "variant": ""
+     },
+     {
+      "audio_locale": "fr-FR",
+      "guid": "GYWEC39M3",
+      "original": false,
+      "variant": ""
+     },
+     {
+      "audio_locale": "en-US",
+      "guid": "GR09CX3WM",
+      "original": false,
+      "variant": ""
+     },
+     {
+      "audio_locale": "ru-RU",
+      "guid": "G619CP3E0",
+      "original": false,
+      "variant": ""
+     }
+    ],
+    "identifier": "GVDHX8DM5|S00171143",
+    "number_of_episodes": 26
+   }
+  ],
+  "meta": {
+   "versions_considered": true
+  },
+  "total": 1
+ }
+}

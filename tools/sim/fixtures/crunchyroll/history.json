@@ -1,0 +1,1738 @@
+{
+ "caminho": "/content/v2/discover/{conta}/history?locale=pt-BR&n=6",
+ "status": 200,
+ "corpo": {
+  "total": 6,
+  "data": [
+   {
+    "playhead": 300,
+    "fully_watched": false,
+    "new": false,
+    "panel": {
+     "id": "GE00378033ES419",
+     "external_id": "EPI.GE00378033ES419",
+     "channel_id": "crunchyroll",
+     "linked_resource_key": "cms:/episodes/GE00378033ES419",
+     "new": false,
+     "title": "Gigante de Mithril",
+     "description": "Elma está convencido de que ele e Luche conseguem derrotar o Golem de Mithril. Mas será uma luta fácil?",
+     "promo_title": "Gigante de Mithril",
+     "promo_description": "Elma está convencido de que ele e Luche conseguem derrotar o Golem de Mithril. Mas será uma luta fácil?",
+     "type": "episode",
+     "slug": "",
+     "slug_title": "mythril-giant",
+     "images": {
+      "thumbnail": [
+       [
+        {
+         "width": 320,
+         "height": 180,
+         "type": "thumbnail",
+         "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/320x180/catalog/crunchyroll/17f699d619c9b0faf6df89017c498988.png"
+        },
+        {
+         "width": 600,
+         "height": 338,
+         "type": "thumbnail",
+         "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/600x338/catalog/crunchyroll/17f699d619c9b0faf6df89017c498988.png"
+        },
+        {
+         "width": 640,
+         "height": 360,
+         "type": "thumbnail",
+         "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/640x360/catalog/crunchyroll/17f699d619c9b0faf6df89017c498988.png"
+        },
+        {
+         "width": 800,
+         "height": 450,
+         "type": "thumbnail",
+         "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/800x450/catalog/crunchyroll/17f699d619c9b0faf6df89017c498988.png"
+        },
+        {
+         "width": 1200,
+         "height": 675,
+         "type": "thumbnail",
+         "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x675/catalog/crunchyroll/17f699d619c9b0faf6df89017c498988.png"
+        },
+        {
+         "width": 1440,
+         "height": 810,
+         "type": "thumbnail",
+         "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1440x810/catalog/crunchyroll/17f699d619c9b0faf6df89017c498988.png"
+        },
+        {
+         "width": 1600,
+         "height": 900,
+         "type": "thumbnail",
+         "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1600x900/catalog/crunchyroll/17f699d619c9b0faf6df89017c498988.png"
+        },
+        {
+         "width": 1920,
+         "height": 1080,
+         "type": "thumbnail",
+         "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1920x1080/catalog/crunchyroll/17f699d619c9b0faf6df89017c498988.png"
+        }
+       ]
+      ]
+     },
+     "streams_link": "/cms/v2/cr/videos/GE00378033ES419V/streams",
+     "episode_metadata": {
+      "series_id": "GT00378018",
+      "series_title": "The Exiled Heavy Knight Knows How to Game the System",
+      "series_slug_title": "the-exiled-heavy-knight-knows-how-to-game-the-system",
+      "season_id": "GS00378019ES419",
+      "season_title": "1ª Temporada",
+      "season_slug_title": "season-1",
+      "season_number": 1,
+      "episode_number": 14,
+      "episode": "14",
+      "sequence_number": 14,
+      "season_display_number": "",
+      "season_sequence_number": 1,
+      "duration_ms": 1419960,
+      "ad_breaks": [
+       {
+        "type": "preroll",
+        "offset_ms": 0
+       },
+       {
+        "type": "midroll",
+        "offset_ms": 354990
+       },
+       {
+        "type": "midroll",
+        "offset_ms": 709980
+       },
+       {
+        "type": "midroll",
+        "offset_ms": 1064970
+       }
+      ],
+      "episode_air_date": "2026-10-01T00:00:00.000Z",
+      "upload_date": "2026-10-01T00:00:00.000Z",
+      "availability_starts": "2026-12-17T17:30:00.000Z",
+      "availability_ends": "9998-12-01T07:59:00.000Z",
+      "eligible_region": "BR",
+      "is_premium_only": true,
+      "extended_maturity_rating": {
+       "system": "cr-br-tv",
+       "rating": "A16",
+       "level": "M2",
+       "advisories": []
+      },
+      "maturity_ratings": [
+       "A16"
+      ],
+      "content_descriptors": [
+       "Linguagem Imprópria",
+       "Violência"
+      ],
+      "content_descriptors_with_symbol": [
+       {
+        "label": "Linguagem Imprópria"
+       },
+       {
+        "label": "Violência"
+       }
+      ],
+      "is_mature": false,
+      "mature_blocked": false,
+      "available_date": null,
+      "free_available_date": "9998-11-30T17:45:00.000Z",
+      "premium_date": null,
+      "premium_available_date": "2026-12-17T17:30:00.000Z",
+      "is_subbed": true,
+      "is_dubbed": true,
+      "is_clip": false,
+      "available_offline": true,
+      "linked_guid": "",
+      "tenant_categories": [
+       "Action",
+       "Fantasy",
+       "Adventure"
+      ],
+      "subtitle_locales": [
+       "ar-SA",
+       "de-DE",
+       "en-US",
+       "es-419",
+       "es-ES",
+       "fr-FR",
+       "it-IT",
+       "pl-PL",
+       "pt-BR",
+       "ru-RU",
+       "es-419"
+      ],
+      "availability_notes": "",
+      "audio_locale": "es-419",
+      "versions": [
+       {
+        "audio_locale": "ja-JP",
+        "guid": "GE00378033JAJP",
+        "original": true,
+        "variant": "",
+        "season_guid": "GS00378019JAJP",
+        "media_guid": "GE00378033JAJPV",
+        "is_premium_only": true,
+        "roles": [
+         "main"
+        ]
+       },
+       {
+        "audio_locale": "en-US",
+        "guid": "GE00378033ENUS",
+        "original": false,
+        "variant": "",
+        "season_guid": "GS00378019ENUS",
+        "media_guid": "GE00378033ENUSV",
+        "is_premium_only": true,
+        "roles": [
+         "description",
+         "dub"
+        ]
+       },
+       {
+        "audio_locale": "hi-IN",
+        "guid": "GE00378033HIIN",
+        "original": false,
+        "variant": "",
+        "season_guid": "GS00378019HIIN",
+        "media_guid": "GE00378033HIINV",
+        "is_premium_only": true,
+        "roles": [
+         "dub"
+        ]
+       },
+       {
+        "audio_locale": "ta-IN",
+        "guid": "GE00378033TAIN",
+        "original": false,
+        "variant": "",
+        "season_guid": "GS00378019TAIN",
+        "media_guid": "GE00378033TAINV",
+        "is_premium_only": true,
+        "roles": [
+         "dub"
+        ]
+       },
+       {
+        "audio_locale": "te-IN",
+        "guid": "GE00378033TEIN",
+        "original": false,
+        "variant": "",
+        "season_guid": "GS00378019TEIN",
+        "media_guid": "GE00378033TEINV",
+        "is_premium_only": true,
+        "roles": [
+         "dub"
+        ]
+       },
+       {
+        "audio_locale": "es-419",
+        "guid": "GE00378033ES419",
+        "original": false,
+        "variant": "",
+        "season_guid": "GS00378019ES419",
+        "media_guid": "GE00378033ES419V",
+        "is_premium_only": true,
+        "roles": [
+         "description",
+         "dub"
+        ]
+       },
+       {
+        "audio_locale": "fr-FR",
+        "guid": "GE00378033FRFR",
+        "original": false,
+        "variant": "",
+        "season_guid": "GS00378019FRFR",
+        "media_guid": "GE00378033FRFRV",
+        "is_premium_only": true,
+        "roles": [
+         "description",
+         "dub"
+        ]
+       },
+       {
+        "audio_locale": "pt-BR",
+        "guid": "GE00378033PTBR",
+        "original": false,
+        "variant": "",
+        "season_guid": "GS00378019PTBR",
+        "media_guid": "GE00378033PTBRV",
+        "is_premium_only": true,
+        "roles": [
+         "description",
+         "dub"
+        ]
+       }
+      ],
+      "closed_captions_available": false,
+      "identifier": "GT00378018|S00378019|E14",
+      "availability_status": "available",
+      "roles": [
+       "description",
+       "dub"
+      ],
+      "stream_guid": "GE00378033ES419V",
+      "language_presentation": {
+       "audio_notation": "BR",
+       "text_notation": "BR",
+       "is_original_audio": false,
+       "audio_locale": "pt-BR",
+       "text_locale": "pt-BR",
+       "audio_notation_reason": "default",
+       "text_notation_reason": "default"
+      }
+     },
+     "language_presentation": {
+      "audio_notation": "BR",
+      "text_notation": "BR",
+      "is_original_audio": false,
+      "audio_locale": "pt-BR",
+      "text_locale": "pt-BR",
+      "audio_notation_reason": "default",
+      "text_notation_reason": "default"
+     }
+    }
+   },
+   {
+    "playhead": 400,
+    "fully_watched": false,
+    "new": false,
+    "panel": {
+     "id": "GE00378033FRFR",
+     "external_id": "EPI.GE00378033FRFR",
+     "channel_id": "crunchyroll",
+     "linked_resource_key": "cms:/episodes/GE00378033FRFR",
+     "new": false,
+     "title": "Gigante de Mithril",
+     "description": "Elma está convencido de que ele e Luche conseguem derrotar o Golem de Mithril. Mas será uma luta fácil?",
+     "promo_title": "Gigante de Mithril",
+     "promo_description": "Elma está convencido de que ele e Luche conseguem derrotar o Golem de Mithril. Mas será uma luta fácil?",
+     "type": "episode",
+     "slug": "",
+     "slug_title": "mythril-giant",
+     "images": {
+      "thumbnail": [
+       [
+        {
+         "width": 320,
+         "height": 180,
+         "type": "thumbnail",
+         "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/320x180/catalog/crunchyroll/17f699d619c9b0faf6df89017c498988.png"
+        },
+        {
+         "width": 600,
+         "height": 338,
+         "type": "thumbnail",
+         "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/600x338/catalog/crunchyroll/17f699d619c9b0faf6df89017c498988.png"
+        },
+        {
+         "width": 640,
+         "height": 360,
+         "type": "thumbnail",
+         "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/640x360/catalog/crunchyroll/17f699d619c9b0faf6df89017c498988.png"
+        },
+        {
+         "width": 800,
+         "height": 450,
+         "type": "thumbnail",
+         "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/800x450/catalog/crunchyroll/17f699d619c9b0faf6df89017c498988.png"
+        },
+        {
+         "width": 1200,
+         "height": 675,
+         "type": "thumbnail",
+         "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x675/catalog/crunchyroll/17f699d619c9b0faf6df89017c498988.png"
+        },
+        {
+         "width": 1440,
+         "height": 810,
+         "type": "thumbnail",
+         "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1440x810/catalog/crunchyroll/17f699d619c9b0faf6df89017c498988.png"
+        },
+        {
+         "width": 1600,
+         "height": 900,
+         "type": "thumbnail",
+         "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1600x900/catalog/crunchyroll/17f699d619c9b0faf6df89017c498988.png"
+        },
+        {
+         "width": 1920,
+         "height": 1080,
+         "type": "thumbnail",
+         "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1920x1080/catalog/crunchyroll/17f699d619c9b0faf6df89017c498988.png"
+        }
+       ]
+      ]
+     },
+     "streams_link": "/cms/v2/cr/videos/GE00378033FRFRV/streams",
+     "episode_metadata": {
+      "series_id": "GT00378018",
+      "series_title": "The Exiled Heavy Knight Knows How to Game the System",
+      "series_slug_title": "the-exiled-heavy-knight-knows-how-to-game-the-system",
+      "season_id": "GS00378019FRFR",
+      "season_title": "1ª Temporada",
+      "season_slug_title": "season-1",
+      "season_number": 1,
+      "episode_number": 14,
+      "episode": "14",
+      "sequence_number": 14,
+      "season_display_number": "",
+      "season_sequence_number": 1,
+      "duration_ms": 1419960,
+      "ad_breaks": [
+       {
+        "type": "preroll",
+        "offset_ms": 0
+       },
+       {
+        "type": "midroll",
+        "offset_ms": 354990
+       },
+       {
+        "type": "midroll",
+        "offset_ms": 709980
+       },
+       {
+        "type": "midroll",
+        "offset_ms": 1064970
+       }
+      ],
+      "episode_air_date": "2026-10-01T00:00:00.000Z",
+      "upload_date": "2026-10-01T00:00:00.000Z",
+      "availability_starts": "2026-12-17T17:30:00.000Z",
+      "availability_ends": "9998-12-01T07:59:00.000Z",
+      "eligible_region": "BR",
+      "is_premium_only": true,
+      "extended_maturity_rating": {
+       "system": "cr-br-tv",
+       "rating": "A16",
+       "level": "M2",
+       "advisories": []
+      },
+      "maturity_ratings": [
+       "A16"
+      ],
+      "content_descriptors": [
+       "Linguagem Imprópria",
+       "Violência"
+      ],
+      "content_descriptors_with_symbol": [
+       {
+        "label": "Linguagem Imprópria"
+       },
+       {
+        "label": "Violência"
+       }
+      ],
+      "is_mature": false,
+      "mature_blocked": false,
+      "available_date": null,
+      "free_available_date": "9998-11-30T17:45:00.000Z",
+      "premium_date": null,
+      "premium_available_date": "2026-12-17T17:30:00.000Z",
+      "is_subbed": true,
+      "is_dubbed": true,
+      "is_clip": false,
+      "available_offline": true,
+      "linked_guid": "",
+      "tenant_categories": [
+       "Action",
+       "Fantasy",
+       "Adventure"
+      ],
+      "subtitle_locales": [
+       "ar-SA",
+       "de-DE",
+       "en-US",
+       "es-419",
+       "es-ES",
+       "fr-FR",
+       "it-IT",
+       "pl-PL",
+       "pt-BR",
+       "ru-RU"
+      ],
+      "availability_notes": "",
+      "audio_locale": "fr-FR",
+      "versions": [
+       {
+        "audio_locale": "ja-JP",
+        "guid": "GE00378033JAJP",
+        "original": true,
+        "variant": "",
+        "season_guid": "GS00378019JAJP",
+        "media_guid": "GE00378033JAJPV",
+        "is_premium_only": true,
+        "roles": [
+         "main"
+        ]
+       },
+       {
+        "audio_locale": "en-US",
+        "guid": "GE00378033ENUS",
+        "original": false,
+        "variant": "",
+        "season_guid": "GS00378019ENUS",
+        "media_guid": "GE00378033ENUSV",
+        "is_premium_only": true,
+        "roles": [
+         "description",
+         "dub"
+        ]
+       },
+       {
+        "audio_locale": "hi-IN",
+        "guid": "GE00378033HIIN",
+        "original": false,
+        "variant": "",
+        "season_guid": "GS00378019HIIN",
+        "media_guid": "GE00378033HIINV",
+        "is_premium_only": true,
+        "roles": [
+         "dub"
+        ]
+       },
+       {
+        "audio_locale": "ta-IN",
+        "guid": "GE00378033TAIN",
+        "original": false,
+        "variant": "",
+        "season_guid": "GS00378019TAIN",
+        "media_guid": "GE00378033TAINV",
+        "is_premium_only": true,
+        "roles": [
+         "dub"
+        ]
+       },
+       {
+        "audio_locale": "te-IN",
+        "guid": "GE00378033TEIN",
+        "original": false,
+        "variant": "",
+        "season_guid": "GS00378019TEIN",
+        "media_guid": "GE00378033TEINV",
+        "is_premium_only": true,
+        "roles": [
+         "dub"
+        ]
+       },
+       {
+        "audio_locale": "es-419",
+        "guid": "GE00378033ES419",
+        "original": false,
+        "variant": "",
+        "season_guid": "GS00378019ES419",
+        "media_guid": "GE00378033ES419V",
+        "is_premium_only": true,
+        "roles": [
+         "description",
+         "dub"
+        ]
+       },
+       {
+        "audio_locale": "fr-FR",
+        "guid": "GE00378033FRFR",
+        "original": false,
+        "variant": "",
+        "season_guid": "GS00378019FRFR",
+        "media_guid": "GE00378033FRFRV",
+        "is_premium_only": true,
+        "roles": [
+         "description",
+         "dub"
+        ]
+       },
+       {
+        "audio_locale": "pt-BR",
+        "guid": "GE00378033PTBR",
+        "original": false,
+        "variant": "",
+        "season_guid": "GS00378019PTBR",
+        "media_guid": "GE00378033PTBRV",
+        "is_premium_only": true,
+        "roles": [
+         "description",
+         "dub"
+        ]
+       }
+      ],
+      "closed_captions_available": false,
+      "identifier": "GT00378018|S00378019|E14",
+      "availability_status": "available",
+      "roles": [
+       "description",
+       "dub"
+      ],
+      "stream_guid": "GE00378033FRFRV",
+      "language_presentation": {
+       "audio_notation": "BR",
+       "text_notation": "BR",
+       "is_original_audio": false,
+       "audio_locale": "pt-BR",
+       "text_locale": "pt-BR",
+       "audio_notation_reason": "default",
+       "text_notation_reason": "default"
+      }
+     },
+     "language_presentation": {
+      "audio_notation": "BR",
+      "text_notation": "BR",
+      "is_original_audio": false,
+      "audio_locale": "pt-BR",
+      "text_locale": "pt-BR",
+      "audio_notation_reason": "default",
+      "text_notation_reason": "default"
+     }
+    }
+   },
+   {
+    "playhead": 500,
+    "fully_watched": false,
+    "new": false,
+    "panel": {
+     "id": "GE00378032FRFR",
+     "external_id": "EPI.GE00378032FRFR",
+     "channel_id": "crunchyroll",
+     "linked_resource_key": "cms:/episodes/GE00378032FRFR",
+     "new": false,
+     "title": "Lacoryna, a Cidade dos Aventureiros",
+     "description": "Uma nova cidade e uma nova masmorra. Elma e Luche devem retomar a busca por mais armas e mais aventuras.",
+     "promo_title": "Lacoryna, a Cidade dos Aventureiros",
+     "promo_description": "Uma nova cidade e uma nova masmorra. Elma e Luche devem retomar a busca por mais armas e mais aventuras.",
+     "type": "episode",
+     "slug": "",
+     "slug_title": "lacoryna-the-city-of-adventurers",
+     "images": {
+      "thumbnail": [
+       [
+        {
+         "width": 320,
+         "height": 180,
+         "type": "thumbnail",
+         "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/320x180/catalog/crunchyroll/747473b0ebd141dd884768b79466401a.png"
+        },
+        {
+         "width": 600,
+         "height": 338,
+         "type": "thumbnail",
+         "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/600x338/catalog/crunchyroll/747473b0ebd141dd884768b79466401a.png"
+        },
+        {
+         "width": 640,
+         "height": 360,
+         "type": "thumbnail",
+         "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/640x360/catalog/crunchyroll/747473b0ebd141dd884768b79466401a.png"
+        },
+        {
+         "width": 800,
+         "height": 450,
+         "type": "thumbnail",
+         "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/800x450/catalog/crunchyroll/747473b0ebd141dd884768b79466401a.png"
+        },
+        {
+         "width": 1200,
+         "height": 675,
+         "type": "thumbnail",
+         "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x675/catalog/crunchyroll/747473b0ebd141dd884768b79466401a.png"
+        },
+        {
+         "width": 1440,
+         "height": 810,
+         "type": "thumbnail",
+         "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1440x810/catalog/crunchyroll/747473b0ebd141dd884768b79466401a.png"
+        },
+        {
+         "width": 1600,
+         "height": 900,
+         "type": "thumbnail",
+         "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1600x900/catalog/crunchyroll/747473b0ebd141dd884768b79466401a.png"
+        },
+        {
+         "width": 1920,
+         "height": 1080,
+         "type": "thumbnail",
+         "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1920x1080/catalog/crunchyroll/747473b0ebd141dd884768b79466401a.png"
+        }
+       ]
+      ]
+     },
+     "streams_link": "/cms/v2/cr/videos/GE00378032FRFRV/streams",
+     "episode_metadata": {
+      "series_id": "GT00378018",
+      "series_title": "The Exiled Heavy Knight Knows How to Game the System",
+      "series_slug_title": "the-exiled-heavy-knight-knows-how-to-game-the-system",
+      "season_id": "GS00378019FRFR",
+      "season_title": "1ª Temporada",
+      "season_slug_title": "season-1",
+      "season_number": 1,
+      "episode_number": 13,
+      "episode": "13",
+      "sequence_number": 13,
+      "season_display_number": "",
+      "season_sequence_number": 1,
+      "duration_ms": 1420043,
+      "ad_breaks": [
+       {
+        "type": "preroll",
+        "offset_ms": 0
+       },
+       {
+        "type": "midroll",
+        "offset_ms": 355010
+       },
+       {
+        "type": "midroll",
+        "offset_ms": 710020
+       },
+       {
+        "type": "midroll",
+        "offset_ms": 1065030
+       }
+      ],
+      "episode_air_date": "2026-09-24T00:00:00.000Z",
+      "upload_date": "2026-09-24T00:00:00.000Z",
+      "availability_starts": "2026-12-17T17:30:00.000Z",
+      "availability_ends": "9998-12-01T07:59:00.000Z",
+      "eligible_region": "BR",
+      "is_premium_only": true,
+      "extended_maturity_rating": {
+       "system": "cr-br-tv",
+       "rating": "A16",
+       "level": "M2",
+       "advisories": []
+      },
+      "maturity_ratings": [
+       "A16"
+      ],
+      "content_descriptors": [
+       "Linguagem Imprópria",
+       "Violência"
+      ],
+      "content_descriptors_with_symbol": [
+       {
+        "label": "Linguagem Imprópria"
+       },
+       {
+        "label": "Violência"
+       }
+      ],
+      "is_mature": false,
+      "mature_blocked": false,
+      "available_date": null,
+      "free_available_date": "9998-11-30T17:45:00.000Z",
+      "premium_date": null,
+      "premium_available_date": "2026-12-17T17:30:00.000Z",
+      "is_subbed": true,
+      "is_dubbed": true,
+      "is_clip": false,
+      "available_offline": true,
+      "linked_guid": "",
+      "tenant_categories": [
+       "Action",
+       "Fantasy",
+       "Adventure"
+      ],
+      "subtitle_locales": [
+       "ar-SA",
+       "de-DE",
+       "en-US",
+       "es-419",
+       "es-ES",
+       "fr-FR",
+       "it-IT",
+       "pl-PL",
+       "pt-BR",
+       "ru-RU"
+      ],
+      "availability_notes": "",
+      "audio_locale": "fr-FR",
+      "versions": [
+       {
+        "audio_locale": "ja-JP",
+        "guid": "GE00378032JAJP",
+        "original": true,
+        "variant": "",
+        "season_guid": "GS00378019JAJP",
+        "media_guid": "GE00378032JAJPV",
+        "is_premium_only": true,
+        "roles": [
+         "main"
+        ]
+       },
+       {
+        "audio_locale": "en-US",
+        "guid": "GE00378032ENUS",
+        "original": false,
+        "variant": "",
+        "season_guid": "GS00378019ENUS",
+        "media_guid": "GE00378032ENUSV",
+        "is_premium_only": true,
+        "roles": [
+         "description",
+         "dub"
+        ]
+       },
+       {
+        "audio_locale": "hi-IN",
+        "guid": "GE00378032HIIN",
+        "original": false,
+        "variant": "",
+        "season_guid": "GS00378019HIIN",
+        "media_guid": "GE00378032HIINV",
+        "is_premium_only": true,
+        "roles": [
+         "dub"
+        ]
+       },
+       {
+        "audio_locale": "te-IN",
+        "guid": "GE00378032TEIN",
+        "original": false,
+        "variant": "",
+        "season_guid": "GS00378019TEIN",
+        "media_guid": "GE00378032TEINV",
+        "is_premium_only": true,
+        "roles": [
+         "dub"
+        ]
+       },
+       {
+        "audio_locale": "ta-IN",
+        "guid": "GE00378032TAIN",
+        "original": false,
+        "variant": "",
+        "season_guid": "GS00378019TAIN",
+        "media_guid": "GE00378032TAINV",
+        "is_premium_only": true,
+        "roles": [
+         "dub"
+        ]
+       },
+       {
+        "audio_locale": "es-419",
+        "guid": "GE00378032ES419",
+        "original": false,
+        "variant": "",
+        "season_guid": "GS00378019ES419",
+        "media_guid": "GE00378032ES419V",
+        "is_premium_only": true,
+        "roles": [
+         "description",
+         "dub"
+        ]
+       },
+       {
+        "audio_locale": "pt-BR",
+        "guid": "GE00378032PTBR",
+        "original": false,
+        "variant": "",
+        "season_guid": "GS00378019PTBR",
+        "media_guid": "GE00378032PTBRV",
+        "is_premium_only": true,
+        "roles": [
+         "description",
+         "dub"
+        ]
+       },
+       {
+        "audio_locale": "fr-FR",
+        "guid": "GE00378032FRFR",
+        "original": false,
+        "variant": "",
+        "season_guid": "GS00378019FRFR",
+        "media_guid": "GE00378032FRFRV",
+        "is_premium_only": true,
+        "roles": [
+         "description",
+         "dub"
+        ]
+       }
+      ],
+      "closed_captions_available": false,
+      "identifier": "GT00378018|S00378019|E13",
+      "availability_status": "available",
+      "roles": [
+       "description",
+       "dub"
+      ],
+      "stream_guid": "GE00378032FRFRV",
+      "language_presentation": {
+       "audio_notation": "BR",
+       "text_notation": "BR",
+       "is_original_audio": false,
+       "audio_locale": "pt-BR",
+       "text_locale": "pt-BR",
+       "audio_notation_reason": "default",
+       "text_notation_reason": "default"
+      }
+     },
+     "language_presentation": {
+      "audio_notation": "BR",
+      "text_notation": "BR",
+      "is_original_audio": false,
+      "audio_locale": "pt-BR",
+      "text_locale": "pt-BR",
+      "audio_notation_reason": "default",
+      "text_notation_reason": "default"
+     }
+    }
+   },
+   {
+    "playhead": 600,
+    "fully_watched": false,
+    "new": false,
+    "panel": {
+     "id": "GE00378033PTBR",
+     "external_id": "EPI.GE00378033PTBR",
+     "channel_id": "crunchyroll",
+     "linked_resource_key": "cms:/episodes/GE00378033PTBR",
+     "new": false,
+     "title": "Gigante de Mithril",
+     "description": "Elma está convencido de que ele e Luche conseguem derrotar o Golem de Mithril. Mas será uma luta fácil?",
+     "promo_title": "Gigante de Mithril",
+     "promo_description": "Elma está convencido de que ele e Luche conseguem derrotar o Golem de Mithril. Mas será uma luta fácil?",
+     "type": "episode",
+     "slug": "",
+     "slug_title": "mythril-giant",
+     "images": {
+      "thumbnail": [
+       [
+        {
+         "width": 320,
+         "height": 180,
+         "type": "thumbnail",
+         "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/320x180/catalog/crunchyroll/17f699d619c9b0faf6df89017c498988.png"
+        },
+        {
+         "width": 600,
+         "height": 338,
+         "type": "thumbnail",
+         "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/600x338/catalog/crunchyroll/17f699d619c9b0faf6df89017c498988.png"
+        },
+        {
+         "width": 640,
+         "height": 360,
+         "type": "thumbnail",
+         "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/640x360/catalog/crunchyroll/17f699d619c9b0faf6df89017c498988.png"
+        },
+        {
+         "width": 800,
+         "height": 450,
+         "type": "thumbnail",
+         "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/800x450/catalog/crunchyroll/17f699d619c9b0faf6df89017c498988.png"
+        },
+        {
+         "width": 1200,
+         "height": 675,
+         "type": "thumbnail",
+         "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x675/catalog/crunchyroll/17f699d619c9b0faf6df89017c498988.png"
+        },
+        {
+         "width": 1440,
+         "height": 810,
+         "type": "thumbnail",
+         "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1440x810/catalog/crunchyroll/17f699d619c9b0faf6df89017c498988.png"
+        },
+        {
+         "width": 1600,
+         "height": 900,
+         "type": "thumbnail",
+         "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1600x900/catalog/crunchyroll/17f699d619c9b0faf6df89017c498988.png"
+        },
+        {
+         "width": 1920,
+         "height": 1080,
+         "type": "thumbnail",
+         "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1920x1080/catalog/crunchyroll/17f699d619c9b0faf6df89017c498988.png"
+        }
+       ]
+      ]
+     },
+     "streams_link": "/cms/v2/cr/videos/GE00378033PTBRV/streams",
+     "episode_metadata": {
+      "series_id": "GT00378018",
+      "series_title": "The Exiled Heavy Knight Knows How to Game the System",
+      "series_slug_title": "the-exiled-heavy-knight-knows-how-to-game-the-system",
+      "season_id": "GS00378019PTBR",
+      "season_title": "1ª Temporada",
+      "season_slug_title": "season-1",
+      "season_number": 1,
+      "episode_number": 14,
+      "episode": "14",
+      "sequence_number": 14,
+      "season_display_number": "",
+      "season_sequence_number": 1,
+      "duration_ms": 1419960,
+      "ad_breaks": [
+       {
+        "type": "preroll",
+        "offset_ms": 0
+       },
+       {
+        "type": "midroll",
+        "offset_ms": 354990
+       },
+       {
+        "type": "midroll",
+        "offset_ms": 709980
+       },
+       {
+        "type": "midroll",
+        "offset_ms": 1064970
+       }
+      ],
+      "episode_air_date": "2026-10-01T00:00:00.000Z",
+      "upload_date": "2026-10-01T00:00:00.000Z",
+      "availability_starts": "2026-12-17T17:30:00.000Z",
+      "availability_ends": "9998-12-01T07:59:00.000Z",
+      "eligible_region": "BR",
+      "is_premium_only": true,
+      "extended_maturity_rating": {
+       "system": "cr-br-tv",
+       "rating": "A16",
+       "level": "M2",
+       "advisories": []
+      },
+      "maturity_ratings": [
+       "A16"
+      ],
+      "content_descriptors": [
+       "Linguagem Imprópria",
+       "Violência"
+      ],
+      "content_descriptors_with_symbol": [
+       {
+        "label": "Linguagem Imprópria"
+       },
+       {
+        "label": "Violência"
+       }
+      ],
+      "is_mature": false,
+      "mature_blocked": false,
+      "available_date": null,
+      "free_available_date": "9998-11-30T17:45:00.000Z",
+      "premium_date": null,
+      "premium_available_date": "2026-12-17T17:30:00.000Z",
+      "is_subbed": true,
+      "is_dubbed": true,
+      "is_clip": false,
+      "available_offline": true,
+      "linked_guid": "",
+      "tenant_categories": [
+       "Action",
+       "Fantasy",
+       "Adventure"
+      ],
+      "subtitle_locales": [
+       "ar-SA",
+       "de-DE",
+       "en-US",
+       "es-419",
+       "es-ES",
+       "fr-FR",
+       "it-IT",
+       "pl-PL",
+       "pt-BR",
+       "ru-RU"
+      ],
+      "availability_notes": "",
+      "audio_locale": "pt-BR",
+      "versions": [
+       {
+        "audio_locale": "ja-JP",
+        "guid": "GE00378033JAJP",
+        "original": true,
+        "variant": "",
+        "season_guid": "GS00378019JAJP",
+        "media_guid": "GE00378033JAJPV",
+        "is_premium_only": true,
+        "roles": [
+         "main"
+        ]
+       },
+       {
+        "audio_locale": "en-US",
+        "guid": "GE00378033ENUS",
+        "original": false,
+        "variant": "",
+        "season_guid": "GS00378019ENUS",
+        "media_guid": "GE00378033ENUSV",
+        "is_premium_only": true,
+        "roles": [
+         "description",
+         "dub"
+        ]
+       },
+       {
+        "audio_locale": "hi-IN",
+        "guid": "GE00378033HIIN",
+        "original": false,
+        "variant": "",
+        "season_guid": "GS00378019HIIN",
+        "media_guid": "GE00378033HIINV",
+        "is_premium_only": true,
+        "roles": [
+         "dub"
+        ]
+       },
+       {
+        "audio_locale": "ta-IN",
+        "guid": "GE00378033TAIN",
+        "original": false,
+        "variant": "",
+        "season_guid": "GS00378019TAIN",
+        "media_guid": "GE00378033TAINV",
+        "is_premium_only": true,
+        "roles": [
+         "dub"
+        ]
+       },
+       {
+        "audio_locale": "te-IN",
+        "guid": "GE00378033TEIN",
+        "original": false,
+        "variant": "",
+        "season_guid": "GS00378019TEIN",
+        "media_guid": "GE00378033TEINV",
+        "is_premium_only": true,
+        "roles": [
+         "dub"
+        ]
+       },
+       {
+        "audio_locale": "es-419",
+        "guid": "GE00378033ES419",
+        "original": false,
+        "variant": "",
+        "season_guid": "GS00378019ES419",
+        "media_guid": "GE00378033ES419V",
+        "is_premium_only": true,
+        "roles": [
+         "description",
+         "dub"
+        ]
+       },
+       {
+        "audio_locale": "fr-FR",
+        "guid": "GE00378033FRFR",
+        "original": false,
+        "variant": "",
+        "season_guid": "GS00378019FRFR",
+        "media_guid": "GE00378033FRFRV",
+        "is_premium_only": true,
+        "roles": [
+         "description",
+         "dub"
+        ]
+       },
+       {
+        "audio_locale": "pt-BR",
+        "guid": "GE00378033PTBR",
+        "original": false,
+        "variant": "",
+        "season_guid": "GS00378019PTBR",
+        "media_guid": "GE00378033PTBRV",
+        "is_premium_only": true,
+        "roles": [
+         "description",
+         "dub"
+        ]
+       }
+      ],
+      "closed_captions_available": false,
+      "identifier": "GT00378018|S00378019|E14",
+      "availability_status": "available",
+      "roles": [
+       "description",
+       "dub"
+      ],
+      "stream_guid": "GE00378033PTBRV",
+      "language_presentation": {
+       "audio_notation": "BR",
+       "text_notation": "BR",
+       "is_original_audio": false,
+       "audio_locale": "pt-BR",
+       "text_locale": "pt-BR",
+       "audio_notation_reason": "default",
+       "text_notation_reason": "default"
+      }
+     },
+     "language_presentation": {
+      "audio_notation": "BR",
+      "text_notation": "BR",
+      "is_original_audio": false,
+      "audio_locale": "pt-BR",
+      "text_locale": "pt-BR",
+      "audio_notation_reason": "default",
+      "text_notation_reason": "default"
+     }
+    }
+   },
+   {
+    "playhead": 700,
+    "fully_watched": false,
+    "new": false,
+    "panel": {
+     "id": "GE00378036PTBR",
+     "external_id": "EPI.GE00378036PTBR",
+     "channel_id": "crunchyroll",
+     "linked_resource_key": "cms:/episodes/GE00378036PTBR",
+     "new": false,
+     "title": "Mestre da Guilda Haleinn",
+     "description": "Mais um inimigo formidável é derrotado, mas a situação incomum precisa ser relatada à guilda.",
+     "promo_title": "Mestre da Guilda Haleinn",
+     "promo_description": "Mais um inimigo formidável é derrotado, mas a situação incomum precisa ser relatada à guilda.",
+     "type": "episode",
+     "slug": "",
+     "slug_title": "guildmaster-hailenn",
+     "images": {
+      "thumbnail": [
+       [
+        {
+         "width": 320,
+         "height": 180,
+         "type": "thumbnail",
+         "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/320x180/catalog/crunchyroll/794e7bd3334fb83704d7c317e1c47f6a.png"
+        },
+        {
+         "width": 600,
+         "height": 338,
+         "type": "thumbnail",
+         "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/600x338/catalog/crunchyroll/794e7bd3334fb83704d7c317e1c47f6a.png"
+        },
+        {
+         "width": 640,
+         "height": 360,
+         "type": "thumbnail",
+         "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/640x360/catalog/crunchyroll/794e7bd3334fb83704d7c317e1c47f6a.png"
+        },
+        {
+         "width": 800,
+         "height": 450,
+         "type": "thumbnail",
+         "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/800x450/catalog/crunchyroll/794e7bd3334fb83704d7c317e1c47f6a.png"
+        },
+        {
+         "width": 1200,
+         "height": 675,
+         "type": "thumbnail",
+         "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x675/catalog/crunchyroll/794e7bd3334fb83704d7c317e1c47f6a.png"
+        },
+        {
+         "width": 1440,
+         "height": 810,
+         "type": "thumbnail",
+         "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1440x810/catalog/crunchyroll/794e7bd3334fb83704d7c317e1c47f6a.png"
+        },
+        {
+         "width": 1600,
+         "height": 900,
+         "type": "thumbnail",
+         "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1600x900/catalog/crunchyroll/794e7bd3334fb83704d7c317e1c47f6a.png"
+        },
+        {
+         "width": 1920,
+         "height": 1080,
+         "type": "thumbnail",
+         "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1920x1080/catalog/crunchyroll/794e7bd3334fb83704d7c317e1c47f6a.png"
+        }
+       ]
+      ]
+     },
+     "streams_link": "/cms/v2/cr/videos/GE00378036PTBRV/streams",
+     "episode_metadata": {
+      "series_id": "GT00378018",
+      "series_title": "The Exiled Heavy Knight Knows How to Game the System",
+      "series_slug_title": "the-exiled-heavy-knight-knows-how-to-game-the-system",
+      "season_id": "GS00378019PTBR",
+      "season_title": "1ª Temporada",
+      "season_slug_title": "season-1",
+      "season_number": 1,
+      "episode_number": 17,
+      "episode": "17",
+      "sequence_number": 17,
+      "season_display_number": "",
+      "season_sequence_number": 1,
+      "duration_ms": 1420043,
+      "ad_breaks": [
+       {
+        "type": "preroll",
+        "offset_ms": 0
+       },
+       {
+        "type": "midroll",
+        "offset_ms": 355010
+       },
+       {
+        "type": "midroll",
+        "offset_ms": 710020
+       },
+       {
+        "type": "midroll",
+        "offset_ms": 1065030
+       }
+      ],
+      "episode_air_date": "2026-10-22T00:00:00.000Z",
+      "upload_date": "2026-10-22T00:00:00.000Z",
+      "availability_starts": "2026-12-17T17:05:00.000Z",
+      "availability_ends": "9998-12-01T07:59:00.000Z",
+      "eligible_region": "BR",
+      "is_premium_only": true,
+      "extended_maturity_rating": {
+       "system": "cr-br-tv",
+       "rating": "A16",
+       "level": "M2",
+       "advisories": []
+      },
+      "maturity_ratings": [
+       "A16"
+      ],
+      "content_descriptors": [
+       "Linguagem Imprópria",
+       "Violência"
+      ],
+      "content_descriptors_with_symbol": [
+       {
+        "label": "Linguagem Imprópria"
+       },
+       {
+        "label": "Violência"
+       }
+      ],
+      "is_mature": false,
+      "mature_blocked": false,
+      "available_date": null,
+      "free_available_date": "9998-11-30T17:45:00.000Z",
+      "premium_date": null,
+      "premium_available_date": "2026-12-17T17:05:00.000Z",
+      "is_subbed": true,
+      "is_dubbed": true,
+      "is_clip": false,
+      "available_offline": true,
+      "linked_guid": "",
+      "tenant_categories": [
+       "Action",
+       "Fantasy",
+       "Adventure"
+      ],
+      "subtitle_locales": [
+       "ar-SA",
+       "de-DE",
+       "en-US",
+       "es-419",
+       "es-ES",
+       "fr-FR",
+       "it-IT",
+       "pl-PL",
+       "pt-BR",
+       "ru-RU"
+      ],
+      "availability_notes": "",
+      "audio_locale": "pt-BR",
+      "versions": [
+       {
+        "audio_locale": "ja-JP",
+        "guid": "GE00378036JAJP",
+        "original": true,
+        "variant": "",
+        "season_guid": "GS00378019JAJP",
+        "media_guid": "GE00378036JAJPV",
+        "is_premium_only": true,
+        "roles": [
+         "main"
+        ]
+       },
+       {
+        "audio_locale": "en-US",
+        "guid": "GE00378036ENUS",
+        "original": false,
+        "variant": "",
+        "season_guid": "GS00378019ENUS",
+        "media_guid": "GE00378036ENUSV",
+        "is_premium_only": true,
+        "roles": [
+         "description",
+         "dub"
+        ]
+       },
+       {
+        "audio_locale": "te-IN",
+        "guid": "GE00378036TEIN",
+        "original": false,
+        "variant": "",
+        "season_guid": "GS00378019TEIN",
+        "media_guid": "GE00378036TEINV",
+        "is_premium_only": true,
+        "roles": [
+         "dub"
+        ]
+       },
+       {
+        "audio_locale": "hi-IN",
+        "guid": "GE00378036HIIN",
+        "original": false,
+        "variant": "",
+        "season_guid": "GS00378019HIIN",
+        "media_guid": "GE00378036HIINV",
+        "is_premium_only": true,
+        "roles": [
+         "dub"
+        ]
+       },
+       {
+        "audio_locale": "ta-IN",
+        "guid": "GE00378036TAIN",
+        "original": false,
+        "variant": "",
+        "season_guid": "GS00378019TAIN",
+        "media_guid": "GE00378036TAINV",
+        "is_premium_only": true,
+        "roles": [
+         "dub"
+        ]
+       },
+       {
+        "audio_locale": "es-419",
+        "guid": "GE00378036ES419",
+        "original": false,
+        "variant": "",
+        "season_guid": "GS00378019ES419",
+        "media_guid": "GE00378036ES419V",
+        "is_premium_only": true,
+        "roles": [
+         "description",
+         "dub"
+        ]
+       },
+       {
+        "audio_locale": "pt-BR",
+        "guid": "GE00378036PTBR",
+        "original": false,
+        "variant": "",
+        "season_guid": "GS00378019PTBR",
+        "media_guid": "GE00378036PTBRV",
+        "is_premium_only": true,
+        "roles": [
+         "description",
+         "dub"
+        ]
+       }
+      ],
+      "closed_captions_available": false,
+      "identifier": "GT00378018|S00378019|E17",
+      "availability_status": "available",
+      "roles": [
+       "description",
+       "dub"
+      ],
+      "stream_guid": "GE00378036PTBRV",
+      "language_presentation": {
+       "audio_notation": "BR",
+       "text_notation": "BR",
+       "is_original_audio": false,
+       "audio_locale": "pt-BR",
+       "text_locale": "pt-BR",
+       "audio_notation_reason": "default",
+       "text_notation_reason": "default"
+      }
+     },
+     "language_presentation": {
+      "audio_notation": "BR",
+      "text_notation": "BR",
+      "is_original_audio": false,
+      "audio_locale": "pt-BR",
+      "text_locale": "pt-BR",
+      "audio_notation_reason": "default",
+      "text_notation_reason": "default"
+     }
+    }
+   },
+   {
+    "playhead": 800,
+    "fully_watched": false,
+    "new": false,
+    "panel": {
+     "id": "GE00378036ES419",
+     "external_id": "EPI.GE00378036ES419",
+     "channel_id": "crunchyroll",
+     "linked_resource_key": "cms:/episodes/GE00378036ES419",
+     "new": false,
+     "title": "Mestre da Guilda Haleinn",
+     "description": "Mais um inimigo formidável é derrotado, mas a situação incomum precisa ser relatada à guilda.",
+     "promo_title": "Mestre da Guilda Haleinn",
+     "promo_description": "Mais um inimigo formidável é derrotado, mas a situação incomum precisa ser relatada à guilda.",
+     "type": "episode",
+     "slug": "",
+     "slug_title": "guildmaster-hailenn",
+     "images": {
+      "thumbnail": [
+       [
+        {
+         "width": 320,
+         "height": 180,
+         "type": "thumbnail",
+         "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/320x180/catalog/crunchyroll/794e7bd3334fb83704d7c317e1c47f6a.png"
+        },
+        {
+         "width": 600,
+         "height": 338,
+         "type": "thumbnail",
+         "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/600x338/catalog/crunchyroll/794e7bd3334fb83704d7c317e1c47f6a.png"
+        },
+        {
+         "width": 640,
+         "height": 360,
+         "type": "thumbnail",
+         "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/640x360/catalog/crunchyroll/794e7bd3334fb83704d7c317e1c47f6a.png"
+        },
+        {
+         "width": 800,
+         "height": 450,
+         "type": "thumbnail",
+         "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/800x450/catalog/crunchyroll/794e7bd3334fb83704d7c317e1c47f6a.png"
+        },
+        {
+         "width": 1200,
+         "height": 675,
+         "type": "thumbnail",
+         "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x675/catalog/crunchyroll/794e7bd3334fb83704d7c317e1c47f6a.png"
+        },
+        {
+         "width": 1440,
+         "height": 810,
+         "type": "thumbnail",
+         "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1440x810/catalog/crunchyroll/794e7bd3334fb83704d7c317e1c47f6a.png"
+        },
+        {
+         "width": 1600,
+         "height": 900,
+         "type": "thumbnail",
+         "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1600x900/catalog/crunchyroll/794e7bd3334fb83704d7c317e1c47f6a.png"
+        },
+        {
+         "width": 1920,
+         "height": 1080,
+         "type": "thumbnail",
+         "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1920x1080/catalog/crunchyroll/794e7bd3334fb83704d7c317e1c47f6a.png"
+        }
+       ]
+      ]
+     },
+     "streams_link": "/cms/v2/cr/videos/GE00378036ES419V/streams",
+     "episode_metadata": {
+      "series_id": "GT00378018",
+      "series_title": "The Exiled Heavy Knight Knows How to Game the System",
+      "series_slug_title": "the-exiled-heavy-knight-knows-how-to-game-the-system",
+      "season_id": "GS00378019ES419",
+      "season_title": "1ª Temporada",
+      "season_slug_title": "season-1",
+      "season_number": 1,
+      "episode_number": 17,
+      "episode": "17",
+      "sequence_number": 17,
+      "season_display_number": "",
+      "season_sequence_number": 1,
+      "duration_ms": 1420043,
+      "ad_breaks": [
+       {
+        "type": "preroll",
+        "offset_ms": 0
+       },
+       {
+        "type": "midroll",
+        "offset_ms": 355010
+       },
+       {
+        "type": "midroll",
+        "offset_ms": 710020
+       },
+       {
+        "type": "midroll",
+        "offset_ms": 1065030
+       }
+      ],
+      "episode_air_date": "2026-10-22T00:00:00.000Z",
+      "upload_date": "2026-10-22T00:00:00.000Z",
+      "availability_starts": "2026-12-17T17:05:00.000Z",
+      "availability_ends": "9998-12-01T07:59:00.000Z",
+      "eligible_region": "BR",
+      "is_premium_only": true,
+      "extended_maturity_rating": {
+       "system": "cr-br-tv",
+       "rating": "A16",
+       "level": "M2",
+       "advisories": []
+      },
+      "maturity_ratings": [
+       "A16"
+      ],
+      "content_descriptors": [
+       "Linguagem Imprópria",
+       "Violência"
+      ],
+      "content_descriptors_with_symbol": [
+       {
+        "label": "Linguagem Imprópria"
+       },
+       {
+        "label": "Violência"
+       }
+      ],
+      "is_mature": false,
+      "mature_blocked": false,
+      "available_date": null,
+      "free_available_date": "9998-11-30T17:45:00.000Z",
+      "premium_date": null,
+      "premium_available_date": "2026-12-17T17:05:00.000Z",
+      "is_subbed": true,
+      "is_dubbed": true,
+      "is_clip": false,
+      "available_offline": true,
+      "linked_guid": "",
+      "tenant_categories": [
+       "Action",
+       "Fantasy",
+       "Adventure"
+      ],
+      "subtitle_locales": [
+       "ar-SA",
+       "de-DE",
+       "en-US",
+       "es-419",
+       "es-ES",
+       "fr-FR",
+       "it-IT",
+       "pl-PL",
+       "pt-BR",
+       "ru-RU",
+       "es-419"
+      ],
+      "availability_notes": "",
+      "audio_locale": "es-419",
+      "versions": [
+       {
+        "audio_locale": "ja-JP",
+        "guid": "GE00378036JAJP",
+        "original": true,
+        "variant": "",
+        "season_guid": "GS00378019JAJP",
+        "media_guid": "GE00378036JAJPV",
+        "is_premium_only": true,
+        "roles": [
+         "main"
+        ]
+       },
+       {
+        "audio_locale": "en-US",
+        "guid": "GE00378036ENUS",
+        "original": false,
+        "variant": "",
+        "season_guid": "GS00378019ENUS",
+        "media_guid": "GE00378036ENUSV",
+        "is_premium_only": true,
+        "roles": [
+         "description",
+         "dub"
+        ]
+       },
+       {
+        "audio_locale": "te-IN",
+        "guid": "GE00378036TEIN",
+        "original": false,
+        "variant": "",
+        "season_guid": "GS00378019TEIN",
+        "media_guid": "GE00378036TEINV",
+        "is_premium_only": true,
+        "roles": [
+         "dub"
+        ]
+       },
+       {
+        "audio_locale": "hi-IN",
+        "guid": "GE00378036HIIN",
+        "original": false,
+        "variant": "",
+        "season_guid": "GS00378019HIIN",
+        "media_guid": "GE00378036HIINV",
+        "is_premium_only": true,
+        "roles": [
+         "dub"
+        ]
+       },
+       {
+        "audio_locale": "ta-IN",
+        "guid": "GE00378036TAIN",
+        "original": false,
+        "variant": "",
+        "season_guid": "GS00378019TAIN",
+        "media_guid": "GE00378036TAINV",
+        "is_premium_only": true,
+        "roles": [
+         "dub"
+        ]
+       },
+       {
+        "audio_locale": "es-419",
+        "guid": "GE00378036ES419",
+        "original": false,
+        "variant": "",
+        "season_guid": "GS00378019ES419",
+        "media_guid": "GE00378036ES419V",
+        "is_premium_only": true,
+        "roles": [
+         "description",
+         "dub"
+        ]
+       },
+       {
+        "audio_locale": "pt-BR",
+        "guid": "GE00378036PTBR",
+        "original": false,
+        "variant": "",
+        "season_guid": "GS00378019PTBR",
+        "media_guid": "GE00378036PTBRV",
+        "is_premium_only": true,
+        "roles": [
+         "description",
+         "dub"
+        ]
+       }
+      ],
+      "closed_captions_available": false,
+      "identifier": "GT00378018|S00378019|E17",
+      "availability_status": "available",
+      "roles": [
+       "description",
+       "dub"
+      ],
+      "stream_guid": "GE00378036ES419V",
+      "language_presentation": {
+       "audio_notation": "BR",
+       "text_notation": "BR",
+       "is_original_audio": false,
+       "audio_locale": "pt-BR",
+       "text_locale": "pt-BR",
+       "audio_notation_reason": "default",
+       "text_notation_reason": "default"
+      }
+     },
+     "language_presentation": {
+      "audio_notation": "BR",
+      "text_notation": "BR",
+      "is_original_audio": false,
+      "audio_locale": "pt-BR",
+      "text_locale": "pt-BR",
+      "audio_notation_reason": "default",
+      "text_notation_reason": "default"
+     }
+    }
+   }
+  ],
+  "meta": {}
+ }
+}

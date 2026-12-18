@@ -1,0 +1,6046 @@
+{
+ "caminho": "/content/v2/cms/seasons/G65VCD2NN/episodes?locale=pt-BR",
+ "status": 200,
+ "corpo": {
+  "data": [
+   {
+    "id": "G0DUN93DE",
+    "channel_id": "crunchyroll",
+    "series_id": "GVDHX8DM5",
+    "series_title": "86 EIGHTY-SIX",
+    "series_slug_title": "86-eighty-six",
+    "season_id": "G65VCD2NN",
+    "season_title": "86 EIGHTY-SIX",
+    "season_slug_title": "86-eighty-six",
+    "season_number": 1,
+    "episode": "1",
+    "episode_number": 1,
+    "sequence_number": 1,
+    "season_display_number": "",
+    "season_sequence_number": 1,
+    "production_episode_id": "",
+    "title": "Undertaker",
+    "slug_title": "undertaker",
+    "description": "A República de San Magnolia, embora se promova como uma nação igualitária, exclui aqueles que não possuem o \"sangue puro\" dos Albas e os obriga a lutar e morrer em combate. Em meio a uma sociedade indiferente, Lena, uma Major das Forças Armadas, é uma das poucas a ver os integrantes desse grupo marginalizado, o \"Eighty-Six\", como humanos.",
+    "next_episode_id": "GD9UV2228",
+    "next_episode_title": "Spearhead",
+    "hd_flag": true,
+    "maturity_ratings": [
+     "A16"
+    ],
+    "extended_maturity_rating": {
+     "system": "cr-br-tv",
+     "rating": "A16",
+     "level": "M2"
+    },
+    "is_mature": false,
+    "mature_blocked": false,
+    "episode_air_date": "2021-04-11T00:00:00Z",
+    "upload_date": "2021-04-11T00:00:00Z",
+    "availability_starts": "2026-08-13T15:00:00Z",
+    "availability_ends": "9998-12-01T07:59:00Z",
+    "eligible_region": "BR",
+    "available_date": null,
+    "free_available_date": "9998-11-30T17:45:00Z",
+    "premium_date": null,
+    "premium_available_date": "2026-08-13T15:00:00Z",
+    "is_subbed": true,
+    "is_dubbed": true,
+    "is_clip": false,
+    "seo_title": "",
+    "seo_description": "",
+    "season_tags": [],
+    "available_offline": true,
+    "subtitle_locales": [
+     "ar-SA",
+     "de-DE",
+     "en-US",
+     "es-419",
+     "es-ES",
+     "fr-FR",
+     "id-ID",
+     "it-IT",
+     "ms-MY",
+     "pt-BR",
+     "ru-RU",
+     "th-TH",
+     "vi-VN",
+     "zh-CN",
+     "zh-HK"
+    ],
+    "availability_notes": "",
+    "audio_locale": "pt-BR",
+    "versions": [
+     {
+      "audio_locale": "ja-JP",
+      "guid": "GEVUZ8ZEW",
+      "original": true,
+      "variant": "",
+      "season_guid": "GR09CXQJ5",
+      "media_guid": "GEVUZ8ZEWV",
+      "is_premium_only": true,
+      "roles": [
+       "main"
+      ]
+     },
+     {
+      "audio_locale": "pt-BR",
+      "guid": "G0DUN93DE",
+      "original": false,
+      "variant": "",
+      "season_guid": "G65VCD2NN",
+      "media_guid": "G0DUN93DEV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "de-DE",
+      "guid": "GEVUZ8PX1",
+      "original": false,
+      "variant": "",
+      "season_guid": "GYGGCVM52",
+      "media_guid": "GEVUZ8PX1V",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "es-419",
+      "guid": "G9DUEDX5X",
+      "original": false,
+      "variant": "",
+      "season_guid": "G6Q4CZD0N",
+      "media_guid": "G9DUEDX5XV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "fr-FR",
+      "guid": "G7PU4W5MK",
+      "original": false,
+      "variant": "",
+      "season_guid": "GYWEC39M3",
+      "media_guid": "G7PU4W5MKV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "en-US",
+      "guid": "GN7UDWZ29",
+      "original": false,
+      "variant": "",
+      "season_guid": "GR09CX3WM",
+      "media_guid": "GN7UDWZ29V",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "ru-RU",
+      "guid": "G9DUEP41Q",
+      "original": false,
+      "variant": "",
+      "season_guid": "G619CP3E0",
+      "media_guid": "G9DUEP41QV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     }
+    ],
+    "closed_captions_available": false,
+    "identifier": "GVDHX8DM5|S00171143|E1",
+    "content_descriptors": [
+     "Violência",
+     "Linguagem Imprópria",
+     "Nudez"
+    ],
+    "content_descriptors_with_symbol": [
+     {
+      "label": "Violência"
+     },
+     {
+      "label": "Linguagem Imprópria"
+     },
+     {
+      "label": "Nudez"
+     }
+    ],
+    "media_type": "episode",
+    "slug": "",
+    "images": {
+     "thumbnail": [
+      [
+       {
+        "width": 320,
+        "height": 180,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/320x180/catalog/crunchyroll/b85f16821750b94bde724d2b68ace466.png"
+       },
+       {
+        "width": 600,
+        "height": 338,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/600x338/catalog/crunchyroll/b85f16821750b94bde724d2b68ace466.png"
+       },
+       {
+        "width": 640,
+        "height": 360,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/640x360/catalog/crunchyroll/b85f16821750b94bde724d2b68ace466.png"
+       },
+       {
+        "width": 800,
+        "height": 450,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/800x450/catalog/crunchyroll/b85f16821750b94bde724d2b68ace466.png"
+       },
+       {
+        "width": 1200,
+        "height": 675,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x675/catalog/crunchyroll/b85f16821750b94bde724d2b68ace466.png"
+       },
+       {
+        "width": 1440,
+        "height": 810,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1440x810/catalog/crunchyroll/b85f16821750b94bde724d2b68ace466.png"
+       },
+       {
+        "width": 1600,
+        "height": 900,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1600x900/catalog/crunchyroll/b85f16821750b94bde724d2b68ace466.png"
+       },
+       {
+        "width": 1920,
+        "height": 1080,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1920x1080/catalog/crunchyroll/b85f16821750b94bde724d2b68ace466.png"
+       }
+      ]
+     ]
+    },
+    "duration_ms": 1420011,
+    "is_premium_only": true,
+    "listing_id": "",
+    "recent_audio_locale": "pt-BR",
+    "recent_variant": "",
+    "streams_link": "/content/v2/cms/videos/G0DUN93DEV/streams",
+    "availability_status": "available",
+    "language_presentation": {
+     "audio_notation": "BR",
+     "text_notation": "BR",
+     "is_original_audio": false,
+     "audio_locale": "pt-BR",
+     "text_locale": "pt-BR",
+     "audio_notation_reason": "default",
+     "text_notation_reason": "default"
+    },
+    "roles": [
+     "dub"
+    ]
+   },
+   {
+    "id": "GD9UV2228",
+    "channel_id": "crunchyroll",
+    "series_id": "GVDHX8DM5",
+    "series_title": "86 EIGHTY-SIX",
+    "series_slug_title": "86-eighty-six",
+    "season_id": "G65VCD2NN",
+    "season_title": "86 EIGHTY-SIX",
+    "season_slug_title": "86-eighty-six",
+    "season_number": 1,
+    "episode": "2",
+    "episode_number": 2,
+    "sequence_number": 2,
+    "season_display_number": "",
+    "season_sequence_number": 1,
+    "production_episode_id": "",
+    "title": "Spearhead",
+    "slug_title": "spearhead",
+    "description": "Lena está animada com o seu trabalho como Operadora do Esquadrão Spearhead. Como mais um dia no campo de batalha, a unidade depende das habilidades de comando do Undertaker ao enfrentar a Legion.",
+    "next_episode_id": "GEVUZ88NV",
+    "next_episode_title": "Eu não quero morrer",
+    "hd_flag": true,
+    "maturity_ratings": [
+     "A16"
+    ],
+    "extended_maturity_rating": {
+     "system": "cr-br-tv",
+     "rating": "A16",
+     "level": "M2"
+    },
+    "is_mature": false,
+    "mature_blocked": false,
+    "episode_air_date": "2021-04-18T00:00:00Z",
+    "upload_date": "2021-04-18T00:00:00Z",
+    "availability_starts": "2026-08-13T15:00:00Z",
+    "availability_ends": "9998-12-01T07:59:00Z",
+    "eligible_region": "BR",
+    "available_date": null,
+    "free_available_date": "9998-11-30T17:45:00Z",
+    "premium_date": null,
+    "premium_available_date": "2026-08-13T15:00:00Z",
+    "is_subbed": true,
+    "is_dubbed": true,
+    "is_clip": false,
+    "seo_title": "",
+    "seo_description": "",
+    "season_tags": [],
+    "available_offline": true,
+    "subtitle_locales": [
+     "ar-SA",
+     "de-DE",
+     "en-US",
+     "es-419",
+     "es-ES",
+     "fr-FR",
+     "id-ID",
+     "it-IT",
+     "ms-MY",
+     "pt-BR",
+     "ru-RU",
+     "th-TH",
+     "vi-VN",
+     "zh-CN",
+     "zh-HK"
+    ],
+    "availability_notes": "",
+    "audio_locale": "pt-BR",
+    "versions": [
+     {
+      "audio_locale": "ja-JP",
+      "guid": "G7PU4W498",
+      "original": true,
+      "variant": "",
+      "season_guid": "GR09CXQJ5",
+      "media_guid": "G7PU4W498V",
+      "is_premium_only": true,
+      "roles": [
+       "main"
+      ]
+     },
+     {
+      "audio_locale": "es-419",
+      "guid": "G2XU0555K",
+      "original": false,
+      "variant": "",
+      "season_guid": "G6Q4CZD0N",
+      "media_guid": "G2XU0555KV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "pt-BR",
+      "guid": "GD9UV2228",
+      "original": false,
+      "variant": "",
+      "season_guid": "G65VCD2NN",
+      "media_guid": "GD9UV2228V",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "fr-FR",
+      "guid": "G8WUN222Z",
+      "original": false,
+      "variant": "",
+      "season_guid": "GYWEC39M3",
+      "media_guid": "G8WUN222ZV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "de-DE",
+      "guid": "GZ7UVPPP4",
+      "original": false,
+      "variant": "",
+      "season_guid": "GYGGCVM52",
+      "media_guid": "GZ7UVPPP4V",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "en-US",
+      "guid": "G0DUN990W",
+      "original": false,
+      "variant": "",
+      "season_guid": "GR09CX3WM",
+      "media_guid": "G0DUN990WV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "ru-RU",
+      "guid": "GX9UQ72PX",
+      "original": false,
+      "variant": "",
+      "season_guid": "G619CP3E0",
+      "media_guid": "GX9UQ72PXV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     }
+    ],
+    "closed_captions_available": false,
+    "identifier": "GVDHX8DM5|S00171143|E2",
+    "content_descriptors": [
+     "Violência",
+     "Linguagem Imprópria",
+     "Nudez"
+    ],
+    "content_descriptors_with_symbol": [
+     {
+      "label": "Violência"
+     },
+     {
+      "label": "Linguagem Imprópria"
+     },
+     {
+      "label": "Nudez"
+     }
+    ],
+    "media_type": "episode",
+    "slug": "",
+    "images": {
+     "thumbnail": [
+      [
+       {
+        "width": 320,
+        "height": 180,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/320x180/catalog/crunchyroll/a3531f7fb7c6a2c2b8a68ba0d3703994.png"
+       },
+       {
+        "width": 600,
+        "height": 338,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/600x338/catalog/crunchyroll/a3531f7fb7c6a2c2b8a68ba0d3703994.png"
+       },
+       {
+        "width": 640,
+        "height": 360,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/640x360/catalog/crunchyroll/a3531f7fb7c6a2c2b8a68ba0d3703994.png"
+       },
+       {
+        "width": 800,
+        "height": 450,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/800x450/catalog/crunchyroll/a3531f7fb7c6a2c2b8a68ba0d3703994.png"
+       },
+       {
+        "width": 1200,
+        "height": 675,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x675/catalog/crunchyroll/a3531f7fb7c6a2c2b8a68ba0d3703994.png"
+       },
+       {
+        "width": 1440,
+        "height": 810,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1440x810/catalog/crunchyroll/a3531f7fb7c6a2c2b8a68ba0d3703994.png"
+       },
+       {
+        "width": 1600,
+        "height": 900,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1600x900/catalog/crunchyroll/a3531f7fb7c6a2c2b8a68ba0d3703994.png"
+       },
+       {
+        "width": 1920,
+        "height": 1080,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1920x1080/catalog/crunchyroll/a3531f7fb7c6a2c2b8a68ba0d3703994.png"
+       }
+      ]
+     ]
+    },
+    "duration_ms": 1420054,
+    "is_premium_only": true,
+    "listing_id": "",
+    "recent_audio_locale": "pt-BR",
+    "recent_variant": "",
+    "streams_link": "/content/v2/cms/videos/GD9UV2228V/streams",
+    "availability_status": "available",
+    "language_presentation": {
+     "audio_notation": "BR",
+     "text_notation": "BR",
+     "is_original_audio": false,
+     "audio_locale": "pt-BR",
+     "text_locale": "pt-BR",
+     "audio_notation_reason": "default",
+     "text_notation_reason": "default"
+    },
+    "roles": [
+     "dub"
+    ]
+   },
+   {
+    "id": "GEVUZ88NV",
+    "channel_id": "crunchyroll",
+    "series_id": "GVDHX8DM5",
+    "series_title": "86 EIGHTY-SIX",
+    "series_slug_title": "86-eighty-six",
+    "season_id": "G65VCD2NN",
+    "season_title": "86 EIGHTY-SIX",
+    "season_slug_title": "86-eighty-six",
+    "season_number": 1,
+    "episode": "3",
+    "episode_number": 3,
+    "sequence_number": 3,
+    "season_display_number": "",
+    "season_sequence_number": 1,
+    "production_episode_id": "",
+    "title": "Eu não quero morrer",
+    "slug_title": "i-dont-want-to-die",
+    "description": "Lena sente que está se aproximando dos Spearhead, deixando-a mais entusiasmada para ajudá-los. Entretanto, sentimento não é recíproco.",
+    "next_episode_id": "GK9U3849D",
+    "next_episode_title": "O verdadeiro nome",
+    "hd_flag": true,
+    "maturity_ratings": [
+     "A16"
+    ],
+    "extended_maturity_rating": {
+     "system": "cr-br-tv",
+     "rating": "A16",
+     "level": "M2"
+    },
+    "is_mature": false,
+    "mature_blocked": false,
+    "episode_air_date": "2021-04-25T00:00:00Z",
+    "upload_date": "2021-04-25T00:00:00Z",
+    "availability_starts": "2026-08-13T15:00:00Z",
+    "availability_ends": "9998-12-01T07:59:00Z",
+    "eligible_region": "BR",
+    "available_date": null,
+    "free_available_date": "9998-11-30T17:45:00Z",
+    "premium_date": null,
+    "premium_available_date": "2026-08-13T15:00:00Z",
+    "is_subbed": true,
+    "is_dubbed": true,
+    "is_clip": false,
+    "seo_title": "",
+    "seo_description": "",
+    "season_tags": [],
+    "available_offline": true,
+    "subtitle_locales": [
+     "ar-SA",
+     "de-DE",
+     "en-US",
+     "es-419",
+     "es-ES",
+     "fr-FR",
+     "id-ID",
+     "it-IT",
+     "ms-MY",
+     "pt-BR",
+     "ru-RU",
+     "th-TH",
+     "vi-VN",
+     "zh-CN",
+     "zh-HK"
+    ],
+    "availability_notes": "",
+    "audio_locale": "pt-BR",
+    "versions": [
+     {
+      "audio_locale": "ja-JP",
+      "guid": "G9DUEDE3V",
+      "original": true,
+      "variant": "",
+      "season_guid": "GR09CXQJ5",
+      "media_guid": "G9DUEDE3VV",
+      "is_premium_only": true,
+      "roles": [
+       "main"
+      ]
+     },
+     {
+      "audio_locale": "pt-BR",
+      "guid": "GEVUZ88NV",
+      "original": false,
+      "variant": "",
+      "season_guid": "G65VCD2NN",
+      "media_guid": "GEVUZ88NVV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "de-DE",
+      "guid": "G9DUEDDGW",
+      "original": false,
+      "variant": "",
+      "season_guid": "GYGGCVM52",
+      "media_guid": "G9DUEDDGWV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "fr-FR",
+      "guid": "GJWU2JJE8",
+      "original": false,
+      "variant": "",
+      "season_guid": "GYWEC39M3",
+      "media_guid": "GJWU2JJE8V",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "es-419",
+      "guid": "GN7UDWWVP",
+      "original": false,
+      "variant": "",
+      "season_guid": "G6Q4CZD0N",
+      "media_guid": "GN7UDWWVPV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "en-US",
+      "guid": "G8WUN2201",
+      "original": false,
+      "variant": "",
+      "season_guid": "GR09CX3WM",
+      "media_guid": "G8WUN2201V",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "ru-RU",
+      "guid": "GJWU2XK5E",
+      "original": false,
+      "variant": "",
+      "season_guid": "G619CP3E0",
+      "media_guid": "GJWU2XK5EV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     }
+    ],
+    "closed_captions_available": false,
+    "identifier": "GVDHX8DM5|S00171143|E3",
+    "content_descriptors": [
+     "Violência",
+     "Linguagem Imprópria",
+     "Nudez"
+    ],
+    "content_descriptors_with_symbol": [
+     {
+      "label": "Violência"
+     },
+     {
+      "label": "Linguagem Imprópria"
+     },
+     {
+      "label": "Nudez"
+     }
+    ],
+    "media_type": "episode",
+    "slug": "",
+    "images": {
+     "thumbnail": [
+      [
+       {
+        "width": 320,
+        "height": 180,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/320x180/catalog/crunchyroll/5036ebfbb6716e5a789e2528797b8d87.png"
+       },
+       {
+        "width": 600,
+        "height": 338,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/600x338/catalog/crunchyroll/5036ebfbb6716e5a789e2528797b8d87.png"
+       },
+       {
+        "width": 640,
+        "height": 360,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/640x360/catalog/crunchyroll/5036ebfbb6716e5a789e2528797b8d87.png"
+       },
+       {
+        "width": 800,
+        "height": 450,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/800x450/catalog/crunchyroll/5036ebfbb6716e5a789e2528797b8d87.png"
+       },
+       {
+        "width": 1200,
+        "height": 675,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x675/catalog/crunchyroll/5036ebfbb6716e5a789e2528797b8d87.png"
+       },
+       {
+        "width": 1440,
+        "height": 810,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1440x810/catalog/crunchyroll/5036ebfbb6716e5a789e2528797b8d87.png"
+       },
+       {
+        "width": 1600,
+        "height": 900,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1600x900/catalog/crunchyroll/5036ebfbb6716e5a789e2528797b8d87.png"
+       },
+       {
+        "width": 1920,
+        "height": 1080,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1920x1080/catalog/crunchyroll/5036ebfbb6716e5a789e2528797b8d87.png"
+       }
+      ]
+     ]
+    },
+    "duration_ms": 1420011,
+    "is_premium_only": true,
+    "listing_id": "",
+    "recent_audio_locale": "pt-BR",
+    "recent_variant": "",
+    "streams_link": "/content/v2/cms/videos/GEVUZ88NVV/streams",
+    "availability_status": "available",
+    "language_presentation": {
+     "audio_notation": "BR",
+     "text_notation": "BR",
+     "is_original_audio": false,
+     "audio_locale": "pt-BR",
+     "text_locale": "pt-BR",
+     "audio_notation_reason": "default",
+     "text_notation_reason": "default"
+    },
+    "roles": [
+     "dub"
+    ]
+   },
+   {
+    "id": "GK9U3849D",
+    "channel_id": "crunchyroll",
+    "series_id": "GVDHX8DM5",
+    "series_title": "86 EIGHTY-SIX",
+    "series_slug_title": "86-eighty-six",
+    "season_id": "G65VCD2NN",
+    "season_title": "86 EIGHTY-SIX",
+    "season_slug_title": "86-eighty-six",
+    "season_number": 1,
+    "episode": "4",
+    "episode_number": 4,
+    "sequence_number": 4,
+    "season_display_number": "",
+    "season_sequence_number": 1,
+    "production_episode_id": "",
+    "title": "O verdadeiro nome",
+    "slug_title": "real-name",
+    "description": "Abalada pelo desabafo de Theo, Lena reflete sobre seus privilégios e ideais como Alba.",
+    "next_episode_id": "G9DUED74P",
+    "next_episode_title": "Estou com você",
+    "hd_flag": true,
+    "maturity_ratings": [
+     "A16"
+    ],
+    "extended_maturity_rating": {
+     "system": "cr-br-tv",
+     "rating": "A16",
+     "level": "M2"
+    },
+    "is_mature": false,
+    "mature_blocked": false,
+    "episode_air_date": "2021-05-02T00:00:00Z",
+    "upload_date": "2021-05-02T00:00:00Z",
+    "availability_starts": "2026-08-13T15:00:00Z",
+    "availability_ends": "9998-12-01T07:59:00Z",
+    "eligible_region": "BR",
+    "available_date": null,
+    "free_available_date": "9998-11-30T17:45:00Z",
+    "premium_date": null,
+    "premium_available_date": "2026-08-13T15:00:00Z",
+    "is_subbed": true,
+    "is_dubbed": true,
+    "is_clip": false,
+    "seo_title": "",
+    "seo_description": "",
+    "season_tags": [],
+    "available_offline": true,
+    "subtitle_locales": [
+     "ar-SA",
+     "de-DE",
+     "en-US",
+     "es-419",
+     "es-ES",
+     "fr-FR",
+     "id-ID",
+     "it-IT",
+     "ms-MY",
+     "pt-BR",
+     "ru-RU",
+     "th-TH",
+     "vi-VN",
+     "zh-CN",
+     "zh-HK"
+    ],
+    "availability_notes": "",
+    "audio_locale": "pt-BR",
+    "versions": [
+     {
+      "audio_locale": "ja-JP",
+      "guid": "GX9UQKQ0V",
+      "original": true,
+      "variant": "",
+      "season_guid": "GR09CXQJ5",
+      "media_guid": "GX9UQKQ0VV",
+      "is_premium_only": true,
+      "roles": [
+       "main"
+      ]
+     },
+     {
+      "audio_locale": "pt-BR",
+      "guid": "GK9U3849D",
+      "original": false,
+      "variant": "",
+      "season_guid": "G65VCD2NN",
+      "media_guid": "GK9U3849DV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "de-DE",
+      "guid": "GMKUX54NQ",
+      "original": false,
+      "variant": "",
+      "season_guid": "GYGGCVM52",
+      "media_guid": "GMKUX54NQV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "fr-FR",
+      "guid": "G31UX735N",
+      "original": false,
+      "variant": "",
+      "season_guid": "GYWEC39M3",
+      "media_guid": "G31UX735NV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "es-419",
+      "guid": "G2XU053Z1",
+      "original": false,
+      "variant": "",
+      "season_guid": "G6Q4CZD0N",
+      "media_guid": "G2XU053Z1V",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "en-US",
+      "guid": "GQJUGE94W",
+      "original": false,
+      "variant": "",
+      "season_guid": "GR09CX3WM",
+      "media_guid": "GQJUGE94WV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "ru-RU",
+      "guid": "GMKUX4081",
+      "original": false,
+      "variant": "",
+      "season_guid": "G619CP3E0",
+      "media_guid": "GMKUX4081V",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     }
+    ],
+    "closed_captions_available": false,
+    "identifier": "GVDHX8DM5|S00171143|E4",
+    "content_descriptors": [
+     "Violência",
+     "Linguagem Imprópria",
+     "Nudez"
+    ],
+    "content_descriptors_with_symbol": [
+     {
+      "label": "Violência"
+     },
+     {
+      "label": "Linguagem Imprópria"
+     },
+     {
+      "label": "Nudez"
+     }
+    ],
+    "media_type": "episode",
+    "slug": "",
+    "images": {
+     "thumbnail": [
+      [
+       {
+        "width": 320,
+        "height": 180,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/320x180/catalog/crunchyroll/761583d67e12a0682bd551b9b5c16c71.png"
+       },
+       {
+        "width": 600,
+        "height": 338,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/600x338/catalog/crunchyroll/761583d67e12a0682bd551b9b5c16c71.png"
+       },
+       {
+        "width": 640,
+        "height": 360,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/640x360/catalog/crunchyroll/761583d67e12a0682bd551b9b5c16c71.png"
+       },
+       {
+        "width": 800,
+        "height": 450,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/800x450/catalog/crunchyroll/761583d67e12a0682bd551b9b5c16c71.png"
+       },
+       {
+        "width": 1200,
+        "height": 675,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x675/catalog/crunchyroll/761583d67e12a0682bd551b9b5c16c71.png"
+       },
+       {
+        "width": 1440,
+        "height": 810,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1440x810/catalog/crunchyroll/761583d67e12a0682bd551b9b5c16c71.png"
+       },
+       {
+        "width": 1600,
+        "height": 900,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1600x900/catalog/crunchyroll/761583d67e12a0682bd551b9b5c16c71.png"
+       },
+       {
+        "width": 1920,
+        "height": 1080,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1920x1080/catalog/crunchyroll/761583d67e12a0682bd551b9b5c16c71.png"
+       }
+      ]
+     ]
+    },
+    "duration_ms": 1420097,
+    "is_premium_only": true,
+    "listing_id": "",
+    "recent_audio_locale": "pt-BR",
+    "recent_variant": "",
+    "streams_link": "/content/v2/cms/videos/GK9U3849DV/streams",
+    "availability_status": "available",
+    "language_presentation": {
+     "audio_notation": "BR",
+     "text_notation": "BR",
+     "is_original_audio": false,
+     "audio_locale": "pt-BR",
+     "text_locale": "pt-BR",
+     "audio_notation_reason": "default",
+     "text_notation_reason": "default"
+    },
+    "roles": [
+     "dub"
+    ]
+   },
+   {
+    "id": "G9DUED74P",
+    "channel_id": "crunchyroll",
+    "series_id": "GVDHX8DM5",
+    "series_title": "86 EIGHTY-SIX",
+    "series_slug_title": "86-eighty-six",
+    "season_id": "G65VCD2NN",
+    "season_title": "86 EIGHTY-SIX",
+    "season_slug_title": "86-eighty-six",
+    "season_number": 1,
+    "episode": "5",
+    "episode_number": 5,
+    "sequence_number": 5,
+    "season_display_number": "",
+    "season_sequence_number": 1,
+    "production_episode_id": "",
+    "title": "Estou com você",
+    "slug_title": "im-with-you",
+    "description": "Lena se lembra de quando foi salva por Rei, o irmão mais velho de Shin. Durante um ataque inesperado da Legion, a major descobre algo surpreendente sobre Shin.",
+    "next_episode_id": "GVWU0PQMQ",
+    "next_episode_title": "Até o fim",
+    "hd_flag": true,
+    "maturity_ratings": [
+     "A16"
+    ],
+    "extended_maturity_rating": {
+     "system": "cr-br-tv",
+     "rating": "A16",
+     "level": "M2"
+    },
+    "is_mature": false,
+    "mature_blocked": false,
+    "episode_air_date": "2021-05-09T00:00:00Z",
+    "upload_date": "2021-05-09T00:00:00Z",
+    "availability_starts": "2026-08-13T15:00:00Z",
+    "availability_ends": "9998-12-01T07:59:00Z",
+    "eligible_region": "BR",
+    "available_date": null,
+    "free_available_date": "9998-11-30T17:45:00Z",
+    "premium_date": null,
+    "premium_available_date": "2026-08-13T15:00:00Z",
+    "is_subbed": true,
+    "is_dubbed": true,
+    "is_clip": false,
+    "seo_title": "",
+    "seo_description": "",
+    "season_tags": [],
+    "available_offline": true,
+    "subtitle_locales": [
+     "ar-SA",
+     "de-DE",
+     "en-US",
+     "es-419",
+     "es-ES",
+     "fr-FR",
+     "id-ID",
+     "it-IT",
+     "ms-MY",
+     "pt-BR",
+     "ru-RU",
+     "th-TH",
+     "vi-VN",
+     "zh-CN",
+     "zh-HK"
+    ],
+    "availability_notes": "",
+    "audio_locale": "pt-BR",
+    "versions": [
+     {
+      "audio_locale": "ja-JP",
+      "guid": "G4VUQMQ2P",
+      "original": true,
+      "variant": "",
+      "season_guid": "GR09CXQJ5",
+      "media_guid": "G4VUQMQ2PV",
+      "is_premium_only": true,
+      "roles": [
+       "main"
+      ]
+     },
+     {
+      "audio_locale": "de-DE",
+      "guid": "GX9UQK929",
+      "original": false,
+      "variant": "",
+      "season_guid": "GYGGCVM52",
+      "media_guid": "GX9UQK929V",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "pt-BR",
+      "guid": "G9DUED74P",
+      "original": false,
+      "variant": "",
+      "season_guid": "G65VCD2NN",
+      "media_guid": "G9DUED74PV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "fr-FR",
+      "guid": "G4VUQMZDE",
+      "original": false,
+      "variant": "",
+      "season_guid": "GYWEC39M3",
+      "media_guid": "G4VUQMZDEV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "es-419",
+      "guid": "G14U4X250",
+      "original": false,
+      "variant": "",
+      "season_guid": "G6Q4CZD0N",
+      "media_guid": "G14U4X250V",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "en-US",
+      "guid": "GVWU0PJ1W",
+      "original": false,
+      "variant": "",
+      "season_guid": "GR09CX3WM",
+      "media_guid": "GVWU0PJ1WV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "ru-RU",
+      "guid": "GVWU0Z15N",
+      "original": false,
+      "variant": "",
+      "season_guid": "G619CP3E0",
+      "media_guid": "GVWU0Z15NV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     }
+    ],
+    "closed_captions_available": false,
+    "identifier": "GVDHX8DM5|S00171143|E5",
+    "content_descriptors": [
+     "Violência",
+     "Linguagem Imprópria",
+     "Nudez"
+    ],
+    "content_descriptors_with_symbol": [
+     {
+      "label": "Violência"
+     },
+     {
+      "label": "Linguagem Imprópria"
+     },
+     {
+      "label": "Nudez"
+     }
+    ],
+    "media_type": "episode",
+    "slug": "",
+    "images": {
+     "thumbnail": [
+      [
+       {
+        "width": 320,
+        "height": 180,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/320x180/catalog/crunchyroll/eef70941fa9ed8f39365504645232c66.png"
+       },
+       {
+        "width": 600,
+        "height": 338,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/600x338/catalog/crunchyroll/eef70941fa9ed8f39365504645232c66.png"
+       },
+       {
+        "width": 640,
+        "height": 360,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/640x360/catalog/crunchyroll/eef70941fa9ed8f39365504645232c66.png"
+       },
+       {
+        "width": 800,
+        "height": 450,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/800x450/catalog/crunchyroll/eef70941fa9ed8f39365504645232c66.png"
+       },
+       {
+        "width": 1200,
+        "height": 675,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x675/catalog/crunchyroll/eef70941fa9ed8f39365504645232c66.png"
+       },
+       {
+        "width": 1440,
+        "height": 810,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1440x810/catalog/crunchyroll/eef70941fa9ed8f39365504645232c66.png"
+       },
+       {
+        "width": 1600,
+        "height": 900,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1600x900/catalog/crunchyroll/eef70941fa9ed8f39365504645232c66.png"
+       },
+       {
+        "width": 1920,
+        "height": 1080,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1920x1080/catalog/crunchyroll/eef70941fa9ed8f39365504645232c66.png"
+       }
+      ]
+     ]
+    },
+    "duration_ms": 1419969,
+    "is_premium_only": true,
+    "listing_id": "",
+    "recent_audio_locale": "pt-BR",
+    "recent_variant": "",
+    "streams_link": "/content/v2/cms/videos/G9DUED74PV/streams",
+    "availability_status": "available",
+    "language_presentation": {
+     "audio_notation": "BR",
+     "text_notation": "BR",
+     "is_original_audio": false,
+     "audio_locale": "pt-BR",
+     "text_locale": "pt-BR",
+     "audio_notation_reason": "default",
+     "text_notation_reason": "default"
+    },
+    "roles": [
+     "dub"
+    ]
+   },
+   {
+    "id": "GVWU0PQMQ",
+    "channel_id": "crunchyroll",
+    "series_id": "GVDHX8DM5",
+    "series_title": "86 EIGHTY-SIX",
+    "series_slug_title": "86-eighty-six",
+    "season_id": "G65VCD2NN",
+    "season_title": "86 EIGHTY-SIX",
+    "season_slug_title": "86-eighty-six",
+    "season_number": 1,
+    "episode": "6",
+    "episode_number": 6,
+    "sequence_number": 6,
+    "season_display_number": "",
+    "season_sequence_number": 1,
+    "production_episode_id": "",
+    "title": "Até o fim",
+    "slug_title": "through-to-the-end",
+    "description": "Uma batalha se aproxima, e os integrantes do Spearhead relembram sua primeira confraternização.",
+    "next_episode_id": "GN7UDW90K",
+    "next_episode_title": "Você se lembrará de mim?",
+    "hd_flag": true,
+    "maturity_ratings": [
+     "A16"
+    ],
+    "extended_maturity_rating": {
+     "system": "cr-br-tv",
+     "rating": "A16",
+     "level": "M2"
+    },
+    "is_mature": false,
+    "mature_blocked": false,
+    "episode_air_date": "2021-05-16T00:00:00Z",
+    "upload_date": "2021-05-16T00:00:00Z",
+    "availability_starts": "2026-08-13T15:00:00Z",
+    "availability_ends": "9998-12-01T07:59:00Z",
+    "eligible_region": "BR",
+    "available_date": null,
+    "free_available_date": "9998-11-30T17:45:00Z",
+    "premium_date": null,
+    "premium_available_date": "2026-08-13T15:00:00Z",
+    "is_subbed": true,
+    "is_dubbed": true,
+    "is_clip": false,
+    "seo_title": "",
+    "seo_description": "",
+    "season_tags": [],
+    "available_offline": true,
+    "subtitle_locales": [
+     "ar-SA",
+     "de-DE",
+     "en-US",
+     "es-419",
+     "es-ES",
+     "fr-FR",
+     "id-ID",
+     "it-IT",
+     "ms-MY",
+     "pt-BR",
+     "ru-RU",
+     "th-TH",
+     "vi-VN",
+     "zh-CN",
+     "zh-HK"
+    ],
+    "availability_notes": "",
+    "audio_locale": "pt-BR",
+    "versions": [
+     {
+      "audio_locale": "ja-JP",
+      "guid": "G14U4X4M3",
+      "original": true,
+      "variant": "",
+      "season_guid": "GR09CXQJ5",
+      "media_guid": "G14U4X4M3V",
+      "is_premium_only": true,
+      "roles": [
+       "main"
+      ]
+     },
+     {
+      "audio_locale": "pt-BR",
+      "guid": "GVWU0PQMQ",
+      "original": false,
+      "variant": "",
+      "season_guid": "G65VCD2NN",
+      "media_guid": "GVWU0PQMQV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "de-DE",
+      "guid": "G31UX70ND",
+      "original": false,
+      "variant": "",
+      "season_guid": "GYGGCVM52",
+      "media_guid": "G31UX70NDV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "fr-FR",
+      "guid": "GPWUK0197",
+      "original": false,
+      "variant": "",
+      "season_guid": "GYWEC39M3",
+      "media_guid": "GPWUK0197V",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "es-419",
+      "guid": "G8WUN24JM",
+      "original": false,
+      "variant": "",
+      "season_guid": "G6Q4CZD0N",
+      "media_guid": "G8WUN24JMV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "en-US",
+      "guid": "GG1U2DQW5",
+      "original": false,
+      "variant": "",
+      "season_guid": "GR09CX3WM",
+      "media_guid": "GG1U2DQW5V",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "ru-RU",
+      "guid": "G2XU039W0",
+      "original": false,
+      "variant": "",
+      "season_guid": "G619CP3E0",
+      "media_guid": "G2XU039W0V",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     }
+    ],
+    "closed_captions_available": false,
+    "identifier": "GVDHX8DM5|S00171143|E6",
+    "content_descriptors": [
+     "Violência",
+     "Linguagem Imprópria",
+     "Nudez"
+    ],
+    "content_descriptors_with_symbol": [
+     {
+      "label": "Violência"
+     },
+     {
+      "label": "Linguagem Imprópria"
+     },
+     {
+      "label": "Nudez"
+     }
+    ],
+    "media_type": "episode",
+    "slug": "",
+    "images": {
+     "thumbnail": [
+      [
+       {
+        "width": 320,
+        "height": 180,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/320x180/catalog/crunchyroll/f4ea5ce3b36afa2312f4d4fdcf10b36b.png"
+       },
+       {
+        "width": 600,
+        "height": 338,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/600x338/catalog/crunchyroll/f4ea5ce3b36afa2312f4d4fdcf10b36b.png"
+       },
+       {
+        "width": 640,
+        "height": 360,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/640x360/catalog/crunchyroll/f4ea5ce3b36afa2312f4d4fdcf10b36b.png"
+       },
+       {
+        "width": 800,
+        "height": 450,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/800x450/catalog/crunchyroll/f4ea5ce3b36afa2312f4d4fdcf10b36b.png"
+       },
+       {
+        "width": 1200,
+        "height": 675,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x675/catalog/crunchyroll/f4ea5ce3b36afa2312f4d4fdcf10b36b.png"
+       },
+       {
+        "width": 1440,
+        "height": 810,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1440x810/catalog/crunchyroll/f4ea5ce3b36afa2312f4d4fdcf10b36b.png"
+       },
+       {
+        "width": 1600,
+        "height": 900,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1600x900/catalog/crunchyroll/f4ea5ce3b36afa2312f4d4fdcf10b36b.png"
+       },
+       {
+        "width": 1920,
+        "height": 1080,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1920x1080/catalog/crunchyroll/f4ea5ce3b36afa2312f4d4fdcf10b36b.png"
+       }
+      ]
+     ]
+    },
+    "duration_ms": 1420011,
+    "is_premium_only": true,
+    "listing_id": "",
+    "recent_audio_locale": "pt-BR",
+    "recent_variant": "",
+    "streams_link": "/content/v2/cms/videos/GVWU0PQMQV/streams",
+    "availability_status": "available",
+    "language_presentation": {
+     "audio_notation": "BR",
+     "text_notation": "BR",
+     "is_original_audio": false,
+     "audio_locale": "pt-BR",
+     "text_locale": "pt-BR",
+     "audio_notation_reason": "default",
+     "text_notation_reason": "default"
+    },
+    "roles": [
+     "dub"
+    ]
+   },
+   {
+    "id": "GN7UDW90K",
+    "channel_id": "crunchyroll",
+    "series_id": "GVDHX8DM5",
+    "series_title": "86 EIGHTY-SIX",
+    "series_slug_title": "86-eighty-six",
+    "season_id": "G65VCD2NN",
+    "season_title": "86 EIGHTY-SIX",
+    "season_slug_title": "86-eighty-six",
+    "season_number": 1,
+    "episode": "7",
+    "episode_number": 7,
+    "sequence_number": 7,
+    "season_display_number": "",
+    "season_sequence_number": 1,
+    "production_episode_id": "",
+    "title": "Você se lembrará de mim?",
+    "slug_title": "will-you-remember-me",
+    "description": "Com a chegada do Festival da Revolução, Lena manda um presente para o Esquadrão Spearhead.",
+    "next_episode_id": "G4VUQMJN7",
+    "next_episode_title": "Vamos nessa",
+    "hd_flag": true,
+    "maturity_ratings": [
+     "A16"
+    ],
+    "extended_maturity_rating": {
+     "system": "cr-br-tv",
+     "rating": "A16",
+     "level": "M2"
+    },
+    "is_mature": false,
+    "mature_blocked": false,
+    "episode_air_date": "2021-05-23T00:00:00Z",
+    "upload_date": "2021-05-23T00:00:00Z",
+    "availability_starts": "2026-08-13T15:00:00Z",
+    "availability_ends": "9998-12-01T07:59:00Z",
+    "eligible_region": "BR",
+    "available_date": null,
+    "free_available_date": "9998-11-30T17:45:00Z",
+    "premium_date": null,
+    "premium_available_date": "2026-08-13T15:00:00Z",
+    "is_subbed": true,
+    "is_dubbed": true,
+    "is_clip": false,
+    "seo_title": "",
+    "seo_description": "",
+    "season_tags": [],
+    "available_offline": true,
+    "subtitle_locales": [
+     "ar-SA",
+     "de-DE",
+     "en-US",
+     "es-419",
+     "es-ES",
+     "fr-FR",
+     "id-ID",
+     "it-IT",
+     "ms-MY",
+     "pt-BR",
+     "ru-RU",
+     "th-TH",
+     "vi-VN",
+     "zh-CN",
+     "zh-HK"
+    ],
+    "availability_notes": "",
+    "audio_locale": "pt-BR",
+    "versions": [
+     {
+      "audio_locale": "ja-JP",
+      "guid": "GJWU2J2VJ",
+      "original": true,
+      "variant": "",
+      "season_guid": "GR09CXQJ5",
+      "media_guid": "GJWU2J2VJV",
+      "is_premium_only": true,
+      "roles": [
+       "main"
+      ]
+     },
+     {
+      "audio_locale": "de-DE",
+      "guid": "GK9U380WN",
+      "original": false,
+      "variant": "",
+      "season_guid": "GYGGCVM52",
+      "media_guid": "GK9U380WNV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "pt-BR",
+      "guid": "GN7UDW90K",
+      "original": false,
+      "variant": "",
+      "season_guid": "G65VCD2NN",
+      "media_guid": "GN7UDW90KV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "fr-FR",
+      "guid": "GMKUX570X",
+      "original": false,
+      "variant": "",
+      "season_guid": "GYWEC39M3",
+      "media_guid": "GMKUX570XV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "es-419",
+      "guid": "G2XU05W9M",
+      "original": false,
+      "variant": "",
+      "season_guid": "G6Q4CZD0N",
+      "media_guid": "G2XU05W9MV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "en-US",
+      "guid": "G8WUN2859",
+      "original": false,
+      "variant": "",
+      "season_guid": "GR09CX3WM",
+      "media_guid": "G8WUN2859V",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "ru-RU",
+      "guid": "GZ7UVX989",
+      "original": false,
+      "variant": "",
+      "season_guid": "G619CP3E0",
+      "media_guid": "GZ7UVX989V",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     }
+    ],
+    "closed_captions_available": false,
+    "identifier": "GVDHX8DM5|S00171143|E7",
+    "content_descriptors": [
+     "Violência",
+     "Linguagem Imprópria",
+     "Nudez"
+    ],
+    "content_descriptors_with_symbol": [
+     {
+      "label": "Violência"
+     },
+     {
+      "label": "Linguagem Imprópria"
+     },
+     {
+      "label": "Nudez"
+     }
+    ],
+    "media_type": "episode",
+    "slug": "",
+    "images": {
+     "thumbnail": [
+      [
+       {
+        "width": 320,
+        "height": 180,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/320x180/catalog/crunchyroll/c84d7386841b11d9f1a36adf1da5f8a9.png"
+       },
+       {
+        "width": 600,
+        "height": 338,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/600x338/catalog/crunchyroll/c84d7386841b11d9f1a36adf1da5f8a9.png"
+       },
+       {
+        "width": 640,
+        "height": 360,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/640x360/catalog/crunchyroll/c84d7386841b11d9f1a36adf1da5f8a9.png"
+       },
+       {
+        "width": 800,
+        "height": 450,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/800x450/catalog/crunchyroll/c84d7386841b11d9f1a36adf1da5f8a9.png"
+       },
+       {
+        "width": 1200,
+        "height": 675,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x675/catalog/crunchyroll/c84d7386841b11d9f1a36adf1da5f8a9.png"
+       },
+       {
+        "width": 1440,
+        "height": 810,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1440x810/catalog/crunchyroll/c84d7386841b11d9f1a36adf1da5f8a9.png"
+       },
+       {
+        "width": 1600,
+        "height": 900,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1600x900/catalog/crunchyroll/c84d7386841b11d9f1a36adf1da5f8a9.png"
+       },
+       {
+        "width": 1920,
+        "height": 1080,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1920x1080/catalog/crunchyroll/c84d7386841b11d9f1a36adf1da5f8a9.png"
+       }
+      ]
+     ]
+    },
+    "duration_ms": 1420011,
+    "is_premium_only": true,
+    "listing_id": "",
+    "recent_audio_locale": "pt-BR",
+    "recent_variant": "",
+    "streams_link": "/content/v2/cms/videos/GN7UDW90KV/streams",
+    "availability_status": "available",
+    "language_presentation": {
+     "audio_notation": "BR",
+     "text_notation": "BR",
+     "is_original_audio": false,
+     "audio_locale": "pt-BR",
+     "text_locale": "pt-BR",
+     "audio_notation_reason": "default",
+     "text_notation_reason": "default"
+    },
+    "roles": [
+     "dub"
+    ]
+   },
+   {
+    "id": "G4VUQMJN7",
+    "channel_id": "crunchyroll",
+    "series_id": "GVDHX8DM5",
+    "series_title": "86 EIGHTY-SIX",
+    "series_slug_title": "86-eighty-six",
+    "season_id": "G65VCD2NN",
+    "season_title": "86 EIGHTY-SIX",
+    "season_slug_title": "86-eighty-six",
+    "season_number": 1,
+    "episode": "8",
+    "episode_number": 8,
+    "sequence_number": 8,
+    "season_display_number": "",
+    "season_sequence_number": 1,
+    "production_episode_id": "",
+    "title": "Vamos nessa",
+    "slug_title": "lets-go",
+    "description": "Lena faz de tudo para impedir que os Spearhead sejam enviados para a missão suicida.",
+    "next_episode_id": "GVWU0PE47",
+    "next_episode_title": "Adeus",
+    "hd_flag": true,
+    "maturity_ratings": [
+     "A16"
+    ],
+    "extended_maturity_rating": {
+     "system": "cr-br-tv",
+     "rating": "A16",
+     "level": "M2"
+    },
+    "is_mature": false,
+    "mature_blocked": false,
+    "episode_air_date": "2021-05-30T00:00:00Z",
+    "upload_date": "2021-05-30T00:00:00Z",
+    "availability_starts": "2026-08-13T15:00:00Z",
+    "availability_ends": "9998-12-01T07:59:00Z",
+    "eligible_region": "BR",
+    "available_date": null,
+    "free_available_date": "9998-11-30T17:45:00Z",
+    "premium_date": null,
+    "premium_available_date": "2026-08-13T15:00:00Z",
+    "is_subbed": true,
+    "is_dubbed": true,
+    "is_clip": false,
+    "seo_title": "",
+    "seo_description": "",
+    "season_tags": [],
+    "available_offline": true,
+    "subtitle_locales": [
+     "ar-SA",
+     "de-DE",
+     "en-US",
+     "es-419",
+     "es-ES",
+     "fr-FR",
+     "id-ID",
+     "it-IT",
+     "ms-MY",
+     "pt-BR",
+     "ru-RU",
+     "th-TH",
+     "vi-VN",
+     "zh-CN",
+     "zh-HK"
+    ],
+    "availability_notes": "",
+    "audio_locale": "pt-BR",
+    "versions": [
+     {
+      "audio_locale": "ja-JP",
+      "guid": "GN7UDWD47",
+      "original": true,
+      "variant": "",
+      "season_guid": "GR09CXQJ5",
+      "media_guid": "GN7UDWD47V",
+      "is_premium_only": true,
+      "roles": [
+       "main"
+      ]
+     },
+     {
+      "audio_locale": "pt-BR",
+      "guid": "G4VUQMJN7",
+      "original": false,
+      "variant": "",
+      "season_guid": "G65VCD2NN",
+      "media_guid": "G4VUQMJN7V",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "fr-FR",
+      "guid": "G14U4X0N4",
+      "original": false,
+      "variant": "",
+      "season_guid": "GYWEC39M3",
+      "media_guid": "G14U4X0N4V",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "es-419",
+      "guid": "GJWU2JGZQ",
+      "original": false,
+      "variant": "",
+      "season_guid": "G6Q4CZD0N",
+      "media_guid": "GJWU2JGZQV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "de-DE",
+      "guid": "G0DUN9179",
+      "original": false,
+      "variant": "",
+      "season_guid": "GYGGCVM52",
+      "media_guid": "G0DUN9179V",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "en-US",
+      "guid": "GEVUZ829G",
+      "original": false,
+      "variant": "",
+      "season_guid": "GR09CX3WM",
+      "media_guid": "GEVUZ829GV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "ru-RU",
+      "guid": "GQJUG9W1X",
+      "original": false,
+      "variant": "",
+      "season_guid": "G619CP3E0",
+      "media_guid": "GQJUG9W1XV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     }
+    ],
+    "closed_captions_available": false,
+    "identifier": "GVDHX8DM5|S00171143|E8",
+    "content_descriptors": [
+     "Violência",
+     "Linguagem Imprópria",
+     "Nudez"
+    ],
+    "content_descriptors_with_symbol": [
+     {
+      "label": "Violência"
+     },
+     {
+      "label": "Linguagem Imprópria"
+     },
+     {
+      "label": "Nudez"
+     }
+    ],
+    "media_type": "episode",
+    "slug": "",
+    "images": {
+     "thumbnail": [
+      [
+       {
+        "width": 320,
+        "height": 180,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/320x180/catalog/crunchyroll/ce6c7d90bde28230c4a12c0c2565e2aa.png"
+       },
+       {
+        "width": 600,
+        "height": 338,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/600x338/catalog/crunchyroll/ce6c7d90bde28230c4a12c0c2565e2aa.png"
+       },
+       {
+        "width": 640,
+        "height": 360,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/640x360/catalog/crunchyroll/ce6c7d90bde28230c4a12c0c2565e2aa.png"
+       },
+       {
+        "width": 800,
+        "height": 450,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/800x450/catalog/crunchyroll/ce6c7d90bde28230c4a12c0c2565e2aa.png"
+       },
+       {
+        "width": 1200,
+        "height": 675,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x675/catalog/crunchyroll/ce6c7d90bde28230c4a12c0c2565e2aa.png"
+       },
+       {
+        "width": 1440,
+        "height": 810,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1440x810/catalog/crunchyroll/ce6c7d90bde28230c4a12c0c2565e2aa.png"
+       },
+       {
+        "width": 1600,
+        "height": 900,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1600x900/catalog/crunchyroll/ce6c7d90bde28230c4a12c0c2565e2aa.png"
+       },
+       {
+        "width": 1920,
+        "height": 1080,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1920x1080/catalog/crunchyroll/ce6c7d90bde28230c4a12c0c2565e2aa.png"
+       }
+      ]
+     ]
+    },
+    "duration_ms": 1420011,
+    "is_premium_only": true,
+    "listing_id": "",
+    "recent_audio_locale": "pt-BR",
+    "recent_variant": "",
+    "streams_link": "/content/v2/cms/videos/G4VUQMJN7V/streams",
+    "availability_status": "available",
+    "language_presentation": {
+     "audio_notation": "BR",
+     "text_notation": "BR",
+     "is_original_audio": false,
+     "audio_locale": "pt-BR",
+     "text_locale": "pt-BR",
+     "audio_notation_reason": "default",
+     "text_notation_reason": "default"
+    },
+    "roles": [
+     "dub"
+    ]
+   },
+   {
+    "id": "GVWU0PE47",
+    "channel_id": "crunchyroll",
+    "series_id": "GVDHX8DM5",
+    "series_title": "86 EIGHTY-SIX",
+    "series_slug_title": "86-eighty-six",
+    "season_id": "G65VCD2NN",
+    "season_title": "86 EIGHTY-SIX",
+    "season_slug_title": "86-eighty-six",
+    "season_number": 1,
+    "episode": "9",
+    "episode_number": 9,
+    "sequence_number": 9,
+    "season_display_number": "",
+    "season_sequence_number": 1,
+    "production_episode_id": "",
+    "title": "Adeus",
+    "slug_title": "goodbye",
+    "description": "Shin parte para o confronto final contra seu irmão.",
+    "next_episode_id": "GD9UV253V",
+    "next_episode_title": "Obrigado",
+    "hd_flag": true,
+    "maturity_ratings": [
+     "A16"
+    ],
+    "extended_maturity_rating": {
+     "system": "cr-br-tv",
+     "rating": "A16",
+     "level": "M2"
+    },
+    "is_mature": false,
+    "mature_blocked": false,
+    "episode_air_date": "2021-06-06T00:00:00Z",
+    "upload_date": "2021-06-06T00:00:00Z",
+    "availability_starts": "2026-08-13T15:00:00Z",
+    "availability_ends": "9998-12-01T07:59:00Z",
+    "eligible_region": "BR",
+    "available_date": null,
+    "free_available_date": "9998-11-30T17:45:00Z",
+    "premium_date": null,
+    "premium_available_date": "2026-08-13T15:00:00Z",
+    "is_subbed": true,
+    "is_dubbed": true,
+    "is_clip": false,
+    "seo_title": "",
+    "seo_description": "",
+    "season_tags": [],
+    "available_offline": true,
+    "subtitle_locales": [
+     "ar-SA",
+     "de-DE",
+     "en-US",
+     "es-419",
+     "es-ES",
+     "fr-FR",
+     "id-ID",
+     "it-IT",
+     "ms-MY",
+     "pt-BR",
+     "ru-RU",
+     "th-TH",
+     "vi-VN",
+     "zh-CN",
+     "zh-HK"
+    ],
+    "availability_notes": "",
+    "audio_locale": "pt-BR",
+    "versions": [
+     {
+      "audio_locale": "ja-JP",
+      "guid": "GK9U383XQ",
+      "original": true,
+      "variant": "",
+      "season_guid": "GR09CXQJ5",
+      "media_guid": "GK9U383XQV",
+      "is_premium_only": true,
+      "roles": [
+       "main"
+      ]
+     },
+     {
+      "audio_locale": "de-DE",
+      "guid": "GPWUK07ZN",
+      "original": false,
+      "variant": "",
+      "season_guid": "GYGGCVM52",
+      "media_guid": "GPWUK07ZNV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "fr-FR",
+      "guid": "G2XU05K41",
+      "original": false,
+      "variant": "",
+      "season_guid": "GYWEC39M3",
+      "media_guid": "G2XU05K41V",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "es-419",
+      "guid": "GZ7UVPK2V",
+      "original": false,
+      "variant": "",
+      "season_guid": "G6Q4CZD0N",
+      "media_guid": "GZ7UVPK2VV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "pt-BR",
+      "guid": "GVWU0PE47",
+      "original": false,
+      "variant": "",
+      "season_guid": "G65VCD2NN",
+      "media_guid": "GVWU0PE47V",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "en-US",
+      "guid": "GWDU8PXE4",
+      "original": false,
+      "variant": "",
+      "season_guid": "GR09CX3WM",
+      "media_guid": "GWDU8PXE4V",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "ru-RU",
+      "guid": "GWDU8K0W9",
+      "original": false,
+      "variant": "",
+      "season_guid": "G619CP3E0",
+      "media_guid": "GWDU8K0W9V",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     }
+    ],
+    "closed_captions_available": false,
+    "identifier": "GVDHX8DM5|S00171143|E9",
+    "content_descriptors": [
+     "Violência",
+     "Linguagem Imprópria",
+     "Nudez"
+    ],
+    "content_descriptors_with_symbol": [
+     {
+      "label": "Violência"
+     },
+     {
+      "label": "Linguagem Imprópria"
+     },
+     {
+      "label": "Nudez"
+     }
+    ],
+    "media_type": "episode",
+    "slug": "",
+    "images": {
+     "thumbnail": [
+      [
+       {
+        "width": 320,
+        "height": 180,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/320x180/catalog/crunchyroll/893ecd52397856e842fc92c0a70afd2b.png"
+       },
+       {
+        "width": 600,
+        "height": 338,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/600x338/catalog/crunchyroll/893ecd52397856e842fc92c0a70afd2b.png"
+       },
+       {
+        "width": 640,
+        "height": 360,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/640x360/catalog/crunchyroll/893ecd52397856e842fc92c0a70afd2b.png"
+       },
+       {
+        "width": 800,
+        "height": 450,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/800x450/catalog/crunchyroll/893ecd52397856e842fc92c0a70afd2b.png"
+       },
+       {
+        "width": 1200,
+        "height": 675,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x675/catalog/crunchyroll/893ecd52397856e842fc92c0a70afd2b.png"
+       },
+       {
+        "width": 1440,
+        "height": 810,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1440x810/catalog/crunchyroll/893ecd52397856e842fc92c0a70afd2b.png"
+       },
+       {
+        "width": 1600,
+        "height": 900,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1600x900/catalog/crunchyroll/893ecd52397856e842fc92c0a70afd2b.png"
+       },
+       {
+        "width": 1920,
+        "height": 1080,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1920x1080/catalog/crunchyroll/893ecd52397856e842fc92c0a70afd2b.png"
+       }
+      ]
+     ]
+    },
+    "duration_ms": 1420054,
+    "is_premium_only": true,
+    "listing_id": "",
+    "recent_audio_locale": "pt-BR",
+    "recent_variant": "",
+    "streams_link": "/content/v2/cms/videos/GVWU0PE47V/streams",
+    "availability_status": "available",
+    "language_presentation": {
+     "audio_notation": "BR",
+     "text_notation": "BR",
+     "is_original_audio": false,
+     "audio_locale": "pt-BR",
+     "text_locale": "pt-BR",
+     "audio_notation_reason": "default",
+     "text_notation_reason": "default"
+    },
+    "roles": [
+     "dub"
+    ]
+   },
+   {
+    "id": "GD9UV253V",
+    "channel_id": "crunchyroll",
+    "series_id": "GVDHX8DM5",
+    "series_title": "86 EIGHTY-SIX",
+    "series_slug_title": "86-eighty-six",
+    "season_id": "G65VCD2NN",
+    "season_title": "86 EIGHTY-SIX",
+    "season_slug_title": "86-eighty-six",
+    "season_number": 1,
+    "episode": "10",
+    "episode_number": 10,
+    "sequence_number": 10,
+    "season_display_number": "",
+    "season_sequence_number": 1,
+    "production_episode_id": "",
+    "title": "Obrigado",
+    "slug_title": "thank-you",
+    "description": "Após se separarem de Lena, os Spearhead transitam por uma terra desconhecida.",
+    "next_episode_id": "GX9UQK0XW",
+    "next_episode_title": "A caminho",
+    "hd_flag": true,
+    "maturity_ratings": [
+     "A16"
+    ],
+    "extended_maturity_rating": {
+     "system": "cr-br-tv",
+     "rating": "A16",
+     "level": "M2"
+    },
+    "is_mature": false,
+    "mature_blocked": false,
+    "episode_air_date": "2021-06-13T00:00:00Z",
+    "upload_date": "2021-06-13T00:00:00Z",
+    "availability_starts": "2026-08-13T15:00:00Z",
+    "availability_ends": "9998-12-01T07:59:00Z",
+    "eligible_region": "BR",
+    "available_date": null,
+    "free_available_date": "9998-11-30T17:45:00Z",
+    "premium_date": null,
+    "premium_available_date": "2026-08-13T15:00:00Z",
+    "is_subbed": true,
+    "is_dubbed": true,
+    "is_clip": false,
+    "seo_title": "",
+    "seo_description": "",
+    "season_tags": [],
+    "available_offline": true,
+    "subtitle_locales": [
+     "ar-SA",
+     "de-DE",
+     "en-US",
+     "es-419",
+     "es-ES",
+     "fr-FR",
+     "id-ID",
+     "it-IT",
+     "ms-MY",
+     "pt-BR",
+     "ru-RU",
+     "th-TH",
+     "vi-VN",
+     "zh-CN",
+     "zh-HK"
+    ],
+    "availability_notes": "",
+    "audio_locale": "pt-BR",
+    "versions": [
+     {
+      "audio_locale": "ja-JP",
+      "guid": "GMKUX5XV8",
+      "original": true,
+      "variant": "",
+      "season_guid": "GR09CXQJ5",
+      "media_guid": "GMKUX5XV8V",
+      "is_premium_only": true,
+      "roles": [
+       "main"
+      ]
+     },
+     {
+      "audio_locale": "de-DE",
+      "guid": "GQJUGEK3M",
+      "original": false,
+      "variant": "",
+      "season_guid": "GYGGCVM52",
+      "media_guid": "GQJUGEK3MV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "pt-BR",
+      "guid": "GD9UV253V",
+      "original": false,
+      "variant": "",
+      "season_guid": "G65VCD2NN",
+      "media_guid": "GD9UV253VV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "fr-FR",
+      "guid": "GG1U2D8NK",
+      "original": false,
+      "variant": "",
+      "season_guid": "GYWEC39M3",
+      "media_guid": "GG1U2D8NKV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "es-419",
+      "guid": "G0DUN97KQ",
+      "original": false,
+      "variant": "",
+      "season_guid": "G6Q4CZD0N",
+      "media_guid": "G0DUN97KQV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "en-US",
+      "guid": "GEVUZ89DP",
+      "original": false,
+      "variant": "",
+      "season_guid": "GR09CX3WM",
+      "media_guid": "GEVUZ89DPV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "ru-RU",
+      "guid": "G0DUN0Z10",
+      "original": false,
+      "variant": "",
+      "season_guid": "G619CP3E0",
+      "media_guid": "G0DUN0Z10V",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     }
+    ],
+    "closed_captions_available": false,
+    "identifier": "GVDHX8DM5|S00171143|E10",
+    "content_descriptors": [
+     "Violência",
+     "Linguagem Imprópria",
+     "Nudez"
+    ],
+    "content_descriptors_with_symbol": [
+     {
+      "label": "Violência"
+     },
+     {
+      "label": "Linguagem Imprópria"
+     },
+     {
+      "label": "Nudez"
+     }
+    ],
+    "media_type": "episode",
+    "slug": "",
+    "images": {
+     "thumbnail": [
+      [
+       {
+        "width": 320,
+        "height": 180,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/320x180/catalog/crunchyroll/e61c8921534672a1cb5fc4fc63571ec9.png"
+       },
+       {
+        "width": 600,
+        "height": 338,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/600x338/catalog/crunchyroll/e61c8921534672a1cb5fc4fc63571ec9.png"
+       },
+       {
+        "width": 640,
+        "height": 360,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/640x360/catalog/crunchyroll/e61c8921534672a1cb5fc4fc63571ec9.png"
+       },
+       {
+        "width": 800,
+        "height": 450,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/800x450/catalog/crunchyroll/e61c8921534672a1cb5fc4fc63571ec9.png"
+       },
+       {
+        "width": 1200,
+        "height": 675,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x675/catalog/crunchyroll/e61c8921534672a1cb5fc4fc63571ec9.png"
+       },
+       {
+        "width": 1440,
+        "height": 810,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1440x810/catalog/crunchyroll/e61c8921534672a1cb5fc4fc63571ec9.png"
+       },
+       {
+        "width": 1600,
+        "height": 900,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1600x900/catalog/crunchyroll/e61c8921534672a1cb5fc4fc63571ec9.png"
+       },
+       {
+        "width": 1920,
+        "height": 1080,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1920x1080/catalog/crunchyroll/e61c8921534672a1cb5fc4fc63571ec9.png"
+       }
+      ]
+     ]
+    },
+    "duration_ms": 1419969,
+    "is_premium_only": true,
+    "listing_id": "",
+    "recent_audio_locale": "pt-BR",
+    "recent_variant": "",
+    "streams_link": "/content/v2/cms/videos/GD9UV253VV/streams",
+    "availability_status": "available",
+    "language_presentation": {
+     "audio_notation": "BR",
+     "text_notation": "BR",
+     "is_original_audio": false,
+     "audio_locale": "pt-BR",
+     "text_locale": "pt-BR",
+     "audio_notation_reason": "default",
+     "text_notation_reason": "default"
+    },
+    "roles": [
+     "dub"
+    ]
+   },
+   {
+    "id": "GX9UQK0XW",
+    "channel_id": "crunchyroll",
+    "series_id": "GVDHX8DM5",
+    "series_title": "86 EIGHTY-SIX",
+    "series_slug_title": "86-eighty-six",
+    "season_id": "G65VCD2NN",
+    "season_title": "86 EIGHTY-SIX",
+    "season_slug_title": "86-eighty-six",
+    "season_number": 1,
+    "episode": "11",
+    "episode_number": 11,
+    "sequence_number": 11,
+    "season_display_number": "",
+    "season_sequence_number": 1,
+    "production_episode_id": "",
+    "title": "A caminho",
+    "slug_title": "here-we-go",
+    "description": "Após uma cruel separação de um companheiro por conta do destino, os últimos Spearheads seguem rumo seus momentos finais na missão.",
+    "next_episode_id": "G31UX3V11",
+    "next_episode_title": "Bem-vindos",
+    "hd_flag": true,
+    "maturity_ratings": [
+     "A16"
+    ],
+    "extended_maturity_rating": {
+     "system": "cr-br-tv",
+     "rating": "A16",
+     "level": "M2"
+    },
+    "is_mature": false,
+    "mature_blocked": false,
+    "episode_air_date": "2021-06-20T00:00:00Z",
+    "upload_date": "2021-06-20T00:00:00Z",
+    "availability_starts": "2026-08-13T15:00:00Z",
+    "availability_ends": "9998-12-01T07:59:00Z",
+    "eligible_region": "BR",
+    "available_date": null,
+    "free_available_date": "9998-11-30T17:45:00Z",
+    "premium_date": null,
+    "premium_available_date": "2026-08-13T15:00:00Z",
+    "is_subbed": true,
+    "is_dubbed": true,
+    "is_clip": false,
+    "seo_title": "",
+    "seo_description": "",
+    "season_tags": [],
+    "available_offline": true,
+    "subtitle_locales": [
+     "ar-SA",
+     "de-DE",
+     "en-US",
+     "es-419",
+     "es-ES",
+     "fr-FR",
+     "id-ID",
+     "it-IT",
+     "ms-MY",
+     "pt-BR",
+     "ru-RU",
+     "th-TH",
+     "vi-VN",
+     "zh-CN",
+     "zh-HK"
+    ],
+    "availability_notes": "",
+    "audio_locale": "pt-BR",
+    "versions": [
+     {
+      "audio_locale": "ja-JP",
+      "guid": "GVWU0P095",
+      "original": true,
+      "variant": "",
+      "season_guid": "GR09CXQJ5",
+      "media_guid": "GVWU0P095V",
+      "is_premium_only": true,
+      "roles": [
+       "main"
+      ]
+     },
+     {
+      "audio_locale": "de-DE",
+      "guid": "G4VUQM295",
+      "original": false,
+      "variant": "",
+      "season_guid": "GYGGCVM52",
+      "media_guid": "G4VUQM295V",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "pt-BR",
+      "guid": "GX9UQK0XW",
+      "original": false,
+      "variant": "",
+      "season_guid": "G65VCD2NN",
+      "media_guid": "GX9UQK0XWV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "fr-FR",
+      "guid": "G14U4XMNQ",
+      "original": false,
+      "variant": "",
+      "season_guid": "GYWEC39M3",
+      "media_guid": "G14U4XMNQV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "es-419",
+      "guid": "GJWU2JVZ7",
+      "original": false,
+      "variant": "",
+      "season_guid": "G6Q4CZD0N",
+      "media_guid": "GJWU2JVZ7V",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "en-US",
+      "guid": "G8WUN2MZD",
+      "original": false,
+      "variant": "",
+      "season_guid": "GR09CX3WM",
+      "media_guid": "G8WUN2MZDV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "ru-RU",
+      "guid": "G7PU4V8ZX",
+      "original": false,
+      "variant": "",
+      "season_guid": "G619CP3E0",
+      "media_guid": "G7PU4V8ZXV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     }
+    ],
+    "closed_captions_available": false,
+    "identifier": "GVDHX8DM5|S00171143|E11",
+    "content_descriptors": [
+     "Violência",
+     "Linguagem Imprópria",
+     "Nudez"
+    ],
+    "content_descriptors_with_symbol": [
+     {
+      "label": "Violência"
+     },
+     {
+      "label": "Linguagem Imprópria"
+     },
+     {
+      "label": "Nudez"
+     }
+    ],
+    "media_type": "episode",
+    "slug": "",
+    "images": {
+     "thumbnail": [
+      [
+       {
+        "width": 320,
+        "height": 180,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/320x180/catalog/crunchyroll/5a50f6ca0de37934eeddc3efe3098fd9.png"
+       },
+       {
+        "width": 600,
+        "height": 338,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/600x338/catalog/crunchyroll/5a50f6ca0de37934eeddc3efe3098fd9.png"
+       },
+       {
+        "width": 640,
+        "height": 360,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/640x360/catalog/crunchyroll/5a50f6ca0de37934eeddc3efe3098fd9.png"
+       },
+       {
+        "width": 800,
+        "height": 450,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/800x450/catalog/crunchyroll/5a50f6ca0de37934eeddc3efe3098fd9.png"
+       },
+       {
+        "width": 1200,
+        "height": 675,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x675/catalog/crunchyroll/5a50f6ca0de37934eeddc3efe3098fd9.png"
+       },
+       {
+        "width": 1440,
+        "height": 810,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1440x810/catalog/crunchyroll/5a50f6ca0de37934eeddc3efe3098fd9.png"
+       },
+       {
+        "width": 1600,
+        "height": 900,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1600x900/catalog/crunchyroll/5a50f6ca0de37934eeddc3efe3098fd9.png"
+       },
+       {
+        "width": 1920,
+        "height": 1080,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1920x1080/catalog/crunchyroll/5a50f6ca0de37934eeddc3efe3098fd9.png"
+       }
+      ]
+     ]
+    },
+    "duration_ms": 1420054,
+    "is_premium_only": true,
+    "listing_id": "",
+    "recent_audio_locale": "pt-BR",
+    "recent_variant": "",
+    "streams_link": "/content/v2/cms/videos/GX9UQK0XWV/streams",
+    "availability_status": "available",
+    "language_presentation": {
+     "audio_notation": "BR",
+     "text_notation": "BR",
+     "is_original_audio": false,
+     "audio_locale": "pt-BR",
+     "text_locale": "pt-BR",
+     "audio_notation_reason": "default",
+     "text_notation_reason": "default"
+    },
+    "roles": [
+     "dub"
+    ]
+   },
+   {
+    "id": "G31UX7X91",
+    "channel_id": "crunchyroll",
+    "series_id": "GVDHX8DM5",
+    "series_title": "86 EIGHTY-SIX",
+    "series_slug_title": "86-eighty-six",
+    "season_id": "GR09CXQJ5",
+    "season_title": "86 EIGHTY-SIX",
+    "season_slug_title": "86-eighty-six",
+    "season_number": 1,
+    "episode": "SP",
+    "episode_number": 12,
+    "sequence_number": 12,
+    "season_display_number": "",
+    "season_sequence_number": 1,
+    "production_episode_id": "",
+    "title": "As papoulas florescem vermelhas no campo de batalha",
+    "slug_title": "the-poppies-bloom-red-on-the-battlefield",
+    "description": "Lena recorda de sua experiência como Operadora dos Spearhead.",
+    "next_episode_id": "GPWUK0KGP",
+    "next_episode_title": "Bem-vindos",
+    "hd_flag": true,
+    "maturity_ratings": [
+     "A16"
+    ],
+    "extended_maturity_rating": {
+     "system": "cr-br-tv",
+     "rating": "A16",
+     "level": "M2"
+    },
+    "is_mature": false,
+    "mature_blocked": false,
+    "episode_air_date": "2021-06-27T00:00:00Z",
+    "upload_date": "2021-06-27T00:00:00Z",
+    "availability_starts": "2026-08-13T15:00:00Z",
+    "availability_ends": "9998-12-01T07:59:00Z",
+    "eligible_region": "BR",
+    "available_date": null,
+    "free_available_date": "9998-11-30T17:45:00Z",
+    "premium_date": null,
+    "premium_available_date": "2026-08-13T15:00:00Z",
+    "is_subbed": true,
+    "is_dubbed": false,
+    "is_clip": false,
+    "seo_title": "",
+    "seo_description": "",
+    "season_tags": [],
+    "available_offline": true,
+    "subtitle_locales": [
+     "ar-SA",
+     "de-DE",
+     "en-US",
+     "es-419",
+     "es-ES",
+     "fr-FR",
+     "it-IT",
+     "pt-BR",
+     "ru-RU"
+    ],
+    "availability_notes": "",
+    "audio_locale": "ja-JP",
+    "versions": [
+     {
+      "audio_locale": "ja-JP",
+      "guid": "G31UX7X91",
+      "original": true,
+      "variant": "",
+      "season_guid": "GR09CXQJ5",
+      "media_guid": "G31UX7X91V",
+      "is_premium_only": true,
+      "roles": [
+       "main"
+      ]
+     }
+    ],
+    "closed_captions_available": false,
+    "identifier": "GVDHX8DM5|S00171143|E12",
+    "content_descriptors": [
+     "Violência",
+     "Linguagem Imprópria",
+     "Nudez"
+    ],
+    "content_descriptors_with_symbol": [
+     {
+      "label": "Violência"
+     },
+     {
+      "label": "Linguagem Imprópria"
+     },
+     {
+      "label": "Nudez"
+     }
+    ],
+    "media_type": "episode",
+    "slug": "",
+    "images": {
+     "thumbnail": [
+      [
+       {
+        "width": 320,
+        "height": 180,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/320x180/catalog/crunchyroll/b64fdadccd03f8e294191c9ee7def9bb.png"
+       },
+       {
+        "width": 600,
+        "height": 338,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/600x338/catalog/crunchyroll/b64fdadccd03f8e294191c9ee7def9bb.png"
+       },
+       {
+        "width": 640,
+        "height": 360,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/640x360/catalog/crunchyroll/b64fdadccd03f8e294191c9ee7def9bb.png"
+       },
+       {
+        "width": 800,
+        "height": 450,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/800x450/catalog/crunchyroll/b64fdadccd03f8e294191c9ee7def9bb.png"
+       },
+       {
+        "width": 1200,
+        "height": 675,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x675/catalog/crunchyroll/b64fdadccd03f8e294191c9ee7def9bb.png"
+       },
+       {
+        "width": 1440,
+        "height": 810,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1440x810/catalog/crunchyroll/b64fdadccd03f8e294191c9ee7def9bb.png"
+       },
+       {
+        "width": 1600,
+        "height": 900,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1600x900/catalog/crunchyroll/b64fdadccd03f8e294191c9ee7def9bb.png"
+       },
+       {
+        "width": 1920,
+        "height": 1080,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1920x1080/catalog/crunchyroll/b64fdadccd03f8e294191c9ee7def9bb.png"
+       }
+      ]
+     ]
+    },
+    "duration_ms": 1419969,
+    "is_premium_only": true,
+    "listing_id": "",
+    "recent_audio_locale": "pt-BR",
+    "recent_variant": "",
+    "streams_link": "/content/v2/cms/videos/G31UX7X91V/streams",
+    "availability_status": "available",
+    "language_presentation": {
+     "audio_notation": "",
+     "text_notation": "BR",
+     "text_locale": "pt-BR",
+     "text_notation_reason": "default"
+    },
+    "roles": [
+     "main"
+    ]
+   },
+   {
+    "id": "G31UX3V11",
+    "channel_id": "crunchyroll",
+    "series_id": "GVDHX8DM5",
+    "series_title": "86 EIGHTY-SIX",
+    "series_slug_title": "86-eighty-six",
+    "season_id": "G65VCD2NN",
+    "season_title": "86 EIGHTY-SIX",
+    "season_slug_title": "86-eighty-six",
+    "season_number": 1,
+    "episode": "12",
+    "episode_number": 12,
+    "sequence_number": 13,
+    "season_display_number": "",
+    "season_sequence_number": 1,
+    "production_episode_id": "",
+    "title": "Bem-vindos",
+    "slug_title": "welcome",
+    "description": "Dois meses se passaram desde que Lena perdeu contato com os Spearhead. Rebaixada para Capitã, agora ela atua como Operadora do Esquadrão Brísingamen.",
+    "next_episode_id": "GZ7UVX909",
+    "next_episode_title": "É tarde demais",
+    "hd_flag": true,
+    "maturity_ratings": [
+     "A16"
+    ],
+    "extended_maturity_rating": {
+     "system": "cr-br-tv",
+     "rating": "A16",
+     "level": "M2"
+    },
+    "is_mature": false,
+    "mature_blocked": false,
+    "episode_air_date": "2021-10-03T00:00:00Z",
+    "upload_date": "2021-10-03T00:00:00Z",
+    "availability_starts": "2026-08-13T15:00:00Z",
+    "availability_ends": "9998-12-01T07:59:00Z",
+    "eligible_region": "BR",
+    "available_date": null,
+    "free_available_date": "9998-11-30T17:45:00Z",
+    "premium_date": null,
+    "premium_available_date": "2026-08-13T15:00:00Z",
+    "is_subbed": true,
+    "is_dubbed": true,
+    "is_clip": false,
+    "seo_title": "",
+    "seo_description": "",
+    "season_tags": [],
+    "available_offline": true,
+    "subtitle_locales": [
+     "ar-SA",
+     "de-DE",
+     "en-US",
+     "es-419",
+     "es-ES",
+     "fr-FR",
+     "id-ID",
+     "it-IT",
+     "ms-MY",
+     "pt-BR",
+     "ru-RU",
+     "th-TH",
+     "vi-VN",
+     "zh-CN",
+     "zh-HK"
+    ],
+    "availability_notes": "",
+    "audio_locale": "pt-BR",
+    "versions": [
+     {
+      "audio_locale": "ja-JP",
+      "guid": "GPWUK0KGP",
+      "original": true,
+      "variant": "",
+      "season_guid": "GR09CXQJ5",
+      "media_guid": "GPWUK0KGPV",
+      "is_premium_only": true,
+      "roles": [
+       "main"
+      ]
+     },
+     {
+      "audio_locale": "pt-BR",
+      "guid": "G31UX3V11",
+      "original": false,
+      "variant": "",
+      "season_guid": "G65VCD2NN",
+      "media_guid": "G31UX3V11V",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "de-DE",
+      "guid": "GPWUK587P",
+      "original": false,
+      "variant": "",
+      "season_guid": "GYGGCVM52",
+      "media_guid": "GPWUK587PV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "fr-FR",
+      "guid": "G8WUNW7X0",
+      "original": false,
+      "variant": "",
+      "season_guid": "GYWEC39M3",
+      "media_guid": "G8WUNW7X0V",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "es-419",
+      "guid": "GZ7UVXDK2",
+      "original": false,
+      "variant": "",
+      "season_guid": "G6Q4CZD0N",
+      "media_guid": "GZ7UVXDK2V",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "en-US",
+      "guid": "GWDU8K71M",
+      "original": false,
+      "variant": "",
+      "season_guid": "GR09CX3WM",
+      "media_guid": "GWDU8K71MV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     }
+    ],
+    "closed_captions_available": false,
+    "identifier": "GVDHX8DM5|S00171143|E13",
+    "content_descriptors": [
+     "Violência",
+     "Linguagem Imprópria",
+     "Nudez"
+    ],
+    "content_descriptors_with_symbol": [
+     {
+      "label": "Violência"
+     },
+     {
+      "label": "Linguagem Imprópria"
+     },
+     {
+      "label": "Nudez"
+     }
+    ],
+    "media_type": "episode",
+    "slug": "",
+    "images": {
+     "thumbnail": [
+      [
+       {
+        "width": 320,
+        "height": 180,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/320x180/catalog/crunchyroll/c049e1a01abe95d649fc30b8541b915e.png"
+       },
+       {
+        "width": 600,
+        "height": 338,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/600x338/catalog/crunchyroll/c049e1a01abe95d649fc30b8541b915e.png"
+       },
+       {
+        "width": 640,
+        "height": 360,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/640x360/catalog/crunchyroll/c049e1a01abe95d649fc30b8541b915e.png"
+       },
+       {
+        "width": 800,
+        "height": 450,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/800x450/catalog/crunchyroll/c049e1a01abe95d649fc30b8541b915e.png"
+       },
+       {
+        "width": 1200,
+        "height": 675,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x675/catalog/crunchyroll/c049e1a01abe95d649fc30b8541b915e.png"
+       },
+       {
+        "width": 1440,
+        "height": 810,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1440x810/catalog/crunchyroll/c049e1a01abe95d649fc30b8541b915e.png"
+       },
+       {
+        "width": 1600,
+        "height": 900,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1600x900/catalog/crunchyroll/c049e1a01abe95d649fc30b8541b915e.png"
+       },
+       {
+        "width": 1920,
+        "height": 1080,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1920x1080/catalog/crunchyroll/c049e1a01abe95d649fc30b8541b915e.png"
+       }
+      ]
+     ]
+    },
+    "duration_ms": 1420011,
+    "is_premium_only": true,
+    "listing_id": "",
+    "recent_audio_locale": "pt-BR",
+    "recent_variant": "",
+    "streams_link": "/content/v2/cms/videos/G31UX3V11V/streams",
+    "availability_status": "available",
+    "language_presentation": {
+     "audio_notation": "BR",
+     "text_notation": "BR",
+     "is_original_audio": false,
+     "audio_locale": "pt-BR",
+     "text_locale": "pt-BR",
+     "audio_notation_reason": "default",
+     "text_notation_reason": "default"
+    },
+    "roles": [
+     "dub"
+    ]
+   },
+   {
+    "id": "GZ7UVX909",
+    "channel_id": "crunchyroll",
+    "series_id": "GVDHX8DM5",
+    "series_title": "86 EIGHTY-SIX",
+    "series_slug_title": "86-eighty-six",
+    "season_id": "G65VCD2NN",
+    "season_title": "86 EIGHTY-SIX",
+    "season_slug_title": "86-eighty-six",
+    "season_number": 1,
+    "episode": "13",
+    "episode_number": 13,
+    "sequence_number": 14,
+    "season_display_number": "",
+    "season_sequence_number": 1,
+    "production_episode_id": "",
+    "title": "É tarde demais",
+    "slug_title": "its-too-late",
+    "description": "Shin e seus companheiros tentam se acostumar com a nova vida na República de Giad, longe do campo de batalha.",
+    "next_episode_id": "G4VUQX4V1",
+    "next_episode_title": "É bom estar aqui",
+    "hd_flag": true,
+    "maturity_ratings": [
+     "A16"
+    ],
+    "extended_maturity_rating": {
+     "system": "cr-br-tv",
+     "rating": "A16",
+     "level": "M2"
+    },
+    "is_mature": false,
+    "mature_blocked": false,
+    "episode_air_date": "2021-10-10T00:00:00Z",
+    "upload_date": "2021-10-10T00:00:00Z",
+    "availability_starts": "2026-08-13T15:00:00Z",
+    "availability_ends": "9998-12-01T07:59:00Z",
+    "eligible_region": "BR",
+    "available_date": null,
+    "free_available_date": "9998-11-30T17:45:00Z",
+    "premium_date": null,
+    "premium_available_date": "2026-08-13T15:00:00Z",
+    "is_subbed": true,
+    "is_dubbed": true,
+    "is_clip": false,
+    "seo_title": "",
+    "seo_description": "",
+    "season_tags": [],
+    "available_offline": true,
+    "subtitle_locales": [
+     "ar-SA",
+     "de-DE",
+     "en-US",
+     "es-419",
+     "es-ES",
+     "fr-FR",
+     "id-ID",
+     "it-IT",
+     "ms-MY",
+     "pt-BR",
+     "ru-RU",
+     "th-TH",
+     "vi-VN",
+     "zh-CN",
+     "zh-HK"
+    ],
+    "availability_notes": "",
+    "audio_locale": "pt-BR",
+    "versions": [
+     {
+      "audio_locale": "ja-JP",
+      "guid": "G9DUEDMG8",
+      "original": true,
+      "variant": "",
+      "season_guid": "GR09CXQJ5",
+      "media_guid": "G9DUEDMG8V",
+      "is_premium_only": true,
+      "roles": [
+       "main"
+      ]
+     },
+     {
+      "audio_locale": "pt-BR",
+      "guid": "GZ7UVX909",
+      "original": false,
+      "variant": "",
+      "season_guid": "G65VCD2NN",
+      "media_guid": "GZ7UVX909V",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "de-DE",
+      "guid": "GD9UVW7P0",
+      "original": false,
+      "variant": "",
+      "season_guid": "GYGGCVM52",
+      "media_guid": "GD9UVW7P0V",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "fr-FR",
+      "guid": "GQJUG9WPX",
+      "original": false,
+      "variant": "",
+      "season_guid": "GYWEC39M3",
+      "media_guid": "GQJUG9WPXV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "es-419",
+      "guid": "G50UZ4G7J",
+      "original": false,
+      "variant": "",
+      "season_guid": "G6Q4CZD0N",
+      "media_guid": "G50UZ4G7JV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "en-US",
+      "guid": "G4VUQXDEN",
+      "original": false,
+      "variant": "",
+      "season_guid": "GR09CX3WM",
+      "media_guid": "G4VUQXDENV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     }
+    ],
+    "closed_captions_available": false,
+    "identifier": "GVDHX8DM5|S00171143|E14",
+    "content_descriptors": [
+     "Violência",
+     "Linguagem Imprópria",
+     "Nudez"
+    ],
+    "content_descriptors_with_symbol": [
+     {
+      "label": "Violência"
+     },
+     {
+      "label": "Linguagem Imprópria"
+     },
+     {
+      "label": "Nudez"
+     }
+    ],
+    "media_type": "episode",
+    "slug": "",
+    "images": {
+     "thumbnail": [
+      [
+       {
+        "width": 320,
+        "height": 180,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/320x180/catalog/crunchyroll/2c1209db4d5dfa1e82e687407df29943.png"
+       },
+       {
+        "width": 600,
+        "height": 338,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/600x338/catalog/crunchyroll/2c1209db4d5dfa1e82e687407df29943.png"
+       },
+       {
+        "width": 640,
+        "height": 360,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/640x360/catalog/crunchyroll/2c1209db4d5dfa1e82e687407df29943.png"
+       },
+       {
+        "width": 800,
+        "height": 450,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/800x450/catalog/crunchyroll/2c1209db4d5dfa1e82e687407df29943.png"
+       },
+       {
+        "width": 1200,
+        "height": 675,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x675/catalog/crunchyroll/2c1209db4d5dfa1e82e687407df29943.png"
+       },
+       {
+        "width": 1440,
+        "height": 810,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1440x810/catalog/crunchyroll/2c1209db4d5dfa1e82e687407df29943.png"
+       },
+       {
+        "width": 1600,
+        "height": 900,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1600x900/catalog/crunchyroll/2c1209db4d5dfa1e82e687407df29943.png"
+       },
+       {
+        "width": 1920,
+        "height": 1080,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1920x1080/catalog/crunchyroll/2c1209db4d5dfa1e82e687407df29943.png"
+       }
+      ]
+     ]
+    },
+    "duration_ms": 1420011,
+    "is_premium_only": true,
+    "listing_id": "",
+    "recent_audio_locale": "pt-BR",
+    "recent_variant": "",
+    "streams_link": "/content/v2/cms/videos/GZ7UVX909V/streams",
+    "availability_status": "available",
+    "language_presentation": {
+     "audio_notation": "BR",
+     "text_notation": "BR",
+     "is_original_audio": false,
+     "audio_locale": "pt-BR",
+     "text_locale": "pt-BR",
+     "audio_notation_reason": "default",
+     "text_notation_reason": "default"
+    },
+    "roles": [
+     "dub"
+    ]
+   },
+   {
+    "id": "G4VUQX4V1",
+    "channel_id": "crunchyroll",
+    "series_id": "GVDHX8DM5",
+    "series_title": "86 EIGHTY-SIX",
+    "series_slug_title": "86-eighty-six",
+    "season_id": "G65VCD2NN",
+    "season_title": "86 EIGHTY-SIX",
+    "season_slug_title": "86-eighty-six",
+    "season_number": 1,
+    "episode": "14",
+    "episode_number": 14,
+    "sequence_number": 15,
+    "season_display_number": "",
+    "season_sequence_number": 1,
+    "production_episode_id": "",
+    "title": "É bom estar aqui",
+    "slug_title": "glad-to-be-here",
+    "description": "Shin e seus companheiros decidiram ingressar na Academia Militar Especial para voltarem ao campo de batalha como membros do exército da Federação de Giad.",
+    "next_episode_id": "G50UZ48D4",
+    "next_episode_title": "Bem-vindo de volta",
+    "hd_flag": true,
+    "maturity_ratings": [
+     "A16"
+    ],
+    "extended_maturity_rating": {
+     "system": "cr-br-tv",
+     "rating": "A16",
+     "level": "M2"
+    },
+    "is_mature": false,
+    "mature_blocked": false,
+    "episode_air_date": "2021-10-17T00:00:00Z",
+    "upload_date": "2021-10-17T00:00:00Z",
+    "availability_starts": "2026-08-13T15:00:00Z",
+    "availability_ends": "9998-12-01T07:59:00Z",
+    "eligible_region": "BR",
+    "available_date": null,
+    "free_available_date": "9998-11-30T17:45:00Z",
+    "premium_date": null,
+    "premium_available_date": "2026-08-13T15:00:00Z",
+    "is_subbed": true,
+    "is_dubbed": true,
+    "is_clip": false,
+    "seo_title": "",
+    "seo_description": "",
+    "season_tags": [],
+    "available_offline": true,
+    "subtitle_locales": [
+     "ar-SA",
+     "de-DE",
+     "en-US",
+     "es-419",
+     "es-ES",
+     "fr-FR",
+     "id-ID",
+     "it-IT",
+     "ms-MY",
+     "pt-BR",
+     "ru-RU",
+     "th-TH",
+     "vi-VN",
+     "zh-CN",
+     "zh-HK"
+    ],
+    "availability_notes": "",
+    "audio_locale": "pt-BR",
+    "versions": [
+     {
+      "audio_locale": "ja-JP",
+      "guid": "GX9UQKWZ0",
+      "original": true,
+      "variant": "",
+      "season_guid": "GR09CXQJ5",
+      "media_guid": "GX9UQKWZ0V",
+      "is_premium_only": true,
+      "roles": [
+       "main"
+      ]
+     },
+     {
+      "audio_locale": "de-DE",
+      "guid": "G14U4EZ11",
+      "original": false,
+      "variant": "",
+      "season_guid": "GYGGCVM52",
+      "media_guid": "G14U4EZ11V",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "pt-BR",
+      "guid": "G4VUQX4V1",
+      "original": false,
+      "variant": "",
+      "season_guid": "G65VCD2NN",
+      "media_guid": "G4VUQX4V1V",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "es-419",
+      "guid": "GN7UD73MX",
+      "original": false,
+      "variant": "",
+      "season_guid": "G6Q4CZD0N",
+      "media_guid": "GN7UD73MXV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "fr-FR",
+      "guid": "GJWU2XD0W",
+      "original": false,
+      "variant": "",
+      "season_guid": "GYWEC39M3",
+      "media_guid": "GJWU2XD0WV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "en-US",
+      "guid": "G31UX3JNV",
+      "original": false,
+      "variant": "",
+      "season_guid": "GR09CX3WM",
+      "media_guid": "G31UX3JNVV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     }
+    ],
+    "closed_captions_available": false,
+    "identifier": "GVDHX8DM5|S00171143|E15",
+    "content_descriptors": [
+     "Violência",
+     "Linguagem Imprópria",
+     "Nudez"
+    ],
+    "content_descriptors_with_symbol": [
+     {
+      "label": "Violência"
+     },
+     {
+      "label": "Linguagem Imprópria"
+     },
+     {
+      "label": "Nudez"
+     }
+    ],
+    "media_type": "episode",
+    "slug": "",
+    "images": {
+     "thumbnail": [
+      [
+       {
+        "width": 320,
+        "height": 180,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/320x180/catalog/crunchyroll/0531ae093c27e6dc4c6fd86a3e1fc0ea.png"
+       },
+       {
+        "width": 600,
+        "height": 338,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/600x338/catalog/crunchyroll/0531ae093c27e6dc4c6fd86a3e1fc0ea.png"
+       },
+       {
+        "width": 640,
+        "height": 360,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/640x360/catalog/crunchyroll/0531ae093c27e6dc4c6fd86a3e1fc0ea.png"
+       },
+       {
+        "width": 800,
+        "height": 450,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/800x450/catalog/crunchyroll/0531ae093c27e6dc4c6fd86a3e1fc0ea.png"
+       },
+       {
+        "width": 1200,
+        "height": 675,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x675/catalog/crunchyroll/0531ae093c27e6dc4c6fd86a3e1fc0ea.png"
+       },
+       {
+        "width": 1440,
+        "height": 810,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1440x810/catalog/crunchyroll/0531ae093c27e6dc4c6fd86a3e1fc0ea.png"
+       },
+       {
+        "width": 1600,
+        "height": 900,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1600x900/catalog/crunchyroll/0531ae093c27e6dc4c6fd86a3e1fc0ea.png"
+       },
+       {
+        "width": 1920,
+        "height": 1080,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1920x1080/catalog/crunchyroll/0531ae093c27e6dc4c6fd86a3e1fc0ea.png"
+       }
+      ]
+     ]
+    },
+    "duration_ms": 1420011,
+    "is_premium_only": true,
+    "listing_id": "",
+    "recent_audio_locale": "pt-BR",
+    "recent_variant": "",
+    "streams_link": "/content/v2/cms/videos/G4VUQX4V1V/streams",
+    "availability_status": "available",
+    "language_presentation": {
+     "audio_notation": "BR",
+     "text_notation": "BR",
+     "is_original_audio": false,
+     "audio_locale": "pt-BR",
+     "text_locale": "pt-BR",
+     "audio_notation_reason": "default",
+     "text_notation_reason": "default"
+    },
+    "roles": [
+     "dub"
+    ]
+   },
+   {
+    "id": "G50UZ48D4",
+    "channel_id": "crunchyroll",
+    "series_id": "GVDHX8DM5",
+    "series_title": "86 EIGHTY-SIX",
+    "series_slug_title": "86-eighty-six",
+    "season_id": "G65VCD2NN",
+    "season_title": "86 EIGHTY-SIX",
+    "season_slug_title": "86-eighty-six",
+    "season_number": 1,
+    "episode": "15",
+    "episode_number": 15,
+    "sequence_number": 16,
+    "season_display_number": "",
+    "season_sequence_number": 1,
+    "production_episode_id": "",
+    "title": "Bem-vindo de volta",
+    "slug_title": "welcome-back",
+    "description": "Shin reencontra Raiden, Anju, Theo e Kurena. O alto escalão militar da Federação de Giad se organiza para um ataque em grande escala da Legion.",
+    "next_episode_id": "G2XU03Z09",
+    "next_episode_title": "Mesmo assim",
+    "hd_flag": true,
+    "maturity_ratings": [
+     "A16"
+    ],
+    "extended_maturity_rating": {
+     "system": "cr-br-tv",
+     "rating": "A16",
+     "level": "M2"
+    },
+    "is_mature": false,
+    "mature_blocked": false,
+    "episode_air_date": "2021-10-24T00:00:00Z",
+    "upload_date": "2021-10-24T00:00:00Z",
+    "availability_starts": "2026-08-13T15:00:00Z",
+    "availability_ends": "9998-12-01T07:59:00Z",
+    "eligible_region": "BR",
+    "available_date": null,
+    "free_available_date": "9998-11-30T17:45:00Z",
+    "premium_date": null,
+    "premium_available_date": "2026-08-13T15:00:00Z",
+    "is_subbed": true,
+    "is_dubbed": true,
+    "is_clip": false,
+    "seo_title": "",
+    "seo_description": "",
+    "season_tags": [],
+    "available_offline": true,
+    "subtitle_locales": [
+     "ar-SA",
+     "de-DE",
+     "en-US",
+     "es-419",
+     "es-ES",
+     "fr-FR",
+     "id-ID",
+     "it-IT",
+     "ms-MY",
+     "pt-BR",
+     "ru-RU",
+     "th-TH",
+     "vi-VN",
+     "zh-CN",
+     "zh-HK"
+    ],
+    "availability_notes": "",
+    "audio_locale": "pt-BR",
+    "versions": [
+     {
+      "audio_locale": "ja-JP",
+      "guid": "G4VUQMV88",
+      "original": true,
+      "variant": "",
+      "season_guid": "GR09CXQJ5",
+      "media_guid": "G4VUQMV88V",
+      "is_premium_only": true,
+      "roles": [
+       "main"
+      ]
+     },
+     {
+      "audio_locale": "pt-BR",
+      "guid": "G50UZ48D4",
+      "original": false,
+      "variant": "",
+      "season_guid": "G65VCD2NN",
+      "media_guid": "G50UZ48D4V",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "fr-FR",
+      "guid": "GG1U2EKV3",
+      "original": false,
+      "variant": "",
+      "season_guid": "GYWEC39M3",
+      "media_guid": "GG1U2EKV3V",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "de-DE",
+      "guid": "GWDU8K43G",
+      "original": false,
+      "variant": "",
+      "season_guid": "GYGGCVM52",
+      "media_guid": "GWDU8K43GV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "en-US",
+      "guid": "G7PU4VGDQ",
+      "original": false,
+      "variant": "",
+      "season_guid": "GR09CX3WM",
+      "media_guid": "G7PU4VGDQV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "es-419",
+      "guid": "G0DUN0VX1",
+      "original": false,
+      "variant": "",
+      "season_guid": "G6Q4CZD0N",
+      "media_guid": "G0DUN0VX1V",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     }
+    ],
+    "closed_captions_available": false,
+    "identifier": "GVDHX8DM5|S00171143|E16",
+    "content_descriptors": [
+     "Violência",
+     "Linguagem Imprópria",
+     "Nudez"
+    ],
+    "content_descriptors_with_symbol": [
+     {
+      "label": "Violência"
+     },
+     {
+      "label": "Linguagem Imprópria"
+     },
+     {
+      "label": "Nudez"
+     }
+    ],
+    "media_type": "episode",
+    "slug": "",
+    "images": {
+     "thumbnail": [
+      [
+       {
+        "width": 320,
+        "height": 180,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/320x180/catalog/crunchyroll/157145552d66c4035b7db9fe4ed79fe7.png"
+       },
+       {
+        "width": 600,
+        "height": 338,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/600x338/catalog/crunchyroll/157145552d66c4035b7db9fe4ed79fe7.png"
+       },
+       {
+        "width": 640,
+        "height": 360,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/640x360/catalog/crunchyroll/157145552d66c4035b7db9fe4ed79fe7.png"
+       },
+       {
+        "width": 800,
+        "height": 450,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/800x450/catalog/crunchyroll/157145552d66c4035b7db9fe4ed79fe7.png"
+       },
+       {
+        "width": 1200,
+        "height": 675,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x675/catalog/crunchyroll/157145552d66c4035b7db9fe4ed79fe7.png"
+       },
+       {
+        "width": 1440,
+        "height": 810,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1440x810/catalog/crunchyroll/157145552d66c4035b7db9fe4ed79fe7.png"
+       },
+       {
+        "width": 1600,
+        "height": 900,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1600x900/catalog/crunchyroll/157145552d66c4035b7db9fe4ed79fe7.png"
+       },
+       {
+        "width": 1920,
+        "height": 1080,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1920x1080/catalog/crunchyroll/157145552d66c4035b7db9fe4ed79fe7.png"
+       }
+      ]
+     ]
+    },
+    "duration_ms": 1420054,
+    "is_premium_only": true,
+    "listing_id": "",
+    "recent_audio_locale": "pt-BR",
+    "recent_variant": "",
+    "streams_link": "/content/v2/cms/videos/G50UZ48D4V/streams",
+    "availability_status": "available",
+    "language_presentation": {
+     "audio_notation": "BR",
+     "text_notation": "BR",
+     "is_original_audio": false,
+     "audio_locale": "pt-BR",
+     "text_locale": "pt-BR",
+     "audio_notation_reason": "default",
+     "text_notation_reason": "default"
+    },
+    "roles": [
+     "dub"
+    ]
+   },
+   {
+    "id": "G2XU03Z09",
+    "channel_id": "crunchyroll",
+    "series_id": "GVDHX8DM5",
+    "series_title": "86 EIGHTY-SIX",
+    "series_slug_title": "86-eighty-six",
+    "season_id": "G65VCD2NN",
+    "season_title": "86 EIGHTY-SIX",
+    "season_slug_title": "86-eighty-six",
+    "season_number": 1,
+    "episode": "16",
+    "episode_number": 16,
+    "sequence_number": 17,
+    "season_display_number": "",
+    "season_sequence_number": 1,
+    "production_episode_id": "",
+    "title": "Mesmo assim",
+    "slug_title": "even-so",
+    "description": "Um ataque em grande escala da Legion direcionado aos quatro países se inicia. O esquadrão Nordlicht, sob o comando de Shin, luta para proteger a República de Giad.",
+    "next_episode_id": "GPWUK5Q53",
+    "next_episode_title": "Não me esquecerei",
+    "hd_flag": true,
+    "maturity_ratings": [
+     "A16"
+    ],
+    "extended_maturity_rating": {
+     "system": "cr-br-tv",
+     "rating": "A16",
+     "level": "M2"
+    },
+    "is_mature": false,
+    "mature_blocked": false,
+    "episode_air_date": "2021-10-31T00:00:00Z",
+    "upload_date": "2021-10-31T00:00:00Z",
+    "availability_starts": "2026-08-13T15:00:00Z",
+    "availability_ends": "9998-12-01T07:59:00Z",
+    "eligible_region": "BR",
+    "available_date": null,
+    "free_available_date": "9998-11-30T17:45:00Z",
+    "premium_date": null,
+    "premium_available_date": "2026-08-13T15:00:00Z",
+    "is_subbed": true,
+    "is_dubbed": true,
+    "is_clip": false,
+    "seo_title": "",
+    "seo_description": "",
+    "season_tags": [],
+    "available_offline": true,
+    "subtitle_locales": [
+     "ar-SA",
+     "de-DE",
+     "en-US",
+     "es-419",
+     "es-ES",
+     "fr-FR",
+     "id-ID",
+     "it-IT",
+     "ms-MY",
+     "pt-BR",
+     "ru-RU",
+     "th-TH",
+     "vi-VN",
+     "zh-CN",
+     "zh-HK"
+    ],
+    "availability_notes": "",
+    "audio_locale": "pt-BR",
+    "versions": [
+     {
+      "audio_locale": "ja-JP",
+      "guid": "G14U4X1G9",
+      "original": true,
+      "variant": "",
+      "season_guid": "GR09CXQJ5",
+      "media_guid": "G14U4X1G9V",
+      "is_premium_only": true,
+      "roles": [
+       "main"
+      ]
+     },
+     {
+      "audio_locale": "de-DE",
+      "guid": "G8WUNW9NQ",
+      "original": false,
+      "variant": "",
+      "season_guid": "GYGGCVM52",
+      "media_guid": "G8WUNW9NQV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "pt-BR",
+      "guid": "G2XU03Z09",
+      "original": false,
+      "variant": "",
+      "season_guid": "G65VCD2NN",
+      "media_guid": "G2XU03Z09V",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "es-419",
+      "guid": "GD9UVW4V4",
+      "original": false,
+      "variant": "",
+      "season_guid": "G6Q4CZD0N",
+      "media_guid": "GD9UVW4V4V",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "fr-FR",
+      "guid": "GZ7UVXNVW",
+      "original": false,
+      "variant": "",
+      "season_guid": "GYWEC39M3",
+      "media_guid": "GZ7UVXNVWV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "en-US",
+      "guid": "GEVUZG5Z2",
+      "original": false,
+      "variant": "",
+      "season_guid": "GR09CX3WM",
+      "media_guid": "GEVUZG5Z2V",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     }
+    ],
+    "closed_captions_available": false,
+    "identifier": "GVDHX8DM5|S00171143|E17",
+    "content_descriptors": [
+     "Violência",
+     "Linguagem Imprópria",
+     "Nudez"
+    ],
+    "content_descriptors_with_symbol": [
+     {
+      "label": "Violência"
+     },
+     {
+      "label": "Linguagem Imprópria"
+     },
+     {
+      "label": "Nudez"
+     }
+    ],
+    "media_type": "episode",
+    "slug": "",
+    "images": {
+     "thumbnail": [
+      [
+       {
+        "width": 320,
+        "height": 180,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/320x180/catalog/crunchyroll/5c662b760cc8d35877dfd4855936a8cc.png"
+       },
+       {
+        "width": 600,
+        "height": 338,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/600x338/catalog/crunchyroll/5c662b760cc8d35877dfd4855936a8cc.png"
+       },
+       {
+        "width": 640,
+        "height": 360,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/640x360/catalog/crunchyroll/5c662b760cc8d35877dfd4855936a8cc.png"
+       },
+       {
+        "width": 800,
+        "height": 450,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/800x450/catalog/crunchyroll/5c662b760cc8d35877dfd4855936a8cc.png"
+       },
+       {
+        "width": 1200,
+        "height": 675,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x675/catalog/crunchyroll/5c662b760cc8d35877dfd4855936a8cc.png"
+       },
+       {
+        "width": 1440,
+        "height": 810,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1440x810/catalog/crunchyroll/5c662b760cc8d35877dfd4855936a8cc.png"
+       },
+       {
+        "width": 1600,
+        "height": 900,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1600x900/catalog/crunchyroll/5c662b760cc8d35877dfd4855936a8cc.png"
+       },
+       {
+        "width": 1920,
+        "height": 1080,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1920x1080/catalog/crunchyroll/5c662b760cc8d35877dfd4855936a8cc.png"
+       }
+      ]
+     ]
+    },
+    "duration_ms": 1420046,
+    "is_premium_only": true,
+    "listing_id": "",
+    "recent_audio_locale": "pt-BR",
+    "recent_variant": "",
+    "streams_link": "/content/v2/cms/videos/G2XU03Z09V/streams",
+    "availability_status": "available",
+    "language_presentation": {
+     "audio_notation": "BR",
+     "text_notation": "BR",
+     "is_original_audio": false,
+     "audio_locale": "pt-BR",
+     "text_locale": "pt-BR",
+     "audio_notation_reason": "default",
+     "text_notation_reason": "default"
+    },
+    "roles": [
+     "dub"
+    ]
+   },
+   {
+    "id": "GPWUK5Q53",
+    "channel_id": "crunchyroll",
+    "series_id": "GVDHX8DM5",
+    "series_title": "86 EIGHTY-SIX",
+    "series_slug_title": "86-eighty-six",
+    "season_id": "G65VCD2NN",
+    "season_title": "86 EIGHTY-SIX",
+    "season_slug_title": "86-eighty-six",
+    "season_number": 1,
+    "episode": "17",
+    "episode_number": 17,
+    "sequence_number": 18,
+    "season_display_number": "",
+    "season_sequence_number": 1,
+    "production_episode_id": "",
+    "title": "Não me esquecerei",
+    "slug_title": "i-wont-forget",
+    "description": "A República de Giad, Reino Unido de Roa Garcia e a Aliança de Wald se unem para elaborar uma estratégia que possa acabar com a unidade Morpho, da Legion.",
+    "next_episode_id": "GJWU2X8PZ",
+    "next_episode_title": "A verdade",
+    "hd_flag": true,
+    "maturity_ratings": [
+     "A16"
+    ],
+    "extended_maturity_rating": {
+     "system": "cr-br-tv",
+     "rating": "A16",
+     "level": "M2"
+    },
+    "is_mature": false,
+    "mature_blocked": false,
+    "episode_air_date": "2021-11-07T00:00:00Z",
+    "upload_date": "2021-11-07T00:00:00Z",
+    "availability_starts": "2026-08-13T15:00:00Z",
+    "availability_ends": "9998-12-01T07:59:00Z",
+    "eligible_region": "BR",
+    "available_date": null,
+    "free_available_date": "9998-11-30T17:45:00Z",
+    "premium_date": null,
+    "premium_available_date": "2026-08-13T15:00:00Z",
+    "is_subbed": true,
+    "is_dubbed": true,
+    "is_clip": false,
+    "seo_title": "",
+    "seo_description": "",
+    "season_tags": [],
+    "available_offline": true,
+    "subtitle_locales": [
+     "ar-SA",
+     "de-DE",
+     "en-US",
+     "es-419",
+     "es-ES",
+     "fr-FR",
+     "id-ID",
+     "it-IT",
+     "ms-MY",
+     "pt-BR",
+     "ru-RU",
+     "th-TH",
+     "vi-VN",
+     "zh-CN",
+     "zh-HK"
+    ],
+    "availability_notes": "",
+    "audio_locale": "pt-BR",
+    "versions": [
+     {
+      "audio_locale": "ja-JP",
+      "guid": "GJWU2J0E0",
+      "original": true,
+      "variant": "",
+      "season_guid": "GR09CXQJ5",
+      "media_guid": "GJWU2J0E0V",
+      "is_premium_only": true,
+      "roles": [
+       "main"
+      ]
+     },
+     {
+      "audio_locale": "pt-BR",
+      "guid": "GPWUK5Q53",
+      "original": false,
+      "variant": "",
+      "season_guid": "G65VCD2NN",
+      "media_guid": "GPWUK5Q53V",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "de-DE",
+      "guid": "G2XU0323Z",
+      "original": false,
+      "variant": "",
+      "season_guid": "GYGGCVM52",
+      "media_guid": "G2XU0323ZV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "fr-FR",
+      "guid": "G8WUNWDWD",
+      "original": false,
+      "variant": "",
+      "season_guid": "GYWEC39M3",
+      "media_guid": "G8WUNWDWDV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "en-US",
+      "guid": "GQJUG9D97",
+      "original": false,
+      "variant": "",
+      "season_guid": "GR09CX3WM",
+      "media_guid": "GQJUG9D97V",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "es-419",
+      "guid": "GZ7UVX7XP",
+      "original": false,
+      "variant": "",
+      "season_guid": "G6Q4CZD0N",
+      "media_guid": "GZ7UVX7XPV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     }
+    ],
+    "closed_captions_available": false,
+    "identifier": "GVDHX8DM5|S00171143|E18",
+    "content_descriptors": [
+     "Violência",
+     "Linguagem Imprópria",
+     "Nudez"
+    ],
+    "content_descriptors_with_symbol": [
+     {
+      "label": "Violência"
+     },
+     {
+      "label": "Linguagem Imprópria"
+     },
+     {
+      "label": "Nudez"
+     }
+    ],
+    "media_type": "episode",
+    "slug": "",
+    "images": {
+     "thumbnail": [
+      [
+       {
+        "width": 320,
+        "height": 180,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/320x180/catalog/crunchyroll/b266adac332b938aa6d0deb8b9816734.png"
+       },
+       {
+        "width": 600,
+        "height": 338,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/600x338/catalog/crunchyroll/b266adac332b938aa6d0deb8b9816734.png"
+       },
+       {
+        "width": 640,
+        "height": 360,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/640x360/catalog/crunchyroll/b266adac332b938aa6d0deb8b9816734.png"
+       },
+       {
+        "width": 800,
+        "height": 450,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/800x450/catalog/crunchyroll/b266adac332b938aa6d0deb8b9816734.png"
+       },
+       {
+        "width": 1200,
+        "height": 675,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x675/catalog/crunchyroll/b266adac332b938aa6d0deb8b9816734.png"
+       },
+       {
+        "width": 1440,
+        "height": 810,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1440x810/catalog/crunchyroll/b266adac332b938aa6d0deb8b9816734.png"
+       },
+       {
+        "width": 1600,
+        "height": 900,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1600x900/catalog/crunchyroll/b266adac332b938aa6d0deb8b9816734.png"
+       },
+       {
+        "width": 1920,
+        "height": 1080,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1920x1080/catalog/crunchyroll/b266adac332b938aa6d0deb8b9816734.png"
+       }
+      ]
+     ]
+    },
+    "duration_ms": 1420004,
+    "is_premium_only": true,
+    "listing_id": "",
+    "recent_audio_locale": "pt-BR",
+    "recent_variant": "",
+    "streams_link": "/content/v2/cms/videos/GPWUK5Q53V/streams",
+    "availability_status": "available",
+    "language_presentation": {
+     "audio_notation": "BR",
+     "text_notation": "BR",
+     "is_original_audio": false,
+     "audio_locale": "pt-BR",
+     "text_locale": "pt-BR",
+     "audio_notation_reason": "default",
+     "text_notation_reason": "default"
+    },
+    "roles": [
+     "dub"
+    ]
+   },
+   {
+    "id": "GJWU2X8PZ",
+    "channel_id": "crunchyroll",
+    "series_id": "GVDHX8DM5",
+    "series_title": "86 EIGHTY-SIX",
+    "series_slug_title": "86-eighty-six",
+    "season_id": "G65VCD2NN",
+    "season_title": "86 EIGHTY-SIX",
+    "season_slug_title": "86-eighty-six",
+    "season_number": 1,
+    "episode": "18",
+    "episode_number": 18,
+    "sequence_number": 19,
+    "season_display_number": "",
+    "season_sequence_number": 1,
+    "production_episode_id": "",
+    "title": "A verdade",
+    "slug_title": "the-truth-is",
+    "description": "O Nordlicht recebeu a ordem para destruir o tipo Morpho, da Legion. Sabendo que não há como mudar a atribuição dada ao seu esquadrão, Grethe faz um pedido a Richard.",
+    "next_episode_id": "GX9UQ7G27",
+    "next_episode_title": "Fique assim para sempre",
+    "hd_flag": true,
+    "maturity_ratings": [
+     "A16"
+    ],
+    "extended_maturity_rating": {
+     "system": "cr-br-tv",
+     "rating": "A16",
+     "level": "M2"
+    },
+    "is_mature": false,
+    "mature_blocked": false,
+    "episode_air_date": "2021-11-21T00:00:00Z",
+    "upload_date": "2021-11-21T00:00:00Z",
+    "availability_starts": "2026-08-13T15:00:00Z",
+    "availability_ends": "9998-12-01T07:59:00Z",
+    "eligible_region": "BR",
+    "available_date": null,
+    "free_available_date": "9998-11-30T17:45:00Z",
+    "premium_date": null,
+    "premium_available_date": "2026-08-13T15:00:00Z",
+    "is_subbed": true,
+    "is_dubbed": true,
+    "is_clip": false,
+    "seo_title": "",
+    "seo_description": "",
+    "season_tags": [],
+    "available_offline": true,
+    "subtitle_locales": [
+     "ar-SA",
+     "de-DE",
+     "en-US",
+     "es-419",
+     "es-ES",
+     "fr-FR",
+     "id-ID",
+     "it-IT",
+     "ms-MY",
+     "pt-BR",
+     "ru-RU",
+     "th-TH",
+     "vi-VN",
+     "zh-CN",
+     "zh-HK"
+    ],
+    "availability_notes": "",
+    "audio_locale": "pt-BR",
+    "versions": [
+     {
+      "audio_locale": "ja-JP",
+      "guid": "GEVUZGQNX",
+      "original": true,
+      "variant": "",
+      "season_guid": "GR09CXQJ5",
+      "media_guid": "GEVUZGQNXV",
+      "is_premium_only": true,
+      "roles": [
+       "main"
+      ]
+     },
+     {
+      "audio_locale": "de-DE",
+      "guid": "GN7UD7G84",
+      "original": false,
+      "variant": "",
+      "season_guid": "GYGGCVM52",
+      "media_guid": "GN7UD7G84V",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "pt-BR",
+      "guid": "GJWU2X8PZ",
+      "original": false,
+      "variant": "",
+      "season_guid": "G65VCD2NN",
+      "media_guid": "GJWU2X8PZV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "fr-FR",
+      "guid": "GK9U34Q9D",
+      "original": false,
+      "variant": "",
+      "season_guid": "GYWEC39M3",
+      "media_guid": "GK9U34Q9DV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "es-419",
+      "guid": "G50UZ4W8X",
+      "original": false,
+      "variant": "",
+      "season_guid": "G6Q4CZD0N",
+      "media_guid": "G50UZ4W8XV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "en-US",
+      "guid": "G7PU4V0KD",
+      "original": false,
+      "variant": "",
+      "season_guid": "GR09CX3WM",
+      "media_guid": "G7PU4V0KDV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     }
+    ],
+    "closed_captions_available": false,
+    "identifier": "GVDHX8DM5|S00171143|E19",
+    "content_descriptors": [
+     "Violência",
+     "Linguagem Imprópria",
+     "Nudez"
+    ],
+    "content_descriptors_with_symbol": [
+     {
+      "label": "Violência"
+     },
+     {
+      "label": "Linguagem Imprópria"
+     },
+     {
+      "label": "Nudez"
+     }
+    ],
+    "media_type": "episode",
+    "slug": "",
+    "images": {
+     "thumbnail": [
+      [
+       {
+        "width": 320,
+        "height": 180,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/320x180/catalog/crunchyroll/eb47e8a0c47465bb3d868e7a17549da9.png"
+       },
+       {
+        "width": 600,
+        "height": 338,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/600x338/catalog/crunchyroll/eb47e8a0c47465bb3d868e7a17549da9.png"
+       },
+       {
+        "width": 640,
+        "height": 360,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/640x360/catalog/crunchyroll/eb47e8a0c47465bb3d868e7a17549da9.png"
+       },
+       {
+        "width": 800,
+        "height": 450,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/800x450/catalog/crunchyroll/eb47e8a0c47465bb3d868e7a17549da9.png"
+       },
+       {
+        "width": 1200,
+        "height": 675,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x675/catalog/crunchyroll/eb47e8a0c47465bb3d868e7a17549da9.png"
+       },
+       {
+        "width": 1440,
+        "height": 810,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1440x810/catalog/crunchyroll/eb47e8a0c47465bb3d868e7a17549da9.png"
+       },
+       {
+        "width": 1600,
+        "height": 900,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1600x900/catalog/crunchyroll/eb47e8a0c47465bb3d868e7a17549da9.png"
+       },
+       {
+        "width": 1920,
+        "height": 1080,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1920x1080/catalog/crunchyroll/eb47e8a0c47465bb3d868e7a17549da9.png"
+       }
+      ]
+     ]
+    },
+    "duration_ms": 1419962,
+    "is_premium_only": true,
+    "listing_id": "",
+    "recent_audio_locale": "pt-BR",
+    "recent_variant": "",
+    "streams_link": "/content/v2/cms/videos/GJWU2X8PZV/streams",
+    "availability_status": "available",
+    "language_presentation": {
+     "audio_notation": "BR",
+     "text_notation": "BR",
+     "is_original_audio": false,
+     "audio_locale": "pt-BR",
+     "text_locale": "pt-BR",
+     "audio_notation_reason": "default",
+     "text_notation_reason": "default"
+    },
+    "roles": [
+     "dub"
+    ]
+   },
+   {
+    "id": "G7PU4VDJ1",
+    "channel_id": "crunchyroll",
+    "series_id": "GVDHX8DM5",
+    "series_title": "86 EIGHTY-SIX",
+    "series_slug_title": "86-eighty-six",
+    "season_id": "GR09CXQJ5",
+    "season_title": "86 EIGHTY-SIX",
+    "season_slug_title": "86-eighty-six",
+    "season_number": 1,
+    "episode": "18.5",
+    "episode_number": 18,
+    "sequence_number": 20,
+    "season_display_number": "",
+    "season_sequence_number": 1,
+    "production_episode_id": "",
+    "title": "Se tiver algo pelo que vale a pena morrer",
+    "slug_title": "if-theres-something-worth-dying-for",
+    "description": "Frederica relembra o que aconteceu com os Eighty-Six desde que chegaram em território da Federação.",
+    "next_episode_id": "G50UZ4MG1",
+    "next_episode_title": "Fique assim para sempre",
+    "hd_flag": true,
+    "maturity_ratings": [
+     "A16"
+    ],
+    "extended_maturity_rating": {
+     "system": "cr-br-tv",
+     "rating": "A16",
+     "level": "M2"
+    },
+    "is_mature": false,
+    "mature_blocked": false,
+    "episode_air_date": "2021-11-28T00:00:00Z",
+    "upload_date": "2021-11-28T00:00:00Z",
+    "availability_starts": "2026-08-13T15:00:00Z",
+    "availability_ends": "9998-12-01T07:59:00Z",
+    "eligible_region": "BR",
+    "available_date": null,
+    "free_available_date": "9998-11-30T17:45:00Z",
+    "premium_date": null,
+    "premium_available_date": "2026-08-13T15:00:00Z",
+    "is_subbed": true,
+    "is_dubbed": false,
+    "is_clip": false,
+    "seo_title": "",
+    "seo_description": "",
+    "season_tags": [],
+    "available_offline": true,
+    "subtitle_locales": [
+     "ar-SA",
+     "de-DE",
+     "en-US",
+     "es-419",
+     "es-ES",
+     "fr-FR",
+     "it-IT",
+     "pt-BR",
+     "ru-RU"
+    ],
+    "availability_notes": "",
+    "audio_locale": "ja-JP",
+    "versions": [
+     {
+      "audio_locale": "ja-JP",
+      "guid": "G7PU4VDJ1",
+      "original": true,
+      "variant": "",
+      "season_guid": "GR09CXQJ5",
+      "media_guid": "G7PU4VDJ1V",
+      "is_premium_only": true,
+      "roles": [
+       "main"
+      ]
+     }
+    ],
+    "closed_captions_available": false,
+    "identifier": "GVDHX8DM5|S00171143|E20",
+    "content_descriptors": [
+     "Violência",
+     "Linguagem Imprópria",
+     "Nudez"
+    ],
+    "content_descriptors_with_symbol": [
+     {
+      "label": "Violência"
+     },
+     {
+      "label": "Linguagem Imprópria"
+     },
+     {
+      "label": "Nudez"
+     }
+    ],
+    "media_type": "episode",
+    "slug": "",
+    "images": {
+     "thumbnail": [
+      [
+       {
+        "width": 320,
+        "height": 180,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/320x180/catalog/crunchyroll/b64fdadccd03f8e294191c9ee7def9bb.png"
+       },
+       {
+        "width": 600,
+        "height": 338,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/600x338/catalog/crunchyroll/b64fdadccd03f8e294191c9ee7def9bb.png"
+       },
+       {
+        "width": 640,
+        "height": 360,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/640x360/catalog/crunchyroll/b64fdadccd03f8e294191c9ee7def9bb.png"
+       },
+       {
+        "width": 800,
+        "height": 450,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/800x450/catalog/crunchyroll/b64fdadccd03f8e294191c9ee7def9bb.png"
+       },
+       {
+        "width": 1200,
+        "height": 675,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x675/catalog/crunchyroll/b64fdadccd03f8e294191c9ee7def9bb.png"
+       },
+       {
+        "width": 1440,
+        "height": 810,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1440x810/catalog/crunchyroll/b64fdadccd03f8e294191c9ee7def9bb.png"
+       },
+       {
+        "width": 1600,
+        "height": 900,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1600x900/catalog/crunchyroll/b64fdadccd03f8e294191c9ee7def9bb.png"
+       },
+       {
+        "width": 1920,
+        "height": 1080,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1920x1080/catalog/crunchyroll/b64fdadccd03f8e294191c9ee7def9bb.png"
+       }
+      ]
+     ]
+    },
+    "duration_ms": 1420011,
+    "is_premium_only": true,
+    "listing_id": "",
+    "recent_audio_locale": "pt-BR",
+    "recent_variant": "",
+    "streams_link": "/content/v2/cms/videos/G7PU4VDJ1V/streams",
+    "availability_status": "available",
+    "language_presentation": {
+     "audio_notation": "",
+     "text_notation": "BR",
+     "text_locale": "pt-BR",
+     "text_notation_reason": "default"
+    },
+    "roles": [
+     "main"
+    ]
+   },
+   {
+    "id": "GX9UQ7G27",
+    "channel_id": "crunchyroll",
+    "series_id": "GVDHX8DM5",
+    "series_title": "86 EIGHTY-SIX",
+    "series_slug_title": "86-eighty-six",
+    "season_id": "G65VCD2NN",
+    "season_title": "86 EIGHTY-SIX",
+    "season_slug_title": "86-eighty-six",
+    "season_number": 1,
+    "episode": "19",
+    "episode_number": 19,
+    "sequence_number": 21,
+    "season_display_number": "",
+    "season_sequence_number": 1,
+    "production_episode_id": "",
+    "title": "Fique assim para sempre",
+    "slug_title": "stay-this-way-forever",
+    "description": "O grupo de Shin decide tomar uma iniciativa própria após a missão para destruir a unidade Morpho da Legion não ocorrer do jeito esperado.",
+    "next_episode_id": "GK9U34X1G",
+    "next_episode_title": "Juntos até a morte",
+    "hd_flag": true,
+    "maturity_ratings": [
+     "A16"
+    ],
+    "extended_maturity_rating": {
+     "system": "cr-br-tv",
+     "rating": "A16",
+     "level": "M2"
+    },
+    "is_mature": false,
+    "mature_blocked": false,
+    "episode_air_date": "2021-12-05T00:00:00Z",
+    "upload_date": "2021-12-05T00:00:00Z",
+    "availability_starts": "2026-08-13T15:00:00Z",
+    "availability_ends": "9998-12-01T07:59:00Z",
+    "eligible_region": "BR",
+    "available_date": null,
+    "free_available_date": "9998-11-30T17:45:00Z",
+    "premium_date": null,
+    "premium_available_date": "2026-08-13T15:00:00Z",
+    "is_subbed": true,
+    "is_dubbed": true,
+    "is_clip": false,
+    "seo_title": "",
+    "seo_description": "",
+    "season_tags": [],
+    "available_offline": true,
+    "subtitle_locales": [
+     "ar-SA",
+     "de-DE",
+     "en-US",
+     "es-419",
+     "es-ES",
+     "fr-FR",
+     "id-ID",
+     "it-IT",
+     "ms-MY",
+     "pt-BR",
+     "ru-RU",
+     "th-TH",
+     "vi-VN",
+     "zh-CN",
+     "zh-HK"
+    ],
+    "availability_notes": "",
+    "audio_locale": "pt-BR",
+    "versions": [
+     {
+      "audio_locale": "ja-JP",
+      "guid": "G50UZ4MG1",
+      "original": true,
+      "variant": "",
+      "season_guid": "GR09CXQJ5",
+      "media_guid": "G50UZ4MG1V",
+      "is_premium_only": true,
+      "roles": [
+       "main"
+      ]
+     },
+     {
+      "audio_locale": "pt-BR",
+      "guid": "GX9UQ7G27",
+      "original": false,
+      "variant": "",
+      "season_guid": "G65VCD2NN",
+      "media_guid": "GX9UQ7G27V",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "de-DE",
+      "guid": "G4VUQXJDZ",
+      "original": false,
+      "variant": "",
+      "season_guid": "GYGGCVM52",
+      "media_guid": "G4VUQXJDZV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "fr-FR",
+      "guid": "G14U4E05W",
+      "original": false,
+      "variant": "",
+      "season_guid": "GYWEC39M3",
+      "media_guid": "G14U4E05WV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "en-US",
+      "guid": "GN7UD790E",
+      "original": false,
+      "variant": "",
+      "season_guid": "GR09CX3WM",
+      "media_guid": "GN7UD790EV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "es-419",
+      "guid": "GJWU2XGKG",
+      "original": false,
+      "variant": "",
+      "season_guid": "G6Q4CZD0N",
+      "media_guid": "GJWU2XGKGV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     }
+    ],
+    "closed_captions_available": false,
+    "identifier": "GVDHX8DM5|S00171143|E21",
+    "content_descriptors": [
+     "Violência",
+     "Linguagem Imprópria",
+     "Nudez"
+    ],
+    "content_descriptors_with_symbol": [
+     {
+      "label": "Violência"
+     },
+     {
+      "label": "Linguagem Imprópria"
+     },
+     {
+      "label": "Nudez"
+     }
+    ],
+    "media_type": "episode",
+    "slug": "",
+    "images": {
+     "thumbnail": [
+      [
+       {
+        "width": 320,
+        "height": 180,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/320x180/catalog/crunchyroll/567bdef325d551c9a6b9814678652922.png"
+       },
+       {
+        "width": 600,
+        "height": 338,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/600x338/catalog/crunchyroll/567bdef325d551c9a6b9814678652922.png"
+       },
+       {
+        "width": 640,
+        "height": 360,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/640x360/catalog/crunchyroll/567bdef325d551c9a6b9814678652922.png"
+       },
+       {
+        "width": 800,
+        "height": 450,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/800x450/catalog/crunchyroll/567bdef325d551c9a6b9814678652922.png"
+       },
+       {
+        "width": 1200,
+        "height": 675,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x675/catalog/crunchyroll/567bdef325d551c9a6b9814678652922.png"
+       },
+       {
+        "width": 1440,
+        "height": 810,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1440x810/catalog/crunchyroll/567bdef325d551c9a6b9814678652922.png"
+       },
+       {
+        "width": 1600,
+        "height": 900,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1600x900/catalog/crunchyroll/567bdef325d551c9a6b9814678652922.png"
+       },
+       {
+        "width": 1920,
+        "height": 1080,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1920x1080/catalog/crunchyroll/567bdef325d551c9a6b9814678652922.png"
+       }
+      ]
+     ]
+    },
+    "duration_ms": 1420011,
+    "is_premium_only": true,
+    "listing_id": "",
+    "recent_audio_locale": "pt-BR",
+    "recent_variant": "",
+    "streams_link": "/content/v2/cms/videos/GX9UQ7G27V/streams",
+    "availability_status": "available",
+    "language_presentation": {
+     "audio_notation": "BR",
+     "text_notation": "BR",
+     "is_original_audio": false,
+     "audio_locale": "pt-BR",
+     "text_locale": "pt-BR",
+     "audio_notation_reason": "default",
+     "text_notation_reason": "default"
+    },
+    "roles": [
+     "dub"
+    ]
+   },
+   {
+    "id": "GK9U34X1G",
+    "channel_id": "crunchyroll",
+    "series_id": "GVDHX8DM5",
+    "series_title": "86 EIGHTY-SIX",
+    "series_slug_title": "86-eighty-six",
+    "season_id": "G65VCD2NN",
+    "season_title": "86 EIGHTY-SIX",
+    "season_slug_title": "86-eighty-six",
+    "season_number": 1,
+    "episode": "20",
+    "episode_number": 20,
+    "sequence_number": 22,
+    "season_display_number": "",
+    "season_sequence_number": 1,
+    "production_episode_id": "",
+    "title": "Juntos até a morte",
+    "slug_title": "together-unto-death",
+    "description": "Raiden não está gostando do modo que Shin tem agido ultimamente, principalmente após a última batalha, e vai tirar satisfação com seu amigo. Mas Shin se vê cada vez mais perdido e distante dos companheiros.",
+    "next_episode_id": "GWDU8KJ52",
+    "next_episode_title": "Tudo o que restou",
+    "hd_flag": true,
+    "maturity_ratings": [
+     "A16"
+    ],
+    "extended_maturity_rating": {
+     "system": "cr-br-tv",
+     "rating": "A16",
+     "level": "M2"
+    },
+    "is_mature": false,
+    "mature_blocked": false,
+    "episode_air_date": "2021-12-19T00:00:00Z",
+    "upload_date": "2021-12-19T00:00:00Z",
+    "availability_starts": "2026-08-13T15:00:00Z",
+    "availability_ends": "9998-12-01T07:59:00Z",
+    "eligible_region": "BR",
+    "available_date": null,
+    "free_available_date": "9998-11-30T17:45:00Z",
+    "premium_date": null,
+    "premium_available_date": "2026-08-13T15:00:00Z",
+    "is_subbed": true,
+    "is_dubbed": true,
+    "is_clip": false,
+    "seo_title": "",
+    "seo_description": "",
+    "season_tags": [],
+    "available_offline": true,
+    "subtitle_locales": [
+     "ar-SA",
+     "de-DE",
+     "en-US",
+     "es-419",
+     "es-ES",
+     "fr-FR",
+     "id-ID",
+     "it-IT",
+     "ms-MY",
+     "pt-BR",
+     "ru-RU",
+     "th-TH",
+     "vi-VN",
+     "zh-CN",
+     "zh-HK"
+    ],
+    "availability_notes": "",
+    "audio_locale": "pt-BR",
+    "versions": [
+     {
+      "audio_locale": "ja-JP",
+      "guid": "GWDU8K70E",
+      "original": true,
+      "variant": "",
+      "season_guid": "GR09CXQJ5",
+      "media_guid": "GWDU8K70EV",
+      "is_premium_only": true,
+      "roles": [
+       "main"
+      ]
+     },
+     {
+      "audio_locale": "pt-BR",
+      "guid": "GK9U34X1G",
+      "original": false,
+      "variant": "",
+      "season_guid": "G65VCD2NN",
+      "media_guid": "GK9U34X1GV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "de-DE",
+      "guid": "GMKUX4VK0",
+      "original": false,
+      "variant": "",
+      "season_guid": "GYGGCVM52",
+      "media_guid": "GMKUX4VK0V",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "fr-FR",
+      "guid": "GVWU0Z9KG",
+      "original": false,
+      "variant": "",
+      "season_guid": "GYWEC39M3",
+      "media_guid": "GVWU0Z9KGV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "es-419",
+      "guid": "G31UX39G5",
+      "original": false,
+      "variant": "",
+      "season_guid": "G6Q4CZD0N",
+      "media_guid": "G31UX39G5V",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "en-US",
+      "guid": "GD9UVWX5D",
+      "original": false,
+      "variant": "",
+      "season_guid": "GR09CX3WM",
+      "media_guid": "GD9UVWX5DV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     }
+    ],
+    "closed_captions_available": false,
+    "identifier": "GVDHX8DM5|S00171143|E22",
+    "content_descriptors": [
+     "Violência",
+     "Linguagem Imprópria",
+     "Nudez"
+    ],
+    "content_descriptors_with_symbol": [
+     {
+      "label": "Violência"
+     },
+     {
+      "label": "Linguagem Imprópria"
+     },
+     {
+      "label": "Nudez"
+     }
+    ],
+    "media_type": "episode",
+    "slug": "",
+    "images": {
+     "thumbnail": [
+      [
+       {
+        "width": 320,
+        "height": 180,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/320x180/catalog/crunchyroll/a50879e177c0922c0519f3fa709097ff.png"
+       },
+       {
+        "width": 600,
+        "height": 338,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/600x338/catalog/crunchyroll/a50879e177c0922c0519f3fa709097ff.png"
+       },
+       {
+        "width": 640,
+        "height": 360,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/640x360/catalog/crunchyroll/a50879e177c0922c0519f3fa709097ff.png"
+       },
+       {
+        "width": 800,
+        "height": 450,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/800x450/catalog/crunchyroll/a50879e177c0922c0519f3fa709097ff.png"
+       },
+       {
+        "width": 1200,
+        "height": 675,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x675/catalog/crunchyroll/a50879e177c0922c0519f3fa709097ff.png"
+       },
+       {
+        "width": 1440,
+        "height": 810,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1440x810/catalog/crunchyroll/a50879e177c0922c0519f3fa709097ff.png"
+       },
+       {
+        "width": 1600,
+        "height": 900,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1600x900/catalog/crunchyroll/a50879e177c0922c0519f3fa709097ff.png"
+       },
+       {
+        "width": 1920,
+        "height": 1080,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1920x1080/catalog/crunchyroll/a50879e177c0922c0519f3fa709097ff.png"
+       }
+      ]
+     ]
+    },
+    "duration_ms": 1420054,
+    "is_premium_only": true,
+    "listing_id": "",
+    "recent_audio_locale": "pt-BR",
+    "recent_variant": "",
+    "streams_link": "/content/v2/cms/videos/GK9U34X1GV/streams",
+    "availability_status": "available",
+    "language_presentation": {
+     "audio_notation": "BR",
+     "text_notation": "BR",
+     "is_original_audio": false,
+     "audio_locale": "pt-BR",
+     "text_locale": "pt-BR",
+     "audio_notation_reason": "default",
+     "text_notation_reason": "default"
+    },
+    "roles": [
+     "dub"
+    ]
+   },
+   {
+    "id": "GWDU8KJ52",
+    "channel_id": "crunchyroll",
+    "series_id": "GVDHX8DM5",
+    "series_title": "86 EIGHTY-SIX",
+    "series_slug_title": "86-eighty-six",
+    "season_id": "G65VCD2NN",
+    "season_title": "86 EIGHTY-SIX",
+    "season_slug_title": "86-eighty-six",
+    "season_number": 1,
+    "episode": "21",
+    "episode_number": 21,
+    "sequence_number": 23,
+    "season_display_number": "",
+    "season_sequence_number": 1,
+    "production_episode_id": "",
+    "title": "Tudo o que restou",
+    "slug_title": "all-thats-left",
+    "description": "Shin e seus companheiros iniciam sua caçada ao Morpho - uma missão possivelmente sem volta.",
+    "next_episode_id": "GWDU859P4",
+    "next_episode_title": "Shin",
+    "hd_flag": true,
+    "maturity_ratings": [
+     "A16"
+    ],
+    "extended_maturity_rating": {
+     "system": "cr-br-tv",
+     "rating": "A16",
+     "level": "M2"
+    },
+    "is_mature": false,
+    "mature_blocked": false,
+    "episode_air_date": "2021-12-26T00:00:00Z",
+    "upload_date": "2021-12-26T00:00:00Z",
+    "availability_starts": "2026-08-13T15:00:00Z",
+    "availability_ends": "9998-12-01T07:59:00Z",
+    "eligible_region": "BR",
+    "available_date": null,
+    "free_available_date": "9998-11-30T17:45:00Z",
+    "premium_date": null,
+    "premium_available_date": "2026-08-13T15:00:00Z",
+    "is_subbed": true,
+    "is_dubbed": true,
+    "is_clip": false,
+    "seo_title": "",
+    "seo_description": "",
+    "season_tags": [],
+    "available_offline": true,
+    "subtitle_locales": [
+     "ar-SA",
+     "de-DE",
+     "en-US",
+     "es-419",
+     "es-ES",
+     "fr-FR",
+     "id-ID",
+     "it-IT",
+     "ms-MY",
+     "pt-BR",
+     "ru-RU",
+     "th-TH",
+     "vi-VN",
+     "zh-CN",
+     "zh-HK"
+    ],
+    "availability_notes": "",
+    "audio_locale": "pt-BR",
+    "versions": [
+     {
+      "audio_locale": "ja-JP",
+      "guid": "GG1U2EX1N",
+      "original": true,
+      "variant": "",
+      "season_guid": "GR09CXQJ5",
+      "media_guid": "GG1U2EX1NV",
+      "is_premium_only": true,
+      "roles": [
+       "main"
+      ]
+     },
+     {
+      "audio_locale": "de-DE",
+      "guid": "GG1U2ENQW",
+      "original": false,
+      "variant": "",
+      "season_guid": "GYGGCVM52",
+      "media_guid": "GG1U2ENQWV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "pt-BR",
+      "guid": "GWDU8KJ52",
+      "original": false,
+      "variant": "",
+      "season_guid": "G65VCD2NN",
+      "media_guid": "GWDU8KJ52V",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "fr-FR",
+      "guid": "G0DUN0K1W",
+      "original": false,
+      "variant": "",
+      "season_guid": "GYWEC39M3",
+      "media_guid": "G0DUN0K1WV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "es-419",
+      "guid": "GEVUZGD2Q",
+      "original": false,
+      "variant": "",
+      "season_guid": "G6Q4CZD0N",
+      "media_guid": "GEVUZGD2QV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "en-US",
+      "guid": "G7PU4V1Z4",
+      "original": false,
+      "variant": "",
+      "season_guid": "GR09CX3WM",
+      "media_guid": "G7PU4V1Z4V",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     }
+    ],
+    "closed_captions_available": false,
+    "identifier": "GVDHX8DM5|S00171143|E23",
+    "content_descriptors": [
+     "Violência",
+     "Linguagem Imprópria",
+     "Nudez"
+    ],
+    "content_descriptors_with_symbol": [
+     {
+      "label": "Violência"
+     },
+     {
+      "label": "Linguagem Imprópria"
+     },
+     {
+      "label": "Nudez"
+     }
+    ],
+    "media_type": "episode",
+    "slug": "",
+    "images": {
+     "thumbnail": [
+      [
+       {
+        "width": 320,
+        "height": 180,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/320x180/catalog/crunchyroll/98009b6833cf714a173d76acd42a38e6.png"
+       },
+       {
+        "width": 600,
+        "height": 338,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/600x338/catalog/crunchyroll/98009b6833cf714a173d76acd42a38e6.png"
+       },
+       {
+        "width": 640,
+        "height": 360,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/640x360/catalog/crunchyroll/98009b6833cf714a173d76acd42a38e6.png"
+       },
+       {
+        "width": 800,
+        "height": 450,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/800x450/catalog/crunchyroll/98009b6833cf714a173d76acd42a38e6.png"
+       },
+       {
+        "width": 1200,
+        "height": 675,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x675/catalog/crunchyroll/98009b6833cf714a173d76acd42a38e6.png"
+       },
+       {
+        "width": 1440,
+        "height": 810,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1440x810/catalog/crunchyroll/98009b6833cf714a173d76acd42a38e6.png"
+       },
+       {
+        "width": 1600,
+        "height": 900,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1600x900/catalog/crunchyroll/98009b6833cf714a173d76acd42a38e6.png"
+       },
+       {
+        "width": 1920,
+        "height": 1080,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1920x1080/catalog/crunchyroll/98009b6833cf714a173d76acd42a38e6.png"
+       }
+      ]
+     ]
+    },
+    "duration_ms": 1420054,
+    "is_premium_only": true,
+    "listing_id": "",
+    "recent_audio_locale": "pt-BR",
+    "recent_variant": "",
+    "streams_link": "/content/v2/cms/videos/GWDU8KJ52V/streams",
+    "availability_status": "available",
+    "language_presentation": {
+     "audio_notation": "BR",
+     "text_notation": "BR",
+     "is_original_audio": false,
+     "audio_locale": "pt-BR",
+     "text_locale": "pt-BR",
+     "audio_notation_reason": "default",
+     "text_notation_reason": "default"
+    },
+    "roles": [
+     "dub"
+    ]
+   },
+   {
+    "id": "GN7UDG2VE",
+    "channel_id": "crunchyroll",
+    "series_id": "GVDHX8DM5",
+    "series_title": "86 EIGHTY-SIX",
+    "series_slug_title": "86-eighty-six",
+    "season_id": "GR09CXQJ5",
+    "season_title": "86 EIGHTY-SIX",
+    "season_slug_title": "86-eighty-six",
+    "season_number": 1,
+    "episode": "21.5",
+    "episode_number": 21,
+    "sequence_number": 24,
+    "season_display_number": "",
+    "season_sequence_number": 1,
+    "production_episode_id": "",
+    "title": "Quero ao menos tentar ser humano",
+    "slug_title": "at-least-as-a-human",
+    "description": "Raiden narra os acontecimentos da batalha contra o Morpho.",
+    "next_episode_id": "GK9U3QMD1",
+    "next_episode_title": "Shin",
+    "hd_flag": true,
+    "maturity_ratings": [
+     "A16"
+    ],
+    "extended_maturity_rating": {
+     "system": "cr-br-tv",
+     "rating": "A16",
+     "level": "M2"
+    },
+    "is_mature": false,
+    "mature_blocked": false,
+    "episode_air_date": "2022-03-05T00:00:00Z",
+    "upload_date": "2022-03-05T00:00:00Z",
+    "availability_starts": "2026-08-13T15:00:00Z",
+    "availability_ends": "9998-12-01T07:59:00Z",
+    "eligible_region": "BR",
+    "available_date": null,
+    "free_available_date": "9998-11-30T17:45:00Z",
+    "premium_date": null,
+    "premium_available_date": "2026-08-13T15:00:00Z",
+    "is_subbed": true,
+    "is_dubbed": false,
+    "is_clip": false,
+    "seo_title": "",
+    "seo_description": "",
+    "season_tags": [],
+    "available_offline": true,
+    "subtitle_locales": [
+     "ar-SA",
+     "de-DE",
+     "en-US",
+     "es-419",
+     "es-ES",
+     "fr-FR",
+     "it-IT",
+     "pt-BR",
+     "ru-RU"
+    ],
+    "availability_notes": "",
+    "audio_locale": "ja-JP",
+    "versions": [
+     {
+      "audio_locale": "ja-JP",
+      "guid": "GN7UDG2VE",
+      "original": true,
+      "variant": "",
+      "season_guid": "GR09CXQJ5",
+      "media_guid": "GN7UDG2VEV",
+      "is_premium_only": true,
+      "roles": [
+       "main"
+      ]
+     }
+    ],
+    "closed_captions_available": false,
+    "identifier": "GVDHX8DM5|S00171143|E24",
+    "content_descriptors": [
+     "Violência",
+     "Linguagem Imprópria",
+     "Nudez"
+    ],
+    "content_descriptors_with_symbol": [
+     {
+      "label": "Violência"
+     },
+     {
+      "label": "Linguagem Imprópria"
+     },
+     {
+      "label": "Nudez"
+     }
+    ],
+    "media_type": "episode",
+    "slug": "",
+    "images": {
+     "thumbnail": [
+      [
+       {
+        "width": 320,
+        "height": 180,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/320x180/catalog/crunchyroll/b64fdadccd03f8e294191c9ee7def9bb.png"
+       },
+       {
+        "width": 600,
+        "height": 338,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/600x338/catalog/crunchyroll/b64fdadccd03f8e294191c9ee7def9bb.png"
+       },
+       {
+        "width": 640,
+        "height": 360,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/640x360/catalog/crunchyroll/b64fdadccd03f8e294191c9ee7def9bb.png"
+       },
+       {
+        "width": 800,
+        "height": 450,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/800x450/catalog/crunchyroll/b64fdadccd03f8e294191c9ee7def9bb.png"
+       },
+       {
+        "width": 1200,
+        "height": 675,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x675/catalog/crunchyroll/b64fdadccd03f8e294191c9ee7def9bb.png"
+       },
+       {
+        "width": 1440,
+        "height": 810,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1440x810/catalog/crunchyroll/b64fdadccd03f8e294191c9ee7def9bb.png"
+       },
+       {
+        "width": 1600,
+        "height": 900,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1600x900/catalog/crunchyroll/b64fdadccd03f8e294191c9ee7def9bb.png"
+       },
+       {
+        "width": 1920,
+        "height": 1080,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1920x1080/catalog/crunchyroll/b64fdadccd03f8e294191c9ee7def9bb.png"
+       }
+      ]
+     ]
+    },
+    "duration_ms": 1420011,
+    "is_premium_only": true,
+    "listing_id": "",
+    "recent_audio_locale": "pt-BR",
+    "recent_variant": "",
+    "streams_link": "/content/v2/cms/videos/GN7UDG2VEV/streams",
+    "availability_status": "available",
+    "language_presentation": {
+     "audio_notation": "",
+     "text_notation": "BR",
+     "text_locale": "pt-BR",
+     "text_notation_reason": "default"
+    },
+    "roles": [
+     "main"
+    ]
+   },
+   {
+    "id": "GWDU859P4",
+    "channel_id": "crunchyroll",
+    "series_id": "GVDHX8DM5",
+    "series_title": "86 EIGHTY-SIX",
+    "series_slug_title": "86-eighty-six",
+    "season_id": "G65VCD2NN",
+    "season_title": "86 EIGHTY-SIX",
+    "season_slug_title": "86-eighty-six",
+    "season_number": 1,
+    "episode": "22",
+    "episode_number": 22,
+    "sequence_number": 25,
+    "season_display_number": "",
+    "season_sequence_number": 1,
+    "production_episode_id": "",
+    "title": "Shin",
+    "slug_title": "shin",
+    "description": "Após derrotar o Morpho, Shin reflete sobre o que lhe restou. Mas encontros inesperados no campo de batalha o obrigam a repensar tudo de novo.",
+    "next_episode_id": "GD9UVP2X5",
+    "next_episode_title": "Operadora Um",
+    "hd_flag": true,
+    "maturity_ratings": [
+     "A16"
+    ],
+    "extended_maturity_rating": {
+     "system": "cr-br-tv",
+     "rating": "A16",
+     "level": "M2"
+    },
+    "is_mature": false,
+    "mature_blocked": false,
+    "episode_air_date": "2022-03-12T00:00:00Z",
+    "upload_date": "2022-03-12T00:00:00Z",
+    "availability_starts": "2026-08-13T15:00:00Z",
+    "availability_ends": "9998-12-01T07:59:00Z",
+    "eligible_region": "BR",
+    "available_date": null,
+    "free_available_date": "9998-11-30T17:45:00Z",
+    "premium_date": null,
+    "premium_available_date": "2026-08-13T15:00:00Z",
+    "is_subbed": true,
+    "is_dubbed": true,
+    "is_clip": false,
+    "seo_title": "",
+    "seo_description": "",
+    "season_tags": [],
+    "available_offline": true,
+    "subtitle_locales": [
+     "ar-SA",
+     "de-DE",
+     "en-US",
+     "es-419",
+     "es-ES",
+     "fr-FR",
+     "id-ID",
+     "it-IT",
+     "ms-MY",
+     "pt-BR",
+     "ru-RU",
+     "th-TH",
+     "vi-VN",
+     "zh-CN",
+     "zh-HK"
+    ],
+    "availability_notes": "",
+    "audio_locale": "pt-BR",
+    "versions": [
+     {
+      "audio_locale": "ja-JP",
+      "guid": "GK9U3QMD1",
+      "original": true,
+      "variant": "",
+      "season_guid": "GR09CXQJ5",
+      "media_guid": "GK9U3QMD1V",
+      "is_premium_only": true,
+      "roles": [
+       "main"
+      ]
+     },
+     {
+      "audio_locale": "de-DE",
+      "guid": "GG1U23MD7",
+      "original": false,
+      "variant": "",
+      "season_guid": "GYGGCVM52",
+      "media_guid": "GG1U23MD7V",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "pt-BR",
+      "guid": "GWDU859P4",
+      "original": false,
+      "variant": "",
+      "season_guid": "G65VCD2NN",
+      "media_guid": "GWDU859P4V",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "es-419",
+      "guid": "GEVUZ4P88",
+      "original": false,
+      "variant": "",
+      "season_guid": "G6Q4CZD0N",
+      "media_guid": "GEVUZ4P88V",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "en-US",
+      "guid": "G4VUQE3MJ",
+      "original": false,
+      "variant": "",
+      "season_guid": "GR09CX3WM",
+      "media_guid": "G4VUQE3MJV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "fr-FR",
+      "guid": "G0DUN5393",
+      "original": false,
+      "variant": "",
+      "season_guid": "GYWEC39M3",
+      "media_guid": "G0DUN5393V",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     }
+    ],
+    "closed_captions_available": false,
+    "identifier": "GVDHX8DM5|S00171143|E25",
+    "content_descriptors": [
+     "Violência",
+     "Linguagem Imprópria",
+     "Nudez"
+    ],
+    "content_descriptors_with_symbol": [
+     {
+      "label": "Violência"
+     },
+     {
+      "label": "Linguagem Imprópria"
+     },
+     {
+      "label": "Nudez"
+     }
+    ],
+    "media_type": "episode",
+    "slug": "",
+    "images": {
+     "thumbnail": [
+      [
+       {
+        "width": 320,
+        "height": 180,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/320x180/catalog/crunchyroll/3702641d7a4b918a537ec9836136e93b.png"
+       },
+       {
+        "width": 600,
+        "height": 338,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/600x338/catalog/crunchyroll/3702641d7a4b918a537ec9836136e93b.png"
+       },
+       {
+        "width": 640,
+        "height": 360,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/640x360/catalog/crunchyroll/3702641d7a4b918a537ec9836136e93b.png"
+       },
+       {
+        "width": 800,
+        "height": 450,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/800x450/catalog/crunchyroll/3702641d7a4b918a537ec9836136e93b.png"
+       },
+       {
+        "width": 1200,
+        "height": 675,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x675/catalog/crunchyroll/3702641d7a4b918a537ec9836136e93b.png"
+       },
+       {
+        "width": 1440,
+        "height": 810,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1440x810/catalog/crunchyroll/3702641d7a4b918a537ec9836136e93b.png"
+       },
+       {
+        "width": 1600,
+        "height": 900,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1600x900/catalog/crunchyroll/3702641d7a4b918a537ec9836136e93b.png"
+       },
+       {
+        "width": 1920,
+        "height": 1080,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1920x1080/catalog/crunchyroll/3702641d7a4b918a537ec9836136e93b.png"
+       }
+      ]
+     ]
+    },
+    "duration_ms": 1420011,
+    "is_premium_only": true,
+    "listing_id": "",
+    "recent_audio_locale": "pt-BR",
+    "recent_variant": "",
+    "streams_link": "/content/v2/cms/videos/GWDU859P4V/streams",
+    "availability_status": "available",
+    "language_presentation": {
+     "audio_notation": "BR",
+     "text_notation": "BR",
+     "is_original_audio": false,
+     "audio_locale": "pt-BR",
+     "text_locale": "pt-BR",
+     "audio_notation_reason": "default",
+     "text_notation_reason": "default"
+    },
+    "roles": [
+     "dub"
+    ]
+   },
+   {
+    "id": "GD9UVP2X5",
+    "channel_id": "crunchyroll",
+    "series_id": "GVDHX8DM5",
+    "series_title": "86 EIGHTY-SIX",
+    "series_slug_title": "86-eighty-six",
+    "season_id": "G65VCD2NN",
+    "season_title": "86 EIGHTY-SIX",
+    "season_slug_title": "86-eighty-six",
+    "season_number": 1,
+    "episode": "23",
+    "episode_number": 23,
+    "sequence_number": 26,
+    "season_display_number": "",
+    "season_sequence_number": 1,
+    "production_episode_id": "",
+    "title": "Operadora Um",
+    "slug_title": "handler-one",
+    "description": "Os Eighty-Six passam o seu segundo Festival do Sagrado Nascimento na Federação de Giad. Eles são informados que atuarão em uma nova unidade, e que terão uma pessoa nova no comando.",
+    "next_episode_title": "Undertaker",
+    "hd_flag": true,
+    "maturity_ratings": [
+     "A16"
+    ],
+    "extended_maturity_rating": {
+     "system": "cr-br-tv",
+     "rating": "A16",
+     "level": "M2"
+    },
+    "is_mature": false,
+    "mature_blocked": false,
+    "episode_air_date": "2022-03-19T00:00:00Z",
+    "upload_date": "2022-03-19T00:00:00Z",
+    "availability_starts": "2026-08-13T15:00:00Z",
+    "availability_ends": "9998-12-01T07:59:00Z",
+    "eligible_region": "BR",
+    "available_date": null,
+    "free_available_date": "9998-11-30T17:45:00Z",
+    "premium_date": null,
+    "premium_available_date": "2026-08-13T15:00:00Z",
+    "is_subbed": true,
+    "is_dubbed": true,
+    "is_clip": false,
+    "seo_title": "",
+    "seo_description": "",
+    "season_tags": [],
+    "available_offline": true,
+    "subtitle_locales": [
+     "ar-SA",
+     "de-DE",
+     "en-US",
+     "es-419",
+     "es-ES",
+     "fr-FR",
+     "id-ID",
+     "it-IT",
+     "ms-MY",
+     "pt-BR",
+     "ru-RU",
+     "th-TH",
+     "vi-VN",
+     "zh-CN",
+     "zh-HK"
+    ],
+    "availability_notes": "",
+    "audio_locale": "pt-BR",
+    "versions": [
+     {
+      "audio_locale": "ja-JP",
+      "guid": "GMKUXWQGV",
+      "original": true,
+      "variant": "",
+      "season_guid": "GR09CXQJ5",
+      "media_guid": "GMKUXWQGVV",
+      "is_premium_only": true,
+      "roles": [
+       "main"
+      ]
+     },
+     {
+      "audio_locale": "de-DE",
+      "guid": "G50UZ7E51",
+      "original": false,
+      "variant": "",
+      "season_guid": "GYGGCVM52",
+      "media_guid": "G50UZ7E51V",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "pt-BR",
+      "guid": "GD9UVP2X5",
+      "original": false,
+      "variant": "",
+      "season_guid": "G65VCD2NN",
+      "media_guid": "GD9UVP2X5V",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "en-US",
+      "guid": "G0DUN5982",
+      "original": false,
+      "variant": "",
+      "season_guid": "GR09CX3WM",
+      "media_guid": "G0DUN5982V",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "es-419",
+      "guid": "GG1U23DGN",
+      "original": false,
+      "variant": "",
+      "season_guid": "G6Q4CZD0N",
+      "media_guid": "GG1U23DGNV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     },
+     {
+      "audio_locale": "fr-FR",
+      "guid": "GWDU85PDE",
+      "original": false,
+      "variant": "",
+      "season_guid": "GYWEC39M3",
+      "media_guid": "GWDU85PDEV",
+      "is_premium_only": true,
+      "roles": [
+       "dub"
+      ]
+     }
+    ],
+    "closed_captions_available": false,
+    "identifier": "GVDHX8DM5|S00171143|E26",
+    "content_descriptors": [
+     "Violência",
+     "Linguagem Imprópria",
+     "Nudez"
+    ],
+    "content_descriptors_with_symbol": [
+     {
+      "label": "Violência"
+     },
+     {
+      "label": "Linguagem Imprópria"
+     },
+     {
+      "label": "Nudez"
+     }
+    ],
+    "media_type": "episode",
+    "slug": "",
+    "images": {
+     "thumbnail": [
+      [
+       {
+        "width": 320,
+        "height": 180,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/320x180/catalog/crunchyroll/62227a8399445a05105167247e026718.png"
+       },
+       {
+        "width": 600,
+        "height": 338,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/600x338/catalog/crunchyroll/62227a8399445a05105167247e026718.png"
+       },
+       {
+        "width": 640,
+        "height": 360,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/640x360/catalog/crunchyroll/62227a8399445a05105167247e026718.png"
+       },
+       {
+        "width": 800,
+        "height": 450,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/800x450/catalog/crunchyroll/62227a8399445a05105167247e026718.png"
+       },
+       {
+        "width": 1200,
+        "height": 675,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x675/catalog/crunchyroll/62227a8399445a05105167247e026718.png"
+       },
+       {
+        "width": 1440,
+        "height": 810,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1440x810/catalog/crunchyroll/62227a8399445a05105167247e026718.png"
+       },
+       {
+        "width": 1600,
+        "height": 900,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1600x900/catalog/crunchyroll/62227a8399445a05105167247e026718.png"
+       },
+       {
+        "width": 1920,
+        "height": 1080,
+        "type": "thumbnail",
+        "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1920x1080/catalog/crunchyroll/62227a8399445a05105167247e026718.png"
+       }
+      ]
+     ]
+    },
+    "duration_ms": 1420011,
+    "is_premium_only": true,
+    "listing_id": "",
+    "recent_audio_locale": "pt-BR",
+    "recent_variant": "",
+    "streams_link": "/content/v2/cms/videos/GD9UVP2X5V/streams",
+    "availability_status": "available",
+    "language_presentation": {
+     "audio_notation": "BR",
+     "text_notation": "BR",
+     "is_original_audio": false,
+     "audio_locale": "pt-BR",
+     "text_locale": "pt-BR",
+     "audio_notation_reason": "default",
+     "text_notation_reason": "default"
+    },
+    "roles": [
+     "dub"
+    ]
+   }
+  ],
+  "total": 26,
+  "meta": {
+   "versions_considered": true
+  }
+ }
+}

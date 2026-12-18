@@ -114,7 +114,9 @@ Measured on the TV since 2026-11-15.
   TV (2026-12-03); the video is now kept in the top page, unscaled (fix not yet confirmed on the TV).
 - Unloading a playing `<video>` (`removeAttribute('src')` + `load()`) can block the main thread for seconds
   (Nuvio 2026-12-03: 1.1 s and 7.3 s, HEVC from the PC proxy, connection already closed) → defer it until the next
-  screen has been drawn.
+  screen has been drawn. A live HLS player starved of segments (the playlist stopped listing new ones, readyState 2)
+  blocked the page for 4.5 min on unload, keys dead, until the playlist grew again (2026-12-17) → never stop a live
+  playlist's growth while the TV may still unload it.
 - First frame 1.5–2.7 s, seek 0.3–1.7 s. `videoWidth`, fps and dropped-frame counters are meaningless on
   the native player (they show the box size / zeros).
 - **Never MSE** (hls.js/dash.js/Shaka): ~30% dropped frames and stall loops after seek.

@@ -1,0 +1,42 @@
+{
+ "caminho": "/content/v2/{conta}/custom-lists?locale=pt-BR",
+ "status": 200,
+ "corpo": {
+  "total": 4,
+  "data": [
+   {
+    "list_id": "00000000-0000-4000-8000-000000000018",
+    "is_public": false,
+    "total": 30,
+    "modified_at": "2024-05-07T22:47:16Z",
+    "title": "Lista 1"
+   },
+   {
+    "list_id": "00000000-0000-4000-8000-000000000019",
+    "is_public": false,
+    "total": 5,
+    "modified_at": "2023-05-27T21:58:00Z",
+    "title": "Lista 2"
+   },
+   {
+    "list_id": "00000000-0000-4000-8000-000000000020",
+    "is_public": false,
+    "total": 11,
+    "modified_at": "2026-05-04T14:48:59Z",
+    "title": "Lista 3"
+   },
+   {
+    "list_id": "00000000-0000-4000-8000-000000000021",
+    "is_public": false,
+    "total": 1,
+    "modified_at": "2024-04-05T22:49:45Z",
+    "title": "Lista 4"
+   }
+  ],
+  "meta": {
+   "total_public": 0,
+   "total_private": 4,
+   "max_private": 10
+  }
+ }
+}

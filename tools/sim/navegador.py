@@ -277,6 +277,15 @@ def main():
         ok(st == 200 and marc == ["1,5x"] and js("return document.getElementById('v').playbackRate") == 1.5,
            f"painel do player: a escolha (1,5x) muda o vídeo da página ({st}, {marc})")
         js("document.getElementById('v').playbackRate = 1; return 1")
+        # the video's end with nothing after it: the stream keeps flowing (a "pause" cut there starved the TV's player,
+        # and unloading it froze the TV's page, 2026-12-17) and the TV leaves the video for the page 2 s later
+        vivo_pl = v2["hls"].replace("estilo=vod", "estilo=vivo")
+        js("var v = document.getElementById('v'); v.currentTime = v.duration - 1; v.play(); return 1")
+        e = esperar(lambda e: e.get("modo") == "nav", 10)
+        ultimo = lambda: max([int(x[1:-3]) for x in req("GET", vivo_pl, bruto=True)[1].decode().splitlines() if x.endswith(".ts")] or [0])
+        a = ultimo(); time.sleep(2.5); b = ultimo()
+        ok(e.get("modo") == "nav" and (e.get("video") or {}).get("fim") and b > a,
+           f"fim do vídeo: modo navegação, transmissão segue sem corte ({e.get('modo')}, fim {(e.get('video') or {}).get('fim')}, s{a} → s{b})")
         tecla("voltar")
         e = esperar(lambda e: e.get("url", "").endswith("/index.html") and e.get("modo") == "nav", 10)
         ok(e.get("url", "").endswith("/index.html") and e.get("modo") == "nav",

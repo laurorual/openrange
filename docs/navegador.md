@@ -1,9 +1,14 @@
 # Sites through the PC
 
 Some sites can't play on the TV. The TV's browser has no working DRM, and the sites need a modern engine. OpenRange
-runs those sites in an **invisible Firefox on the PC** and shows them on the TV. Crunchyroll is the first site
-(launcher tile "Crunchyroll (pelo PC)", `/navegador/?site=crunchyroll`). Nothing appears on the PC's screen or comes
-out of its speakers, so the PC stays usable while the TV watches.
+runs those sites in an **invisible Firefox on the PC** and shows them on the TV. Crunchyroll is the first site.
+Nothing appears on the PC's screen or comes out of its speakers, so the PC stays usable while the TV watches.
+
+Crunchyroll now has a **native TV app** ([crunchyroll.md](crunchyroll.md)): its tile (`/navegador/?site=crunchyroll`)
+opens `/crunchyroll/`, which uses this Firefox only for the site's API and for playback. The whole site, as described
+here, is `/navegador/?site=crunchyroll&completo=1` (the app's Ajustes or its red key); Back on the site's first page,
+or red, returns to the app and keeps Firefox open. The TV's player (bar, Pular pill, ↑/↓ panel) is
+`www/navegador/pcplayer.js`, shared by both.
 
 ## Requirements
 - `ffmpeg`, and PipeWire or PulseAudio (`pactl`).
@@ -36,6 +41,11 @@ the orange pill above it, and both hide after 8 s without a key. Any key brings 
 only shows them; while they are on screen, OK skips: it clicks the site's button while that is live, else seeks to
 the segment's end (for the credits, the end of the episode).
 
+**End of an episode.** With a next episode, the site's autoplay loads it and the TV stays in the video. When the
+video ends with nothing after it (Crunchyroll's last episode: a recommendations dialog), the page leaves its
+fullscreen 2 s later and the TV shows the page, with the ring on the dialog's main button; Back returns to the
+page before the episode.
+
 **Time and length (Crunchyroll).** The bar's time and length come from the site's own timeline (`tempo()` in the
 adapter). After a pre-roll ad, the page's `<video>` reported only the buffered part as its duration (278 s of a 23:45
 episode), which also capped seeks.
@@ -60,6 +70,8 @@ with no TV requests all close Firefox, its display and its sound output. The nex
   - Pause: the TV freezes its own video at once.
   - Resume: the TV plays on from its buffer. The PC cuts the segments captured while the page was paused out of the
     live playlist and marks the cut with `EXT-X-DISCONTINUITY`.
+    Only a real pause is cut: a video that ended, or a page out of video mode, keeps the stream flowing, since
+    unloading a TV player that waits for segments froze the TV's page (`docs/tv-platform.md`, "Video").
 - **Player panel**: the site's own player controls are hidden by CSS. Subtitles are drawn into the picture, so they
   stay. The adapter opens the site's menus out of sight, reads their items, and clicks the one chosen on the TV.
   On Crunchyroll an audio change loads another watch URL at the same position, and the TV reads the menus again.
