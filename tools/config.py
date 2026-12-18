@@ -15,6 +15,7 @@ Em Python:  sys.path.insert(0, "tools"); import config; cfg = config.carregar()
 OPENRANGE_SO_LER=1 → writes nothing (no rede.env/redirects.txt, no last IP): for whoever runs as root.
 """
 import copy
+import ipaddress
 import json
 import os
 import re
@@ -52,6 +53,7 @@ PADRAO = {
     "conversao": {"ativa": True},             # the PC converts what the TV can't play (tools/conversao.py)
     "atualizacoes": {"intervalo_h": 24},      # update check of repository apps (tools/atualizacoes.py)
     "logs": {"max_mb": 5, "manter": 3},
+    "painel": {"ips_extras": []},             # other LAN devices allowed to use the panel (validar_ips_painel)
 }
 
 
@@ -157,6 +159,22 @@ def validar_redirects(lista):
 
 
 SO_LER = os.environ.get("OPENRANGE_SO_LER") == "1"
+
+
+def validar_ips_painel(lista):
+    """(valid, problems) for painel.ips_extras: IPv4 addresses or networks of the LAN (private ranges, at most /16, never
+    loopback). The panel has no password, so a typo must never open it to the internet (PR #1)."""
+    ok, ruins = [], []
+    for x in lista if isinstance(lista, list) else [lista]:
+        try:
+            rede = ipaddress.ip_network(str(x).strip(), strict=False)
+        except ValueError:
+            rede = None
+        if rede and rede.version == 4 and rede.prefixlen >= 16 and rede.is_private and not rede.is_loopback:
+            ok.append(str(rede.network_address) if rede.prefixlen == 32 else str(rede))
+        else:
+            ruins.append(f"painel.ips_extras: {x!r} ignorado (só IPv4 da rede local, ex. 192.168.0.20 ou 192.168.0.0/24)")
+    return ok, ruins
 
 
 def carregar(regerar_antigos=True):
@@ -280,12 +298,15 @@ def main():
               f"ponha {cfg['rede']['pc_ip']} como DNS na TV.", file=sys.stderr)
     if cmd == "env":
         r = cfg["rede"]
+        painel_ips, ruins = validar_ips_painel(cfg["painel"]["ips_extras"])
+        for p in ruins:
+            print(f"config: {p}", file=sys.stderr)
         for k, v in (("PC_IP", r["pc_ip"]), ("TV_IP", r["tv_ip"]), ("IFACE", r["interface"]), ("GATEWAY", r["gateway"]),
                      ("FW_ZONE", r["zona_firewall"]), ("PORTA_DNS", cfg["portas"]["dns"]), ("PORTA_HTTP", cfg["portas"]["http"]),
                      ("PORTA_HTTPS", cfg["portas"]["https"]), ("PORTA_CELULAR", cfg["portas"]["celular"]),
                      ("PORTA_JFWEB", cfg["portas"]["jfweb"]),
                      ("DNS_EMBUTIDO", "1" if cfg["dns"]["embutido"] else "0"),
-                     ("REDIRECTS", " ".join(cfg["redirects"]))):
+                     ("REDIRECTS", " ".join(cfg["redirects"])), ("PAINEL_IPS", " ".join(painel_ips))):
             print(f"{k}='{v}'")
     elif cmd == "mostrar":
         print(json.dumps({k: v for k, v in cfg.items() if not k.startswith("_") or k == "_auto"}, ensure_ascii=False, indent=2))

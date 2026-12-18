@@ -84,7 +84,11 @@ def main():
 
             def do_GET(self):
                 m = re.match(r"/Videos/(\w+)/stream\.mkv", self.path)
-                nome = m and {"av1": "av1.mkv", "h264": "h264.mkv", "lento": "lento.mkv", "hdr": "hdr.mkv"}.get(m.group(1))
+                nome = m and {"av1": "av1.mkv", "h264": "h264.mkv", "lento": "lento.mkv", "hdr": "hdr.mkv",
+                              "demora": "h264.mkv"}.get(m.group(1))
+                if m and m.group(1) == "demora" and not demorou:   # a debrid source's first answer (redirects)
+                    demorou.append(1)
+                    time.sleep(6)
                 if not nome:
                     self.send_response(404)
                     self.end_headers()
@@ -111,6 +115,7 @@ def main():
                         return
                     time.sleep(0.025)
 
+        demorou = []
         srv = http.server.ThreadingHTTPServer(("127.0.0.1", P["midia"]), Midia)
         threading.Thread(target=srv.serve_forever, daemon=True).start()
         cfg = tmp / "openrange.json"
@@ -140,8 +145,9 @@ def main():
 
         fonte = lambda n: f"http://127.0.0.1:{P['midia']}/Videos/{n}/stream.mkv?Static=true&api_key=segredo123"
 
-        def decidir(n, aud=None, host=None, prefixo="/api"):
-            q = urllib.parse.urlencode(dict({"u": fonte(n)}, **({"aud": aud} if aud is not None else {})))
+        def decidir(n, aud=None, host=None, prefixo="/api", conv=False):
+            q = urllib.parse.urlencode(dict({"u": fonte(n)}, **({"aud": aud} if aud is not None else {}),
+                                            **({"conv": 1} if conv else {})))
             st, corpo = get(f"{prefixo}/video/decidir?{q}", host)
             return json.loads(corpo) if st == 200 and corpo else None
 
@@ -231,6 +237,12 @@ def main():
         pr = pr[0].strip(",") if pr else ""
         ok(st == 200 and pr == "h264,1920,1080,yuv420p",
            f"HDR 2560x1440 10-bit: convertido para H.264 1920x1080 8-bit ({dh and dh.get('motivo')}; {pr or 'nada'})")
+        # the app's stream info says the TV can't play it (conv=1) and the source's header takes 6 s: the PC waits
+        # for it instead of letting the TV go direct (2026-12-18: a 4K file from AIOStreams went direct after 5 s)
+        t = time.time()
+        dd = decidir("demora", conv=True)
+        ok(bool(dd and dd.get("hls")) and time.time() - t >= 5.5,
+           f"conv=1 com cabeçalho lento (6 s): espera e converte ({time.time() - t:.1f} s, {dd})")
         time.sleep(0.05)
         cfg.write_text(json.dumps({"conversao": {"ativa": False}}))
         os.utime(cfg, ns=(time.time_ns() + 10**9, time.time_ns() + 10**9))

@@ -67,10 +67,12 @@ function rota(m, u, corpo) {
     if (q.sortOrder === 'Descending') lista = lista.slice().reverse();
     const a = +q.startIndex, b = a + +q.limit; return { Items: lista.slice(a, b), TotalRecordCount: lista.length }; }
   if (p.indexOf('/MediaSegments/') === 0) return { Items: [] };
-  if (/^\/Items\/m\d+$/.test(p) && p !== '/Items/m1') return mov(+p.slice(8), { Chapters: [], MediaSources: [{ MediaStreams: streams }] });
-  if (p === '/Items/m1') return Object.assign({}, resume, { Overview: 'Sinopse.', MediaSources: [{ MediaStreams: streams }] });
+  if (/^\/Items\/m\d+$/.test(p) && p !== '/Items/m1') return mov(+p.slice(8), { Chapters: [], MediaSources: [{ Id: 'ms1', MediaStreams: streams }] });
+  if (p === '/Items/m1') return Object.assign({}, resume, { Overview: 'Sinopse.', MediaSources: [{ Id: 'ms1', MediaStreams: streams }] });
   if (/^\/Items\/m\d+\/PlaybackInfo$/.test(p)) {
     const b = JSON.parse(corpo);
+    // like Jellyfin 10.9+ (SetDeviceSpecificData): the indexes apply only to the source MediaSourceId names
+    if (!b.MediaSourceId) { delete b.AudioStreamIndex; delete b.SubtitleStreamIndex; }
     log.push('  [PlaybackInfo] audio=' + b.AudioStreamIndex + ' legenda=' + b.SubtitleStreamIndex + ' direct=' + b.EnableDirectPlay +
              ' perfil=' + (b.DeviceProfile && b.DeviceProfile.Name));
     const direto = servidorSemConversao || (b.EnableDirectPlay !== false && b.SubtitleStreamIndex !== 4 && b.AudioStreamIndex !== 2);
@@ -81,6 +83,14 @@ function rota(m, u, corpo) {
             DeliveryUrl: '/Videos/m8/ms3/Subtitles/2/0/Stream.srt' },
           { Index: 3, Type: 'Subtitle', Codec: 'subrip', DisplayTitle: 'English (embutida)', Language: 'eng', DeliveryMethod: 'Embed', IsTextSubtitleStream: true },
           { Index: 4, Type: 'Subtitle', Codec: 'subrip', DisplayTitle: 'Portuguese (embutida)', Language: 'por', DeliveryMethod: 'Embed', IsTextSubtitleStream: true }] }] };
+    }
+    if (b.MediaSourceId === 'ms5') {     // Jellyfin 10.9+ MKV: embedded text subtitles offered as External (extracted), IsExternal false
+      return { PlaySessionId: 'ps' + pedidos.length, MediaSources: [
+        { Id: 'ms5', Container: 'mkv', SupportsDirectPlay: true, DefaultAudioStreamIndex: 1, DefaultSubtitleStreamIndex: 2, MediaStreams: [streams[0], streams[1],
+          { Index: 2, Type: 'Subtitle', Codec: 'subrip', DisplayTitle: 'English', Language: 'eng', DeliveryMethod: 'External', IsExternal: false,
+            IsTextSubtitleStream: true, DeliveryUrl: '/Videos/m9/ms5/Subtitles/2/0/Stream.vtt' },
+          { Index: 3, Type: 'Subtitle', Codec: 'subrip', DisplayTitle: 'Português', Language: 'por', DeliveryMethod: 'External', IsExternal: false,
+            IsTextSubtitleStream: true, DeliveryUrl: '/Videos/m9/ms5/Subtitles/3/0/Stream.vtt' }] }] };
     }
     if (b.MediaSourceId === 'ms4') {     // AV1: the TV can't decode it → the PC converts it (HLS)
       return { PlaySessionId: 'ps' + pedidos.length, MediaSources: [{ Id: 'ms4', Container: 'mkv', SupportsDirectPlay: true, SupportsDirectStream: true,
@@ -96,7 +106,8 @@ function rota(m, u, corpo) {
     }
     return { PlaySessionId: 'ps' + pedidos.length, MediaSources: [{ Id: 'ms1', Container: 'mkv', SupportsDirectPlay: direto, SupportsDirectStream: direto,
       DefaultAudioStreamIndex: 1, DefaultSubtitleStreamIndex: -1, MediaStreams: streams,
-      TranscodingUrl: direto ? undefined : '/videos/m1/master.m3u8?MediaSourceId=ms1&TranscodeReasons=AudioCodecNotSupported,SubtitleCodecNotSupported&api_key=tok123' }] };
+      TranscodingUrl: direto ? undefined : '/videos/m1/master.m3u8?MediaSourceId=ms1' + (b.AudioStreamIndex != null ? '&AudioStreamIndex=' + b.AudioStreamIndex : '') +
+        '&TranscodeReasons=AudioCodecNotSupported,SubtitleCodecNotSupported&api_key=tok123' }] };
   }
   if (p === '/Shows/s1/Episodes') return { Items: [mov(1, { Type: 'Episode', SeriesId: 's1', IndexNumber: 1, ParentIndexNumber: 1 }), mov(2, { Type: 'Episode', SeriesId: 's1', IndexNumber: 2, ParentIndexNumber: 1, Name: 'Episódio 2' })] };
   if (p.indexOf('/UserPlayedItems/') === 0 || p.indexOf('/UserFavoriteItems/') === 0) return { Played: true };
@@ -209,6 +220,8 @@ w.addEventListener('error', (e) => console.log('ERRO JS:', e.message));
   fire('loadedmetadata'); fire('playing');
   tecla(406); await espera(150);
   show('azul (áudio DTS): src = ' + vid.getAttribute('src'));
+  // PR #6: the chosen audio reaches the server only with MediaSourceId (Jellyfin 10.9+; the fake API does the same)
+  if (!/AudioStreamIndex=2/.test(vid.getAttribute('src') || '')) console.log('ERRO azul: o servidor ignorou o áudio escolhido (sem MediaSourceId)');
   fire('loadedmetadata'); fire('playing'); ct = 100;
   tecla(39); tecla(39); tecla(39); await espera(30);
   show('→ ×3 antes do debounce: ' + d.getElementById('osd-tempo').textContent);
@@ -390,6 +403,20 @@ w.addEventListener('error', (e) => console.log('ERRO JS:', e.message));
     if (!/\/Videos\/m8\/stream\.mkv\?.*MediaSourceId=ms3/.test(u) || !/&leg=-1$/.test(src) || desenhada !== 'Linha embutida' || !pediuEmbutida ||
         !ext || src2 !== src || !desenhada2 || desenhada2 === desenhada) {
       console.log('ERRO MKV: legendas do arquivo ocultas para a TV (leg=-1), a embutida lida pelo PC e desenhada por nós, troca sem reiniciar');
+    }
+    tecla(8); await espera(120); servidorSemConversao = false;
+  }
+  { // PR #5: a Jellyfin 10.9+ MKV whose embedded text subtitles come as External (IsExternal false) still holds them, and
+    // the TV would draw its default (English) under ours → through the PC with all hidden (leg=-1); the chosen one comes
+    // whole from the server's extracted .vtt, not cue by cue from /api/video/legenda
+    servidorSemConversao = true;
+    const antes = legendasPedidas.length;
+    w.jfPlayer.tocar(mov(9, { MediaSources: [{ MediaStreams: streams }], Chapters: [] }), 0, null, { mediaSourceId: 'ms5' });
+    await espera(80); fire('loadedmetadata'); fire('playing'); await espera(40);
+    const src = vid.getAttribute('src') || '', pedidas = legendasPedidas.slice(antes).join(', ');
+    show('MKV com legendas de texto entregues como External → ' + src.slice(0, 40) + '… leg=' + (/leg=(-?\d+)/.exec(src) || [])[1] + ' · pedidas: ' + pedidas);
+    if (src.indexOf('/api/video?u=') !== 0 || !/&leg=-1$/.test(src) || !/Subtitles\/3\/0\/Stream\.vtt/.test(pedidas) || /\/api\/video\/legenda/.test(pedidas)) {
+      console.log('ERRO MKV com legendas External embutidas: ocultas para a TV (leg=-1), a portuguesa baixada do servidor');
     }
     tecla(8); await espera(120); servidorSemConversao = false;
   }

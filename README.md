@@ -38,7 +38,8 @@ What you get:
   Firefox closes with the app. Log in once from the control panel ("Abrir no PC para entrar nas contas"). Details:
   [docs/navegador.md](docs/navegador.md).
 - **Control panel** in the PC's browser at `http://localhost:8090/painel/`: status, first steps, apps and icons,
-  store favorites, network/DNS and live logs.
+  store favorites, network/DNS and live logs. To use it from another device on the LAN, list its IP (or network) in
+  `painel.ips_extras` of `config/openrange.json` (the panel has no password: list only devices you trust).
 - Feature and video test pages for the TV's browser.
 
 The user interface is in Portuguese (Brazil).
@@ -83,8 +84,8 @@ and [CHANGELOG.md](CHANGELOG.md) says what changed.
 
 **Recommended: on the router.** In the LAN/DHCP settings set DNS 1 = the PC's IP and DNS 2 = `1.1.1.1`, and give the
 PC and the TV fixed IPs (DHCP reservation). Put the TV's network on automatic. While the PC is up the TV uses
-OpenRange; when the PC is off the TV falls back to DNS 2 and the original store opens. Other devices are refused by
-the PC's firewall on port 53 and use DNS 2 right away.
+OpenRange; when the PC is off the TV falls back to DNS 2 and the original store opens. Other devices get REFUSED
+from OpenRange's DNS (and, with firewalld, a reject on port 53) and use DNS 2 right away.
 
 **Only on the TV:** network → manual setup → DNS = the PC's IP. Simple, but with the PC off the TV has no DNS at all
 until you switch its network back to automatic.

@@ -3,6 +3,12 @@
 Newest first. Dates are when the change reached `main`.
 
 ## 2026-12-18
+- **Jellyfin subtitles, audio and network fixes** (contributed by CeHaga): the audio and subtitle you pick reach
+  the server on every item; a MKV's own subtitles keep showing when you go back to a video; the DNS answers only the
+  TV and the PC (other devices move to DNS 2 at once); the portal no longer fails to start when another service
+  (e.g. Tailscale Serve) uses ports 80/443 on another address; the control panel can be opened from LAN devices you
+  list in `painel.ips_extras` (off by default). A 4K/HDR/AV1 file no longer plays direct on its first play when its
+  source is slow to answer: the PC waits for it and converts.
 - **Crunchyroll, now a native TV app**: the Crunchyroll tile opens screens drawn by the TV itself, modelled on
   Crunchyroll's TV apps: home with a featured banner and rows, series pages with seasons and "Continuar", search
   with live results, Minha Lista (list, Crunchylists, history), Navegar, Simulcast with a weekly calendar, profile

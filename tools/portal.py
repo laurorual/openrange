@@ -41,6 +41,7 @@ Usage: installed as openrange.service (tools/instalar.sh), or `tools/openrange.s
 Log:   terminal + logs/portal.log (tokens masked)
 """
 import datetime
+import errno
 import hashlib
 import html
 import json
@@ -695,26 +696,30 @@ class Handler(BaseHTTPRequestHandler):
             (not livre or destino_externo(partes.hostname) or os.environ.get("VIDEO_LOCAL") == "1")
         if valido and livre:
             self.cabecalhos_da_fonte(url, q)
+        pedido = q.get("conv", [""])[0] == "1"
+        # the apps ask synchronously: the page waits. 5 s; 9 s for the official TV apps, whose files the PC may have
+        # to probe (an IPTV provider's redirects take 1–2 s, a MP4 indexed at its end needs ffprobe); 15 s when the
+        # app's stream info already says the TV can't play it (conv=1): going direct is then the wrong outcome, and a
+        # debrid source's first header read took 5 s (2026-12-18: AIOStreams' two redirects + 1 MB, 4K went direct)
+        espera = 15 if pedido else 9 if livre else 5
         if valido and conversao.ativa() and conversao.disponivel():
             caixa = {}
 
             def trabalho():                           # the header may take seconds from a debrid host
                 try:
                     caixa["sid"], caixa["motivo"] = self._sessao_de_conversao(url, audio, partes.hostname,
-                                                                              q.get("conv", [""])[0] == "1", livre)
+                                                                              pedido, livre)
                 except Exception as e:
                     caixa["erro"] = e
             t = threading.Thread(target=trabalho, daemon=True)
             t.start()
-            # the apps ask synchronously: the page waits. 5 s; 9 s for the official TV apps, whose files the PC may
-            # have to probe (an IPTV provider's redirects take 1–2 s, a MP4 indexed at its end needs ffprobe)
-            t.join(9 if livre else 5)
+            t.join(espera)
             if caixa.get("sid"):
                 res = {"hls": f"{'/openrange/hls' if livre else '/api/hls'}/{caixa['sid']}/index.m3u8" +
                               (f"?aud={audio}" if audio >= 0 else ""), "motivo": caixa["motivo"]}
             elif t.is_alive():
                 log(f"{self.client_address[0]} decidir conversão ({partes.hostname}) -> sem resposta em "
-                    f"{9 if livre else 5} s; vai sem converter")
+                    f"{espera} s; vai sem converter")
                 if livre:
                     res = {"analisando": True}        # the PC goes on: opened again, the file is answered at once
             elif caixa.get("erro"):
@@ -1239,8 +1244,8 @@ _controle = {"cond": threading.Condition(), "fila": [], "resultados": {}, "n": 0
 class Servidor(ThreadingHTTPServer):
     daemon_threads = True
 
-    def __init__(self, porta, ctx=None):
-        super().__init__(("0.0.0.0", porta), Handler)
+    def __init__(self, porta, ctx=None, endereco="0.0.0.0"):
+        super().__init__((endereco, porta), Handler)
         self.ctx = ctx
 
     def finish_request(self, sock, addr):
@@ -1253,6 +1258,25 @@ class Servidor(ThreadingHTTPServer):
                 return
             sock.settimeout(60)
         super().finish_request(sock, addr)
+
+
+def servidores_tv(porta, ctx):
+    """:80/:443 on PC_IP (where the TV reaches them, like the DNS) and on loopback (the PC transcoder's ffmpeg, the PC
+    browser extension, tvctl/navctl). Not 0.0.0.0: that bind fails when another service owns the port on another
+    address of this PC, e.g. Tailscale Serve on the tailnet IP (PR #2). PC_IP not on this machine yet (network still
+    coming up) → all addresses, as before."""
+    feitos = []
+    try:
+        for endereco in dict.fromkeys((PC_IP, "127.0.0.1")):
+            feitos.append(Servidor(porta, ctx, endereco))
+        return feitos
+    except OSError as e:
+        for s in feitos:
+            s.server_close()
+        if e.errno != errno.EADDRNOTAVAIL:
+            raise
+        log(f"portal: {PC_IP} não está nesta máquina ({e.strerror}): :{porta} em todos os endereços")
+        return [Servidor(porta, ctx)]
 
 
 def checar():
@@ -1286,6 +1310,8 @@ def main():
     ctx.load_cert_chain(CERT, CHAVE)
     painel.configurar(pc_ip=PC_IP, log=log, catalogo=catalogo_real, dns=None, porta=PORTA_CELULAR)
     conversao.configurar(PORTA_HTTP, log)
+    if conversao.disponivel():                        # the NVENC probe (~0.5 s) now, not in the first decidir's wait
+        threading.Thread(target=conversao.codificador, daemon=True).start()
     navegador.configurar(PORTA_HTTP, log)
     import signal
 
@@ -1297,8 +1323,9 @@ def main():
             pass
         os._exit(0)
     signal.signal(signal.SIGTERM, sair)
-    for porta, c in ((PORTA_HTTP, None), (PORTA_HTTPS, ctx), (PORTA_CELULAR, None)):
-        threading.Thread(target=Servidor(porta, c).serve_forever, daemon=True).start()
+    # :8090 stays on every address: the panel is opened at localhost and painel.permitido checks who may use it
+    for s in servidores_tv(PORTA_HTTP, None) + servidores_tv(PORTA_HTTPS, ctx) + [Servidor(PORTA_CELULAR)]:
+        threading.Thread(target=s.serve_forever, daemon=True).start()
     try:     # web mode is optional: a busy port must not take the TV's portal down
         jfweb.iniciar(PORTA_JFWEB, log, [ip for ip in (CFG["rede"]["tv_ip"], PC_IP) if ip])
         threading.Thread(target=jfweb.compat.preparar, daemon=True).start()   # esbuild + core-js, once

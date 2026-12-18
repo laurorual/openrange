@@ -201,6 +201,24 @@ def testes_api(tmp):
     checar(painel.permitido("192.168.15.69", "192.168.15.69:8090", "1") is None, "o próprio PC pelo IP da LAN devia passar")
     checar(painel.permitido("::1", "[::1]:8090", "1") is None, "localhost IPv6 devia passar")
     checar(painel.permitido("127.0.0.1", "openrange.attacker.com", "1"), "rebinding (Host de fora) devia ser recusado")
+    # painel.ips_extras (PR #1): listed LAN devices pass, the TV never, public/too wide entries are ignored
+    antes = painel.config.ARQ.read_text()
+    c = json.loads(antes)
+    c["painel"] = {"ips_extras": ["192.168.15.50", "192.168.20.0/24", "8.8.8.8", "10.0.0.0/8"]}
+    painel.config.ARQ.write_text(json.dumps(c))
+    tv_atual, painel._tv_ip_atual = painel._tv_ip_atual, lambda: "192.168.20.7"
+    try:
+        checar(painel.permitido("192.168.15.50", "192.168.15.69:8090", "1") is None, "ips_extras: IP listado devia passar")
+        checar(painel.permitido("192.168.20.9", "192.168.15.69:8090", "1") is None, "ips_extras: IP dentro da rede listada devia passar")
+        checar(painel.permitido("192.168.20.7", "192.168.15.69:8090", "1"), "ips_extras: a TV devia ser recusada mesmo na rede listada")
+        checar(painel.permitido("8.8.8.8", "192.168.15.69:8090", "1") and painel.permitido("10.1.2.3", "192.168.15.69:8090", "1"),
+               "ips_extras: IP público e rede maior que /16 deviam ser ignorados")
+        checar(painel.permitido("192.168.15.50", "malvado.example", "1") and painel.permitido("192.168.15.50", "192.168.15.69:8090", None),
+               "ips_extras: Host de fora e falta do X-OpenRange continuam recusados")
+    finally:
+        painel._tv_ip_atual = tv_atual
+        painel.config.ARQ.write_text(antes)
+    checar(painel.permitido("192.168.15.50", "192.168.15.69:8090", "1"), "ips_extras removido: o aparelho devia voltar a ser recusado")
 
     # --- status (the test client is the "TV": it is 127.0.0.1)
     pedir("GET", "/inicio/")

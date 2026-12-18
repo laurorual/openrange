@@ -189,6 +189,13 @@ def main():
             ok(st == 200 and corpo == b"" and h.get("Content-Length") == str(len(orig)), f"HEAD ({st} {h.get('Content-Length')})")
             ok(pedir(-1, u="http://127.0.0.1:1/etc/passwd")[0] == 400 and pedir(-1, u="file:///etc/passwd")[0] == 400,
                "URL que não é de vídeo Jellyfin recusada")
+            # PR #4: seven other videos push this one out of the subtitle state (6 kept) but not out of the patch cache
+            for i in range(7):
+                pedir(-1, u=fonte + f"&outro={i}")
+            pedir(-1)
+            de_volta = falas(1)
+            ok(de_volta.get("n") == 1 and de_volta["cues"][0][2] == "Linha em português",
+               f"de volta a um vídeo depois de 7 outros: as legendas ainda são lidas ({de_volta})")
 
             def nuvio(u, h=None, faixa=None):                          # Nuvio's /openrange/video, redirects not followed
                 q = urllib.parse.urlencode(dict({"u": u}, **({"h": json.dumps(h)} if h else {})))

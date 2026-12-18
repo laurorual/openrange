@@ -284,7 +284,7 @@
       EnableDirectPlay: true, EnableDirectStream: true, EnableTranscoding: true,
       AllowVideoStreamCopy: true, AllowAudioStreamCopy: true
     };
-    if (opcoes.fonte) corpo.MediaSourceId = opcoes.fonte;      // a version/stream the user picked
+    if (opcoes.fonte) corpo.MediaSourceId = opcoes.fonte;      // the source the audio/subtitle indexes refer to
     if (opcoes.audio != null) corpo.AudioStreamIndex = opcoes.audio;
     if (opcoes.legenda != null) corpo.SubtitleStreamIndex = opcoes.legenda;
     // no direct play: the server remuxes/transcodes to HLS TS (audio switch, or the direct file failed)

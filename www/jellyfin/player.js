@@ -160,7 +160,8 @@
     });
     if (e.filtrado) {
       embutidasDe(e.ms).forEach(function (s, k) {
-        if (s.IsTextSubtitleStream === false) return;
+        // one the server already extracts (DeliveryUrl) comes whole from it, not cue by cue as the file streams
+        if (s.IsTextSubtitleStream === false || e.trilhas[s.Index]) return;
         e.trilhas[s.Index] = { url: '/api/video/legenda?u=' + encodeURIComponent(original) + '&leg=' + k, cues: [], estado: '', progressiva: true };
       });
     }
@@ -290,7 +291,7 @@
   function legendasInternas() {
     var tts = v.textTracks || [], internas = [];
     for (var i = 0; i < tts.length; i++) internas.push(tts[i]);
-    var embutidas = (e.ms.MediaStreams || []).filter(function (s) { return s.Type === 'Subtitle' && s.DeliveryMethod !== 'External'; });
+    var embutidas = embutidasDe(e.ms);
     tv.enviar({ tipo: 'log', msg: 'legendas: ' + (e.ms.MediaStreams || []).filter(function (s) { return s.Type === 'Subtitle'; }).map(function (s) {
       return s.Index + ':' + (s.Language || '?') + '/' + (s.Codec || '?') + '/' + (s.DeliveryMethod || '-') + (s.IsExternal ? '/ext' : '') +
              (s.DeliveryUrl ? '/' + ((/Stream\.(\w+)/.exec(s.DeliveryUrl) || [])[1] || 'url') : '');
@@ -317,7 +318,7 @@
     return new Promise(function (ok) {
       var x = new XMLHttpRequest();
       x.open('GET', '/api/video/decidir?u=' + encodeURIComponent(url) + (ord >= 0 ? '&aud=' + ord : '') + (conv ? '&conv=1' : ''), true);
-      x.timeout = 8000;
+      x.timeout = conv ? 18000 : 8000;                // conv: the PC waits up to 15 s for a slow source's header
       x.onload = function () { var r = null; try { r = JSON.parse(x.responseText); } catch (er) {} ok(r && r.hls ? r : null); };
       x.onerror = x.ontimeout = function () { ok(null); };
       x.send();
@@ -333,9 +334,11 @@
     if (vs.VideoRangeType && !/^SDR$/i.test(vs.VideoRangeType)) return true;
     return !!(audio && /^(dts|truehd|mlp|vorbis|pcm)/i.test(audio.Codec || ''));
   }
-  // Subtitles inside the file, in file order (= the order of the MKV's subtitle tracks).
+  // Subtitles inside the file, in file order (= the order of the MKV's subtitle tracks). Jellyfin 10.9+ hands out
+  // embedded *text* subtitles as DeliveryMethod External (it extracts them: DeliveryUrl …/Stream.vtt) with IsExternal
+  // false: they are still inside the MKV, and the TV still draws its default one (PR #5).
   function embutidasDe(ms) {
-    return (ms.MediaStreams || []).filter(function (s) { return s.Type === 'Subtitle' && !s.IsExternal && s.DeliveryMethod !== 'External'; })
+    return (ms.MediaStreams || []).filter(function (s) { return s.Type === 'Subtitle' && !s.IsExternal; })
                                   .sort(function (a, b) { return a.Index - b.Index; });
   }
   // The TV's player draws a MKV's embedded default subtitle by itself (with its own font) and lets no page turn it
@@ -436,8 +439,19 @@
     // the user's subtitle language/mode (legendaInicial), once per page
     var config = jf.configUsuario ? null : jf.api('GET', '/Users/Me').then(function (u) { jf.configUsuario = (u && u.Configuration) || {}; },
                                                                          function () { jf.configUsuario = {}; });
-    Promise.all([jf.playbackInfo(item.Id, { audio: opcoes.audio, legenda: opcoes.legenda, semDireto: opcoes.semDireto,
-                                            bitrate: opcoes.bitrate, fonte: opcoes.mediaSourceId }), completo, config]).then(function (rs) {
+    // Jellyfin (10.9+) applies AudioStreamIndex/SubtitleStreamIndex only to the source MediaSourceId names: without
+    // it the choice was ignored and its defaults used (PR #6). The id comes from the item's own MediaSources (never
+    // guessed from item.Id: Jellyfin-compatible servers use other source ids); a trimmed item with a choice to send
+    // waits for the full one.
+    function fonteDe(it) { return (it && it.MediaSources && it.MediaSources[0] && it.MediaSources[0].Id) || null; }
+    function pedirInfo(fonte) {
+      return jf.playbackInfo(item.Id, { audio: opcoes.audio, legenda: opcoes.legenda, semDireto: opcoes.semDireto,
+                                        bitrate: opcoes.bitrate, fonte: fonte });
+    }
+    var fonte = opcoes.mediaSourceId || fonteDe(item);
+    var info = fonte || (opcoes.audio == null && opcoes.legenda == null) ? pedirInfo(fonte)
+      : completo.then(function (c) { return pedirInfo(fonteDe(c)); });
+    Promise.all([info, completo, config]).then(function (rs) {
       var r = rs[0];
       item = rs[1] || item;
       if (r.ErrorCode) throw new Error('servidor recusou: ' + r.ErrorCode);
