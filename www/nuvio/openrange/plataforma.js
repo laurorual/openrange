@@ -183,7 +183,16 @@
       for (var i = 0; i < velhas.length; i++) velhas[i].parentNode.removeChild(velhas[i]);
     }, url ? 'removetrack' : '');
     var meu = video.__orArquivo = { url: url, faixas: [] }, tentativas = 0, u = encodeURIComponent(url);
-    video.addEventListener('playing', function tocou() { video.removeEventListener('playing', tocou); meu.tocou = true; });
+    video.addEventListener('playing', function tocou() {
+      video.removeEventListener('playing', tocou);
+      meu.tocou = true;
+      if (meu.inicio != null && video.__orArquivo === meu) {       // the resume seek held before playback (see dTempo)
+        var alvo = meu.inicio;
+        meu.inicio = null;
+        try { dTempo.set.call(video, alvo); } catch (e) {}
+        enviar('log', 'retomada em ' + Math.round(alvo) + ' s feita depois de o vídeo começar (seek antes de tocar trava a TV)');
+      }
+    });
     if (!url) return;
     function por(f) {
       if (f.el.readyState !== 2 || !f.el.track) return;   // cues added before the (empty) file loaded would be dropped
@@ -310,9 +319,16 @@
   }
   if (dTempo && dTempo.configurable && dTempo.set) {
     Object.defineProperty(HTMLMediaElement.prototype, 'currentTime', { configurable: true, enumerable: dTempo.enumerable,
-      get: function () { return this.__orSeek ? this.__orSeek.alvo : dTempo.get.call(this); },
+      get: function () {
+        var a = this.__orArquivo;
+        return this.__orSeek ? this.__orSeek.alvo : a && !a.tocou && a.inicio != null ? a.inicio : dTempo.get.call(this);
+      },
       set: function (v) {
         var el = this, a = el.__orArquivo;
+        // Nuvio's resume point (another source of the same title, Continue Watching) is set before the file plays:
+        // the TV wedged on it (readyState 0, data held, "startup-stall", 2026-12-19); the same seek once playing
+        // worked. Held until the first 'playing' (legendasDoArquivo).
+        if (a && a.url && !a.tocou && isFinite(v)) { a.inicio = v > 0 ? +v : null; if (v > 0) return; }
         if (!a || !a.tocou || !isFinite(v) || el.readyState < 1 ||
             (!el.__orSeek && performance.now() - w.__orUltimaSeta > 300)) { soltarSeek(el); return dTempo.set.call(el, v); }
         var s = el.__orSeek || (el.__orSeek = { n: 0, t0: performance.now() });
@@ -396,7 +412,7 @@
       if (!/^https?:\/\//i.test(url || '')) return ok(null);
       var x = new XMLHttpRequest(), t0 = Date.now();
       x.open('GET', LEG + 'hash?u=' + encodeURIComponent(url) + cabDe(url), true);
-      x.timeout = 7000;
+      x.timeout = 40000;                    // the PC may wait for the video's first read (mkvfiltro.hash_os)
       x.onload = function () {
         var r = null;
         try { r = x.status === 200 ? JSON.parse(x.responseText) : null; } catch (e) {}
@@ -590,8 +606,33 @@
         });
       });
     }
+    if (/^https?:\/\//i.test(u) && u.split('/')[2] !== location.host && !/^(127\.|localhost|\[::1\])/.test(u.split('/')[2]) &&
+        /^(GET|HEAD)?$/i.test(op && op.method || '')) {
+      return buscar.call(w, url, op).catch(function (e) {
+        if (!(e instanceof TypeError) || (op && op.signal && op.signal.aborted)) throw e;
+        var host = u.split('/')[2] || '';
+        refeitos[host] = (refeitos[host] || 0) + 1;
+        if (refeitos[host] === 1 || refeitos[host] % 20 === 0) enviar('log', 'pedido refeito após falha de rede (' + refeitos[host] + 'x): ' + host);
+        return buscar.call(w, url, semUA(op));
+      });
+    }
     return buscar.call(w, url, op);
   };
+  // A GET to another origin that fails with a network error is made once more. From this TV (Chrome 56) every other
+  // request to Torrentio (HTTP/2 behind Cloudflare) failed in ~15 ms, with or without headers ("Failed to fetch":
+  // ok, fail, ok, fail…; HTTP/1.1 addons never did, 2026-12-19): the connection kept after an answer is dead, and a
+  // new one works. Nuvio's RD and TB Torrentio requests for a new title both fell on it, so their sources showed only
+  // after reloading the list. The retry also drops Nuvio's "X-User-Agent" (it needs a CORS preflight).
+  var refeitos = {};
+  function semUA(op) {
+    var h = op && op.headers, copia = {};
+    if (!h) return op;
+    var por = function (v, k) { if (!/^x-user-agent$/i.test(k)) copia[k] = v; };
+    if (typeof h.forEach === 'function' && !Array.isArray(h)) h.forEach(por);
+    else if (Array.isArray(h)) h.forEach(function (p) { por(p[1], p[0]); });
+    else Object.keys(h).forEach(function (k) { por(h[k], k); });
+    return Object.assign({}, op, { headers: copia });
+  }
 
   // --- the video outside the scaled frame -------------------------------------------------------------------------
   // index.html shows Nuvio in a 1920x1080 frame scaled to 1280x720. A <video> inside it is drawn through that

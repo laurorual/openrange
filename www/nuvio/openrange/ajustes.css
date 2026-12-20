@@ -9,6 +9,11 @@ button, input, select, textarea { font-family: inherit; }
 .player-audio-track-list .player-dialog-item-main { font-size: var(--player-overlay-body-font, 32px); line-height: 1.2; }
 .player-audio-track-list .player-dialog-item-sub { font-size: var(--player-overlay-small-font, 26px); }
 
+/* Player dialogs (subtitles, audio…): the focus is a 1px white border, the chosen item a white card, so the focus
+   vanished on the chosen item (1.6.5's subtitle panel). There it gets a dark inner ring (inset: lists clip outside). */
+html .player-dialog-item.selected.focused, html .player-subtitle-modal .player-dialog-item.selected.focused,
+html .player-audio-control-card.selected.focused { box-shadow: inset 0 0 0 5px #111; }
+
 /* The video plays in index.html, under this frame (plataforma.js): while one is loaded, the frame lets it show. */
 html.or-video-fora, html.or-video-fora body, html.or-video-fora #app, html.or-video-fora #player { background: transparent !important; }
 

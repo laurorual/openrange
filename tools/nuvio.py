@@ -164,17 +164,24 @@ CORRECOES_JS = [
 ]
 
 
+# Nuvio's JS files CORRECOES_JS applies to, relative to the app's folder: since 1.6.5 the player (subtitle hash,
+# stall guard, __orPlayer) is a lazy chunk loaded on the first playback.
+ARQUIVOS_JS = ("app.bundle.js", "chunks/player.js")
+
+
 def js_tv(caminho, log=print):
-    """Nuvio's app.bundle.js with CORRECOES_JS applied (cached by mtime); a fix that no longer matches is logged."""
-    return PACOTE.corrigido(caminho, CORRECOES_JS, log)
+    """A JS file of ARQUIVOS_JS with CORRECOES_JS applied (cached by mtime); a fix found in none of them is logged."""
+    raiz = caminho.parent.parent if caminho.parent.name == "chunks" else caminho.parent
+    juntos = [raiz / a for a in ARQUIVOS_JS if raiz / a != caminho]
+    return PACOTE.corrigido(caminho, CORRECOES_JS, log, juntos)
 
 
 def servir(alvo, log=print):
     """The bytes to serve for a file of the installed app, when OpenRange changes it (else None): portal.py."""
     if alvo.suffix == ".css":
         return css_tv(alvo)                   # grids for Chromium 56
-    if alvo.name == "app.bundle.js":
-        return js_tv(alvo, log)               # bug fixes (CORRECOES_JS)
+    if alvo.name == "app.bundle.js" or (alvo.name == "player.js" and alvo.parent.name == "chunks"):
+        return js_tv(alvo, log)               # bug fixes (CORRECOES_JS), see ARQUIVOS_JS
     return None
 
 

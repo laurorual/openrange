@@ -110,7 +110,8 @@ _lock = threading.Lock()
 (RAIZ / "logs").mkdir(exist_ok=True)                 # fresh clone: logs/ is not in git
 _log = open(RAIZ / "logs" / "portal.log", "a", buffering=1)
 _uas_vistos = set()
-RE_SEGREDO = re.compile(r"[0-9a-fA-F]{24,}")
+# hex tokens, base32 keys (Real-Debrid's), UUIDs (TorBox keys)
+RE_SEGREDO = re.compile(r"[0-9a-fA-F]{24,}|[A-Z2-7]{32,}|[0-9a-fA-F]{8}(?:-[0-9a-fA-F]{4}){3}-[0-9a-fA-F]{12}")
 
 
 RE_LEGENDA = re.compile(r"/Subtitles/|\.(vtt|srt|ass|ssa|sub)$", re.I)
@@ -119,11 +120,14 @@ LEGENDA_MAX = 8 * 1024 * 1024
 
 _listas_vistas = set()                      # live HLS playlists through the PC already logged (lista_hls)
 RE_URL_DE_VIDEO = re.compile(r"(/(?:api|openrange)/(?:video[\w/]*|lista\.m3u8)\?)\S+")
+RE_URL_CODIFICADA = re.compile(r"(https?%3A%2F%2F[^%\s]+)%2F\S*", re.I)
 
 
 def mascarar(s):
     # a video route's query is someone's source URL (debrid/Jellyfin tokens in it): never in the log
     s = RE_URL_DE_VIDEO.sub(lambda m: m[1] + "…", s)
+    # an addon link URL-encoded in a path (Nuvio 1.6.5 asks /tracks/<link>): only its host
+    s = RE_URL_CODIFICADA.sub(lambda m: m[1] + "…", s)
     return RE_SEGREDO.sub(lambda m: f"{m[0][:4]}…{m[0][-4:]}", s)
 
 

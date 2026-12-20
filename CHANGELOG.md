@@ -2,6 +2,14 @@
 
 Newest first. Dates are when the change reached `main`.
 
+## 2026-12-19
+- **Nuvio TV 1.6.5 fixes**: OpenSubtitles subtitles show up again (Nuvio 1.6.5 moved its player to a separate
+  file and OpenRange's fixes no longer reached it); Torrentio (Real-Debrid/TorBox) sources appear on the first
+  open of a title, without reloading the list; "continue watching" no longer stalls a source with a playback
+  error; Torrentio's short "downloading" video is no longer kept for hours once the debrid service has the file;
+  the focused item in the subtitle menu is visible when it is also the selected one. Debrid keys no longer appear
+  in the portal log.
+
 ## 2026-12-18
 - **Jellyfin subtitles, audio and network fixes** (contributed by CeHaga): the audio and subtitle you pick reach
   the server on every item; a MKV's own subtitles keep showing when you go back to a video; the DNS answers only the

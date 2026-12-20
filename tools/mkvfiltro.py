@@ -561,8 +561,18 @@ _cache = OrderedDict()                      # (url, manter, audio) → (final ur
 # trip to the origin, and the start of the file goes out from here while the origin is opened for the rest. The TV
 # gives up on a video whose first byte takes ~6 s (MEDIA_ERR 4; TV 2026-12-03, debrid links answering in 3+ s, twice).
 _cabecas = OrderedDict()
+_lendo = set()                              # urls whose first bytes preparar() is reading now (hash_os waits for it)
 _trava = threading.Lock()
 VALIDADE = 3 * 3600
+# A small file is often an addon's placeholder (Torrentio's "downloading" MP4 while the debrid service fetches the
+# torrent, TV 2026-12-19: "only 30 s"); the same link gives the real file minutes later, so it's kept briefly.
+VALIDADE_PEQUENO, PEQUENO = 60, 100 * 1024 * 1024
+
+
+def _validade(cab):
+    """How long a file's cached reading lasts (`cab`: its _cabecas entry or None; no lock taken)."""
+    total = cab and cab.get("total")
+    return VALIDADE_PEQUENO if total and total < PEQUENO else VALIDADE
 
 
 # url → request headers for it: what a Nuvio addon asked for (behaviorHints.proxyHeaders) and the TV's User-Agent
@@ -646,7 +656,7 @@ def preparar(url, manter, log=print, audio=-1):
         c = _cache.get(chave)
         # _falas keeps fewer videos than _cache: a cached video whose subtitle state was dropped is prepared again,
         # otherwise its cues are never read and the page shows no subtitle when the user goes back to it
-        if c and time.time() - c[2] < VALIDADE and (not c[1] or url in _falas):
+        if c and time.time() - c[2] < _validade(_cabecas.get(url)) and (not c[1] or url in _falas):
             if url in _falas:
                 _falas.move_to_end(url)
             return c[0], c[1]
@@ -654,15 +664,21 @@ def preparar(url, manter, log=print, audio=-1):
     try:
         with _trava:
             cab = _cabecas.get(url)
-        if cab and time.time() - cab["quando"] < VALIDADE:
+        if cab and time.time() - cab["quando"] < _validade(cab):
             final, cabeca = cab["final"], cab["cabeca"]
         else:
-            with _abrir(url, f"bytes=0-{CABECA - 1}") as r:
-                final = r.geturl()
-                _ligar(final, url)
-                cabeca = r.read(CABECA)
-                total = _total(r, len(cabeca))
-                tipo = r.headers.get("Content-Type") or "video/x-matroska"
+            with _trava:
+                _lendo.add(url)
+            try:
+                with _abrir(url, f"bytes=0-{CABECA - 1}") as r:
+                    final = r.geturl()
+                    _ligar(final, url)
+                    cabeca = r.read(CABECA)
+                    total = _total(r, len(cabeca))
+                    tipo = r.headers.get("Content-Type") or "video/x-matroska"
+            finally:
+                with _trava:
+                    _lendo.discard(url)
             with _trava:
                 _cabecas[url] = {"final": final, "cabeca": cabeca, "total": total, "tipo": tipo, "quando": time.time()}
                 _cabecas.move_to_end(url)
@@ -704,21 +720,29 @@ def hash_os(url):
     """The file's OpenSubtitles hash (size + 64-bit sum of its first and last 64 KB), which subtitle addons match
     releases by: OpenSubtitles v3 answered 0 subtitles for an episode without it and 40 with it (2026-12-03). Nuvio
     computes it with ranged fetches the TV can't make to another origin (CORS); the first bytes are usually kept here
-    already (_cabecas), so it costs one small request. {hash, fileSize, filename} or None."""
+    already (_cabecas), so it costs one small request. {hash, fileSize, filename} or None.
+    Nuvio asks as the video starts: a request racing the video's own first one to the same addon link hung for 8 s
+    (Torrentio, TV 2026-12-19), so this waits for that read (up to 15 s; 2 s for it to start) and retries once."""
     with _trava:
         if url in _hashes:
             return _hashes[url]
-        cab = _cabecas.get(url)
     T = 65536
+    t0 = time.time()
+    while True:
+        with _trava:
+            cab, lendo = _cabecas.get(url), url in _lendo
+        if cab or time.time() - t0 > (15 if lendo else 2):
+            break
+        time.sleep(0.2)
     if cab and cab.get("total") and len(cab["cabeca"]) >= T:
         final, total, primeiro = cab["final"], cab["total"], cab["cabeca"][:T]
     else:
-        with _abrir(url, f"bytes=0-{T - 1}", timeout=8) as r:
+        with _tentar(url, f"bytes=0-{T - 1}") as r:
             final, primeiro, total = r.geturl(), r.read(T), _total(r, 0)
         _ligar(final, url)
     if not total or total < 2 * T or len(primeiro) < T:
         return None
-    with _abrir(final, f"bytes={total - T}-{total - 1}", timeout=8) as r:
+    with _tentar(final, f"bytes={total - T}-{total - 1}") as r:
         ultimo = r.read(T)
     if len(ultimo) < T:
         return None
@@ -734,6 +758,16 @@ def hash_os(url):
         while len(_hashes) > 16:
             _hashes.popitem(last=False)
     return out
+
+
+def _tentar(url, faixa):
+    """_abrir with an 8 s timeout, then once more with 12 s (a debrid link busy with the video's first read stalls)."""
+    try:
+        return _abrir(url, faixa, timeout=8)
+    except urllib.error.HTTPError:
+        raise
+    except (urllib.error.URLError, OSError):
+        return _abrir(url, faixa, timeout=12)
 
 
 def _total(r, lidos):

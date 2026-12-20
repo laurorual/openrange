@@ -125,20 +125,22 @@ class Pacote:
             f"sha256 {'conferido' if sha else 'não publicado'})")
         return {"slug": self.slug, "versao": versao, "novos": n, "atualizados": at, "removidos": rem}
 
-    def corrigido(self, caminho, correcoes, log=print):
-        """The file at `caminho` with `correcoes` [(name, regex, replacement)] applied once each (cached by mtime);
-        a fix that no longer matches is logged."""
+    def corrigido(self, caminho, correcoes, log=print, juntos=()):
+        """The file at `caminho` with `correcoes` [(name, regex, replacement)] applied once each (cached per file by
+        mtime). `juntos`: the other files (paths) the same list is applied to, since a release may move code between
+        them (Nuvio 1.6.5 moved its player to a lazy chunk); a fix is logged as missing only when it matches none."""
         st = caminho.stat()
-        chave = (str(caminho), st.st_mtime_ns, st.st_size)
-        if chave not in self._cache:
+        chave = (st.st_mtime_ns, st.st_size)
+        feito = self._cache.get(str(caminho))
+        if not feito or feito[0] != chave:
             texto = caminho.read_text(encoding="utf-8", errors="surrogateescape")
+            outros = [o.read_text(encoding="utf-8", errors="surrogateescape") for o in juntos if o.is_file()]
             for nome, rx, novo in correcoes:
                 texto, n = rx.subn(novo, texto, count=1)
-                if not n:
+                if not n and not any(rx.search(o) for o in outros):
                     log(f"AVISO {self.nome}: correção não aplicada ({self.nome} mudou?): {nome}")
-            self._cache.clear()
-            self._cache[chave] = texto.encode("utf-8", errors="surrogateescape")
-        return self._cache[chave]
+            feito = self._cache[str(caminho)] = (chave, texto.encode("utf-8", errors="surrogateescape"))
+        return feito[1]
 
     def main(self, argv):
         if argv == ["instalar"]:
